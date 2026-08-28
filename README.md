@@ -152,11 +152,21 @@ a file present proves only that it was already there.
   redistributed**; each paper's identifier and the SHA-256 of the file we read
   are published instead.
 
+## Archived version
+
+This repository is the actively maintained version. The exact state submitted
+with the manuscript is archived on Zenodo with a DOI, tagged here as
+`v1.0.0-rsm`. Cite the Zenodo DOI when you need a fixed reference; use this
+repository when you want the current code.
+
 ## Citation
 
 > Jeong W, Oh H. Agreement between sessions of one model is not validation:
 > eight instrument failures in automated literature screening. *Manuscript
 > under review*, 2026.
+
+Archive: Jeong W, Oh H. *Agreement between sessions of one model is not
+validation: code, data and verification harness*. Version 1.0.0. Zenodo; 2026.
 
 Corresponding author: Hayoung Oh
 ([ORCID 0000-0002-7362-5138](https://orcid.org/0000-0002-7362-5138)).

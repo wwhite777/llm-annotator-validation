@@ -1,0 +1,34 @@
+{
+  "title": "Agreement between sessions of one model is not validation: code, data and verification harness",
+  "description": "<p>Code, frozen result data, generated figures and the six-gate verification harness for a methodological study of language-model annotation in literature screening.</p><p>Two blind sessions of one language model agreed at Cohen's kappa = 0.865 on a deliberately mechanical coding task. A rater from a different model family, given a byte-identical instruction and the identical text, agreed at kappa around 0.38 and judged three times as many papers to qualify. Neither rater fabricated: quoted totals are verifiable in the source text and the stated arithmetic closes. The archive therefore reports no prevalence figure; the result is the disagreement.</p><p>Contents include the coding protocols as executed, raw run records for every coding agent, per-paper codes with condition flags and supporting quotations, the cross-family comparison, a mechanical adjudication of quote grounding and arithmetic, a blind worksheet for the human verification that was not performed, and a manifest giving every artifact with its SHA-256 and the command that regenerates it.</p><p>The scientific papers analysed are third-party copyrighted works and are not redistributed; each paper's identifier and the SHA-256 of the file read are published instead.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Jeong, Woncheol",
+      "affiliation": "Intelligent Digital Therapeutics Research Center, Sungkyunkwan University"
+    },
+    {
+      "name": "Oh, Hayoung",
+      "affiliation": "Department of Applied AI, Sungkyunkwan University",
+      "orcid": "0000-0002-7362-5138"
+    }
+  ],
+  "keywords": [
+    "automated literature screening",
+    "large language models",
+    "annotator reliability",
+    "inter-rater agreement",
+    "methodological validation",
+    "research synthesis",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/wwhite777/llm-annotator-validation",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
