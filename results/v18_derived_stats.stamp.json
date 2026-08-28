@@ -9,8 +9,8 @@
     "z": 1.959963985
   },
   "config_sha256": "57f1020a3588a20fd0655e5e59b5ce100dc82af2f44ba1006ebb3ed76e8857fd",
-  "dirty": true,
+  "dirty": false,
   "generator": "derive_v18_main_study.py",
-  "git_commit": "ab0a46d041ad0980bf0fd559d029a546f55924ac",
+  "git_commit": "439ec72d450c946f77bd10d7f57fd8219cc74edc",
   "seed": null
 }
