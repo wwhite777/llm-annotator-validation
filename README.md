@@ -114,6 +114,23 @@ the functions that implement them, that there is a single evaluation path, that
 the figures are regenerated from frozen inputs, and that **every number in the
 manuscript itself** traces to an artifact.
 
+**Five of the six gates run standalone from a fresh clone.** The `figures` gate
+additionally needs a regeneration receipt, and a receipt is specific to the tree
+that produced it — it records a digest over the source files. This repository is
+an extract of the working tree, so a receipt copied here could never match and
+would fail for every reader. Generate one locally instead:
+
+```bash
+git worktree add -q /tmp/regen-parent/llm-annotator-validation HEAD
+python3 verify_regeneration.py --root /tmp/regen-parent \
+        --only llm-annotator-validation
+```
+
+That deletes each artifact and rebuilds it from its recorded producer before
+comparing hashes. Several producers call the OpenAlex API, so it needs network
+access and will stop rather than guess if the API rate-limits it — an API
+failure is never recorded as a negative observation.
+
 Removal-first regeneration (`verify_regeneration.py`) deletes each artifact and
 rebuilds it from its recorded producer before comparing hashes — because finding
 a file present proves only that it was already there.
