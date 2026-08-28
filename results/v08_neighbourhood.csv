@@ -1,0 +1,17 @@
+quantity,value
+seeds,4
+union_of_citers,1209
+citing_two_or_more_seeds,11
+citing_three_or_more_seeds,1
+loo_reachable,0
+loo_threshold,3
+zero_dnnmem_shared,8
+zero_sohoni_shared,3
+zero_mcunet_shared,1
+dnnmem_sohoni_shared,1
+dnnmem_mcunet_shared,0
+sohoni_mcunet_shared,0
+citers_zero,793
+citers_dnnmem,132
+citers_sohoni,38
+citers_mcunet,258

@@ -1,0 +1,14 @@
+{
+  "artifact": "validate_v06_setB_handcodes.csv",
+  "config": {
+    "caveat": "Set B contains NO TERM_LEVEL cases, so 10/10 agreement tests specificity only, never sensitivity",
+    "coder": "builder [claude], blind to automated codes",
+    "n": 10,
+    "procedure": "v06 \u00a73 Set B blind hand-coding"
+  },
+  "config_sha256": "752b8e6aa4e3f0951fcfa2f07c5e1173299254db7965d5909e0f4fc02f979d18",
+  "dirty": true,
+  "generator": "HAND-AUTHORED (not generated)",
+  "git_commit": "fcb8ab89874bab8dbef68ee90d164e3098c12985",
+  "seed": null
+}

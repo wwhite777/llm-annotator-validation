@@ -1,0 +1,40 @@
+schedule,event,object,delta_bytes,live_bytes,live_kib
+backward_then_step,resident,optimizer state (Mopt),310312,310312,303.039
+backward_then_step,alloc,act out[1],32768,343080,335.039
+backward_then_step,alloc,act out[2],16384,359464,351.039
+backward_then_step,alloc,act out[3],8192,367656,359.039
+backward_then_step,alloc,act out[4],20,367676,359.059
+backward_then_step,alloc,grad params[4],1300,368976,360.328
+backward_then_step,free,act out[4],-20,368956,360.309
+backward_then_step,alloc,grad params[3],115456,484412,473.059
+backward_then_step,free,act out[3],-8192,476220,465.059
+backward_then_step,alloc,grad params[2],29056,505276,493.434
+backward_then_step,free,act out[2],-16384,488892,477.434
+backward_then_step,alloc,grad params[1],9344,498236,486.559
+backward_then_step,free,act out[1],-32768,465468,454.559
+backward_then_step,free,grad params[1],-9344,456124,445.434
+backward_then_step,free,grad params[2],-29056,427068,417.059
+backward_then_step,free,grad params[3],-115456,311612,304.309
+backward_then_step,free,grad params[4],-1300,310312,303.039
+fused_per_layer_step,resident,optimizer state (Mopt),310312,310312,303.039
+fused_per_layer_step,alloc,act out[1],32768,343080,335.039
+fused_per_layer_step,alloc,act out[2],16384,359464,351.039
+fused_per_layer_step,alloc,act out[3],8192,367656,359.039
+fused_per_layer_step,alloc,act out[4],20,367676,359.059
+fused_per_layer_step,alloc,grad params[4],1300,368976,360.328
+fused_per_layer_step,free,act out[4],-20,368956,360.309
+fused_per_layer_step,free,grad params[4],-1300,367656,359.039
+fused_per_layer_step,alloc,grad params[3],115456,483112,471.789
+fused_per_layer_step,free,act out[3],-8192,474920,463.789
+fused_per_layer_step,free,grad params[3],-115456,359464,351.039
+fused_per_layer_step,alloc,grad params[2],29056,388520,379.414
+fused_per_layer_step,free,act out[2],-16384,372136,363.414
+fused_per_layer_step,free,grad params[2],-29056,343080,335.039
+fused_per_layer_step,alloc,grad params[1],9344,352424,344.164
+fused_per_layer_step,free,act out[1],-32768,319656,312.164
+fused_per_layer_step,free,grad params[1],-9344,310312,303.039
+forward_only,resident,optimizer state (Mopt),310312,310312,303.039
+forward_only,alloc,act out[1],32768,343080,335.039
+forward_only,alloc,act out[2],16384,359464,351.039
+forward_only,alloc,act out[3],8192,367656,359.039
+forward_only,alloc,act out[4],20,367676,359.059

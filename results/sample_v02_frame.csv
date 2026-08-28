@@ -1,0 +1,110 @@
+openalex_id,doi,title,year,pdf_url,decision,reason
+W7136996312,https://doi.org/10.21227/rf4n-e389,"""Adaptive threshold block matching 3D denoising algorithm based on ASIC implementation Data Comparison""",2026,,EXCLUDE,NO_FULLTEXT
+W7163986174,https://doi.org/10.5281/zenodo.20614402,"""esoteric language"" (esolang)",2026,,EXCLUDE,NO_FULLTEXT
+W7163988164,https://doi.org/10.5281/zenodo.20613981,"""esoteric language"" (esolang)",2026,,EXCLUDE,NO_FULLTEXT
+W7164053050,https://doi.org/10.5281/zenodo.20613982,"""esoteric language"" (esolang)",2026,,EXCLUDE,NO_FULLTEXT
+W4406902510,https://doi.org/10.2139/ssrn.5044207,"""GGUF Models and Quantization""",2025,,EXCLUDE,NO_FULLTEXT
+W7127631638,https://doi.org/10.48550/arxiv.2602.02863,"""I May Not Have Articulated Myself Clearly"": Diagnosing Dynamic Instability in LLM Reasoning at Inference Time",2026,,EXCLUDE,NO_FULLTEXT
+W4403579036,https://doi.org/10.48550/arxiv.2410.12997,"""Let's Argue Both Sides"": Argument Generation Can Force Small Models to Utilize Previously Inaccessible Reasoning Capabilities",2024,https://arxiv.org/pdf/2410.12997,INCLUDE,pending fulltext check
+W7159929192,https://doi.org/10.21227/hs66-6g30,"""Military Evaluation Benchmarking for Large Language Models""",2026,,EXCLUDE,NO_FULLTEXT
+W7159778379,https://doi.org/10.21227/qx76-az07,"""ML-Enhanced ChaCha20 for Constrained-Hardware IoMT Encryption: A Reproducible 3.7\u00d7 Energy-Memory Gain""",2026,,EXCLUDE,NO_FULLTEXT
+W7125196174,https://doi.org/10.48550/arxiv.2601.14129,"""Range as a Key"" is the Key! Fast and Compact Cloud Block Store Index with RASK",2026,,EXCLUDE,NO_FULLTEXT
+W7124721030,https://doi.org/10.21227/y5wb-2t36,"""UAV-SNN Review Dataset""",2026,,EXCLUDE,NO_FULLTEXT
+W7162408355,https://doi.org/10.5281/zenodo.20388758,# TopoGPT3: Exploring Complex-Valued Representations in Small Code Models,2026,,EXCLUDE,NO_FULLTEXT
+W7162467925,https://doi.org/10.5281/zenodo.20388757,# TopoGPT3: Exploring Complex-Valued Representations in Small Code Models,2026,,EXCLUDE,NO_FULLTEXT
+W3190538822,https://doi.org/10.1007/978-3-030-84259-8_4,$$\mathsf {Mac'n'Cheese}$$: Zero-Knowledge Proofs for Boolean and Arithmetic Circuits with Nested Disjunctions,2021,,EXCLUDE,NO_FULLTEXT
+W4210882899,https://doi.org/10.1007/s12532-022-00216-2,$$\mathtt {Tenscalc}$$: a toolbox to generate fast code to solve nonlinear constrained minimizations and compute Nash equilibria,2022,https://link.springer.com/content/pdf/10.1007/s12532-022-00216-2.pdf,INCLUDE,pending fulltext check
+W4386395712,https://doi.org/10.48550/arxiv.2308.16475,$\rm SP^3$: Enhancing Structured Pruning via PCA Projection,2023,https://arxiv.org/pdf/2308.16475,INCLUDE,pending fulltext check
+W7158523240,https://doi.org/10.48550/arxiv.2604.26461,$\text{PKS}^4$:Parallel Kinematic Selective State Space Scanners for Efficient Video Understanding,2026,,EXCLUDE,NO_FULLTEXT
+W4287558198,https://doi.org/10.48550/arxiv.2012.01362,$DA^3$:Dynamic Additive Attention Adaption for Memory-EfficientOn-Device Multi-Domain Learning,2020,https://arxiv.org/pdf/2012.01362,INCLUDE,pending fulltext check
+W3010460094,https://doi.org/10.48550/arxiv.2003.02629,$MC^2RAM$: Markov Chain Monte Carlo Sampling in SRAM for Fast Bayesian Inference,2020,https://arxiv.org/pdf/2003.02629,INCLUDE,pending fulltext check
+W4287863346,https://doi.org/10.48550/arxiv.2003.02629,$MC^2RAM$: Markov Chain Monte Carlo Sampling in SRAM for Fast Bayesian\n Inference,2020,https://arxiv.org/pdf/2003.02629,INCLUDE,pending fulltext check
+W4287631196,https://doi.org/10.48550/arxiv.2010.14246,$μ$NAS: Constrained Neural Architecture Search for Microcontrollers,2020,,EXCLUDE,NO_FULLTEXT
+W4407386106,https://doi.org/10.48550/arxiv.2502.05967,$μ$nit Scaling: Simple and Scalable FP8 LLM Training,2025,https://arxiv.org/pdf/2502.05967,INCLUDE,pending fulltext check
+W7128687736,https://doi.org/10.48550/arxiv.2602.10545,$μ$pscaling small models: Principled warm starts and hyperparameter transfer,2026,,EXCLUDE,NO_FULLTEXT
+W4408430850,https://doi.org/10.5194/egusphere-egu25-14068,&amp;#160;Data efficiency: The master key for unlocking energy efficiency,2025,,EXCLUDE,NO_FULLTEXT
+W7166801355,https://doi.org/10.52578/3135-0771-2026-2-50-60,&lt;b&gt;DEVELOPMENT OF A TRAINING PIPELINE FOR A COMPACT GENERATIVE LANGUAGE MODEL IN RUSSIAN USING SYNTHETIC AUGMENTATION AND AN ULTRA-LARGE TOKENIZER&lt;/b&gt;,2026,,EXCLUDE,NO_FULLTEXT
+W7167045846,https://doi.org/10.52578/3135-0771-2026-2-49-59,&lt;b&gt;DEVELOPMENT OF A TRAINING PIPELINE FOR A COMPACT GENERATIVE LANGUAGE MODEL IN RUSSIAN USING SYNTHETIC AUGMENTATION AND AN ULTRA-LARGE TOKENIZER&lt;/b&gt;,2026,https://digtech.wkau.kz/index.php/csdt/article/download/16/19,INCLUDE,pending fulltext check
+W7197025650,https://doi.org/10.67541/jdc2604,&lt;b&gt;Hybrid Architecture Edge Object Detector Based on Structured Pruning and Attention Reparameterization&lt;/b&gt;,2026,https://dipscie.com/index.php/JDC/article/download/10.67541_jdc2604/pdf,INCLUDE,pending fulltext check
+W7128500222,https://doi.org/10.2139/ssrn.6066909,"&lt;div&gt; Succession Responsibility Authority Management School (SRAMS)&amp;nbsp;&lt;/div&gt;&lt;div&gt; A Governance Framework for Family Enterprises, Closed Corporations, and Holding Structures&lt;/div&gt;",2026,,EXCLUDE,NO_FULLTEXT
+W7167921730,https://doi.org/10.20944/preprints202607.0703.v1,"&lt;p data-opencli-ref=""202""&gt;DepthSketch-KV: Query-Conditioned Cross-Layer Residual Sketches for Long-Context KV Cache Compression",2026,,EXCLUDE,NO_FULLTEXT
+W7134048143,https://doi.org/10.2139/ssrn.6346358,&lt;p&gt;A HHO Formulation for Variable Density Incompressible Flows Where the Density is Purely Advected&lt;/p&gt;,2026,,EXCLUDE,NO_FULLTEXT
+W7163674086,https://doi.org/10.7759/s44389-026-00100-3,&lt;p&gt;An Empirical Evaluation of Explainability Drift Under Post-Training Quantization of Machine Learning Models&lt;/p&gt;,2026,https://assets.cureusjournals.com/artifacts/upload/original_article/pdf/15921/CureusJournals_1592120260605-426190-a8foaz.pdf,INCLUDE,pending fulltext check
+W7140738428,https://doi.org/10.2139/ssrn.6354318,&lt;p&gt;Causal Analysis of Hallucination Triggers in LLM Outputs&lt;/p&gt;,2026,,EXCLUDE,NO_FULLTEXT
+W7115175292,https://doi.org/10.2139/ssrn.5717242,&lt;p&gt;Edge AI: Leveraging Knowledge Distillation for Real-Time Inference on Resource-Constrained Devices&lt;/p&gt;,2025,,EXCLUDE,NO_FULLTEXT
+W7133736809,https://doi.org/10.2139/ssrn.6340368,&lt;p&gt;LMF-YOLO: An Efficient and Accurate Object Detection Algorithm for Cotton Disease&lt;/p&gt;,2026,,EXCLUDE,NO_FULLTEXT
+W4411597772,https://doi.org/10.2139/ssrn.5315522,&lt;p&gt;Low-Latency Group Communication in BLE Networks&amp;nbsp;&lt;span&gt;via Whisper-Inspired L2CAP Relaying&lt;/span&gt;&lt;/p&gt;,2025,,EXCLUDE,NO_FULLTEXT
+W7147241378,https://doi.org/10.2139/ssrn.6396159,&lt;p&gt;rmsBMA: Reduced Model Space Bayesian Model Averaging&lt;/p&gt;,2026,,EXCLUDE,NO_FULLTEXT
+W4293249443,https://doi.org/10.1149/10805.0063ecst,(Digital Presentation) Extending the Application of Capacitively Coupled Plasma Etching Tools to the Front-End-of-Line Fin-Cut Etching Process for FinFET Mass Production,2022,https://iopscience.iop.org/article/10.1149/10805.0063ecst/pdf,INCLUDE,pending fulltext check
+W3201597558,https://doi.org/10.3397/in-2021-2052,(Generalized) Bloch mode synthesis for the fast dispersion curve calculation of 3D periodic metamaterials,2021,,EXCLUDE,NO_FULLTEXT
+W4386060388,https://doi.org/10.1002/pssr.202200324,"(Hf,Zr)O<sub>2</sub>‐based Ferroelectrics: From Fundamentals to Applications",2022,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pssr.202200324,INCLUDE,pending fulltext check
+W3160524070,https://doi.org/10.1149/09805.0009ecst,(Invited) Ferroelectric-HfO<sub>2</sub> Devices: Physics and Applications,2020,https://iopscience.iop.org/article/10.1149/09805.0009ecst/pdf,INCLUDE,pending fulltext check
+W4298141004,https://doi.org/10.1149/10906.0145ecst,"(Invited, Digital Presentation) Heterogeneous IGZO/Si CFET Monolithic 3D Integration",2022,https://iopscience.iop.org/article/10.1149/10906.0145ecst/pdf,INCLUDE,pending fulltext check
+W7168254650,https://doi.org/10.5281/zenodo.21359345,"**""Model Size and Cross-Lingual Retrieval Performance in Code-Switched vs Monolingual Training""**",2026,,EXCLUDE,NO_FULLTEXT
+W7168306808,https://doi.org/10.5281/zenodo.21359346,"**""Model Size and Cross-Lingual Retrieval Performance in Code-Switched vs Monolingual Training""**",2026,,EXCLUDE,NO_FULLTEXT
+W7168525972,https://doi.org/10.5281/zenodo.21391855,"**""Model Size and Intermediate-Task Training for Zero-Shot Cross-Lingual Transfer in XTREME-R""**",2026,,EXCLUDE,NO_FULLTEXT
+W7169132956,https://doi.org/10.5281/zenodo.21391854,"**""Model Size and Intermediate-Task Training for Zero-Shot Cross-Lingual Transfer in XTREME-R""**",2026,,EXCLUDE,NO_FULLTEXT
+W7161499546,https://doi.org/10.5281/zenodo.20254883,"**EchoPulse: Adaptive Symbolic Key Encapsulation Framework for Cybersecurity, Embedded Defense Systems, and Post-Quantum Resilience**",2025,,EXCLUDE,NO_FULLTEXT
+W7163892052,https://doi.org/10.5281/zenodo.20596646,"**EchoPulse: Adaptive Symbolic Key Encapsulation Framework for Cybersecurity, Embedded Defense Systems, and Post-Quantum Resilience**",2025,,EXCLUDE,NO_FULLTEXT
+W7158675556,https://doi.org/10.5281/zenodo.19900469,**M_UAU Model & P4-SWP Protocol v1.0**,2026,,EXCLUDE,NO_FULLTEXT
+W7158723843,https://doi.org/10.5281/zenodo.19900468,**M_UAU Model & P4-SWP Protocol v1.0**,2026,,EXCLUDE,NO_FULLTEXT
+W7168746465,https://doi.org/10.5281/zenodo.21399014,**Model Size and Intermediate-Task Training for Zero-Shot Cross-Lingual Transfer on XTREME Benchmarks**,2026,,EXCLUDE,NO_FULLTEXT
+W7169049427,https://doi.org/10.5281/zenodo.21399013,**Model Size and Intermediate-Task Training for Zero-Shot Cross-Lingual Transfer on XTREME Benchmarks**,2026,,EXCLUDE,NO_FULLTEXT
+W7168348307,https://doi.org/10.5281/zenodo.21376286,**Model Size Influence on Zero-Shot Cross-Lingual Inference Performance**,2026,,EXCLUDE,NO_FULLTEXT
+W7168404571,https://doi.org/10.5281/zenodo.21376285,**Model Size Influence on Zero-Shot Cross-Lingual Inference Performance**,2026,,EXCLUDE,NO_FULLTEXT
+W7170157624,https://doi.org/10.5281/zenodo.21516546,**Model Size Scaling and Intermediate-Task Training for Zero-Shot Cross-Lingual Transfer in XTREME-R**,2026,,EXCLUDE,NO_FULLTEXT
+W7170170156,https://doi.org/10.5281/zenodo.21516545,**Model Size Scaling and Intermediate-Task Training for Zero-Shot Cross-Lingual Transfer in XTREME-R**,2026,,EXCLUDE,NO_FULLTEXT
+W7168040567,https://doi.org/10.5281/zenodo.21310878,**Model Size Variations in Intermediate Language Models and Zero-Shot Cross-Lingual Transfer Performance**,2026,,EXCLUDE,NO_FULLTEXT
+W7168047561,https://doi.org/10.5281/zenodo.21310879,**Model Size Variations in Intermediate Language Models and Zero-Shot Cross-Lingual Transfer Performance**,2026,,EXCLUDE,NO_FULLTEXT
+W7170149192,https://doi.org/10.5281/zenodo.21501334,**Scaling Effects of Model Size on Zero-Shot Cross-Lingual Transfer Performance in XTREME-R Benchmarking**,2026,,EXCLUDE,NO_FULLTEXT
+W7170185065,https://doi.org/10.5281/zenodo.21501333,**Scaling Effects of Model Size on Zero-Shot Cross-Lingual Transfer Performance in XTREME-R Benchmarking**,2026,,EXCLUDE,NO_FULLTEXT
+W7169570928,https://doi.org/10.5281/zenodo.21416532,**Scaling Model Size and Cross-Lingual Transfer Performance in Intermediate-Task Training**,2026,,EXCLUDE,NO_FULLTEXT
+W7169583553,https://doi.org/10.5281/zenodo.21416533,**Scaling Model Size and Cross-Lingual Transfer Performance in Intermediate-Task Training**,2026,,EXCLUDE,NO_FULLTEXT
+W7168088299,https://doi.org/10.5281/zenodo.21326598,**Zero-Shot Cross-Lingual Transfer with Intermediate-Task Training Across Model Scales**,2026,,EXCLUDE,NO_FULLTEXT
+W7168091241,https://doi.org/10.5281/zenodo.21326597,**Zero-Shot Cross-Lingual Transfer with Intermediate-Task Training Across Model Scales**,2026,,EXCLUDE,NO_FULLTEXT
+W4389341922,https://doi.org/10.17762/ijritcc.v11i10.8681,-Memory Computing Based Reliable and High Speed Schmitt trigger 10T SRAM cell design,2023,https://ijritcc.org/index.php/ijritcc/article/download/8681/6771,INCLUDE,pending fulltext check
+W4415755414,https://doi.org/10.1007/978-3-032-06847-7_4,0-1 Laws for LTL and CTL over Random Transition Systems,2025,,EXCLUDE,NO_FULLTEXT
+W4280559889,https://doi.org/10.3390/s22103657,0-Dimensional Persistent Homology Analysis Implementation in Resource-Scarce Embedded Systems,2022,https://www.mdpi.com/1424-8220/22/10/3657/pdf?version=1652259622,INCLUDE,pending fulltext check
+W3134279487,https://doi.org/10.1109/tns.2021.3064666,0.1–10 MeV Neutron Soft Error Rate in Accelerator and Atmospheric Environments,2021,https://ieeexplore.ieee.org/ielx7/23/9434988/09373367.pdf,INCLUDE,pending fulltext check
+W4366179573,https://doi.org/10.1016/j.jid.2023.03.064,063 The role of OX40/OX40L axis in atopic dermatitis,2023,http://www.jidonline.org/article/S0022202X23002397/pdf,INCLUDE,pending fulltext check
+W4404304530,https://doi.org/10.48550/arxiv.2410.16144,"1-bit AI Infra: Part 1.1, Fast and Lossless BitNet b1.58 Inference on CPUs",2024,https://arxiv.org/pdf/2410.16144,INCLUDE,pending fulltext check
+W7130352732,https://doi.org/10.48550/arxiv.2602.15563,1-Bit Wonder: Improving QAT Performance in the Low-Bit Regime through K-Means Quantization,2026,,EXCLUDE,NO_FULLTEXT
+W4409921711,https://doi.org/10.2139/ssrn.5235555,1-Linn: 1 × 1 Reversible Convolutions Based on Lightweight Inverseneural Networks for Image Steganography,2025,,EXCLUDE,NO_FULLTEXT
+W7163324739,https://doi.org/10.15662/ijeetr.2026.0802388,"1. S. Mustofa et al., “A Comprehensive Review on Plant Leaf Disease Detection using Deep Learning,” arXiv preprint, 2023. 2. H. Rehana et al., “Plant Disease Detection using Region-Based Convolutional Neural Network,” arXiv preprint, 2023. 3. Y. Zhang et",2026,https://ijeetr.com/index.php/ijeetr/article/download/816/763,INCLUDE,pending fulltext check
+W3213708310,https://doi.org/10.1007/s12083-021-01258-4,100+ FPS detector of personal protective equipment for worker safety: A deep learning approach for green edge computing,2021,https://link.springer.com/content/pdf/10.1007/s12083-021-01258-4.pdf,INCLUDE,pending fulltext check
+W7114798702,https://doi.org/10.48550/arxiv.2512.08244,1024-Channel 0.8V 23.9-nW/Channel Event-based Compute In-memory Neural Spike Detector,2025,,EXCLUDE,NO_FULLTEXT
+W3163420603,https://doi.org/10.1109/access.2021.3079425,10T SRAM Computing-in-Memory Macros for Binary and Multibit MAC Operation of DNN Edge Processors,2021,https://ieeexplore.ieee.org/ielx7/6287639/9312710/09429249.pdf,INCLUDE,pending fulltext check
+W4311737416,https://doi.org/10.1093/eurheartjsupp/suac121.698,11 PRINTING 3D MODELS OF THE HEART: CAN IT HELP IN UNDERSTANDING THE COMPLEX ANATOMY?,2022,https://academic.oup.com/eurheartjsupp/article-pdf/24/Supplement_K/suac121.698/47964818/suac121.698.pdf,INCLUDE,pending fulltext check
+W7128738943,https://doi.org/10.48448/gvsq-xj23,1227 - Mosaic Pruning: A Hierarchical Framework for Generalizable Pruning of Mixture-of-Experts Models,2026,,EXCLUDE,NO_FULLTEXT
+W4388042499,https://doi.org/10.1136/jitc-2023-sitc2023.1293,1293 Fragmented pattern of tumor mass is related to fibroblast activation mitigating spatial interaction between tumor and immune cells,2023,https://jitc.bmj.com/content/jitc/11/Suppl_1/1436.full.pdf,INCLUDE,pending fulltext check
+W4233895387,https://doi.org/10.2172/1596231,14 MeV DT Neutron Test Facility at the Sandia Ion Beam Laboratory,2020,https://www.osti.gov/servlets/purl/1596231,INCLUDE,pending fulltext check
+W3016076969,https://doi.org/10.1109/isscc19947.2020.9063000,14.1 A 510nW 0.41V Low-Memory Low-Computation Keyword-Spotting Chip Using Serial FFT-Based MFCC and Binarized Depthwise Separable Convolutional Neural Network in 28nm CMOS,2020,,EXCLUDE,NO_FULLTEXT
+W4366192253,https://doi.org/10.1016/j.jid.2023.03.144,143 Genetic and transcriptional signatures of merkel cell carcinoma-specific B cells suggest a functional role in modulating cancer immunity,2023,http://www.jidonline.org/article/S0022202X23003196/pdf,INCLUDE,pending fulltext check
+W7128731050,https://doi.org/10.48448/jfaz-3d74,1462 - Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows,2026,,EXCLUDE,NO_FULLTEXT
+W3095176037,https://doi.org/10.1088/1742-6596/1634/1/012045,1553B self-check abnormal analysis of a certain computer,2020,https://iopscience.iop.org/article/10.1088/1742-6596/1634/1/012045/pdf,INCLUDE,pending fulltext check
+W4294018502,https://doi.org/10.55563/clinexprheumatol/pt3syo,15th International Symposium on Sjögren's Syndrome,2022,https://www.clinexprheumatol.org/article.asp?a=19140,INCLUDE,pending fulltext check
+W4310923481,https://doi.org/10.1016/j.iotech.2022.100282,"170P EO2401 microbiome derived therapeutic vaccine + nivolumab +/- bevacizumab, in neoadjuvant, adjuvant and non-surgery linked treatment of recurrent glioblastoma: Phase I-II EOGBM1-18/ROSALIE study",2022,http://www.esmoiotech.org/article/S2590018822002131/pdf,INCLUDE,pending fulltext check
+W4366181660,https://doi.org/10.1016/j.jid.2023.03.186,185 High-dimensional analysis identifies variably persistent skin-homing Th2/Tc2 populations in AD patients under remission with dupilumab,2023,http://www.jidonline.org/article/S0022202X23003615/pdf,INCLUDE,pending fulltext check
+W4311144744,https://doi.org/10.1016/j.iotech.2022.100297,185P Interim analysis of the EOGBM1-18 study: Strong immune response to therapeutic vaccination with EO2401 microbiome derived therapeutic vaccine + nivolumab,2022,http://www.esmoiotech.org/article/S2590018822002283/pdf,INCLUDE,pending fulltext check
+W4229980023,https://doi.org/10.21203/rs.3.rs-731654/v1,18nm n-channel and p-channel Dopingless Asymmetrical Junctionless DG-MOSFET: Low Power CMOS Based Digital and Memory Applications,2021,https://www.researchsquare.com/article/rs-731654/latest.pdf,INCLUDE,pending fulltext check
+W4411233425,https://doi.org/10.1109/imw61990.2025.11026949,1kb IGZO TFT Based Flexible SRAM for IoT Applications,2025,,EXCLUDE,NO_FULLTEXT
+W4414577908,https://doi.org/10.1109/wacv61042.2026.00223,1LoRa: Summation Compression for Very Low-Rank Adaptation,2026,,EXCLUDE,NO_FULLTEXT
+W4411707531,https://doi.org/10.2197/ipsjtsldm.18.19,1W8R 20T SRAM Codebook for 20% Energy Reduction in Mixed-precision Deep-learning Inference Processor System,2025,https://www.jstage.jst.go.jp/article/ipsjtsldm/18/0/18_19/_pdf,INCLUDE,pending fulltext check
+W4378713572,https://doi.org/10.48550/arxiv.2305.16619,2-bit Conformer quantization for automatic speech recognition,2023,https://arxiv.org/pdf/2305.16619,INCLUDE,pending fulltext check
+W4388882049,https://doi.org/10.2172/2217141,2022 AI Testbed Expeditions Report,2022,https://doi.org/10.2172/2217141,INCLUDE,pending fulltext check
+W4415898968,https://doi.org/10.1136/jitc-2025-sitc2025.0219,219 Epigenetic priming with DNMT inhibitors enhances CAR T-cell efficacy in pediatric brain tumors,2025,https://jitc.bmj.com/content/13/Suppl_2/A240.full.pdf,INCLUDE,pending fulltext check
+W3172657257,https://doi.org/10.1088/1742-6596/1920/1/012069,22nm FDSOI SRAM single event upset simulation analysis,2021,https://iopscience.iop.org/article/10.1088/1742-6596/1920/1/012069/pdf,INCLUDE,pending fulltext check
+W7170056899,https://doi.org/10.5281/zenodo.21497472,27-Qubit Equivalent Matrix-Free Quantum Simulation at 134 Million Dimensions on Consumer Android Hardware (v14.2),2026,,EXCLUDE,NO_FULLTEXT
+W7170063977,https://doi.org/10.5281/zenodo.21497471,27-Qubit Equivalent Matrix-Free Quantum Simulation at 134 Million Dimensions on Consumer Android Hardware (v14.2),2026,,EXCLUDE,NO_FULLTEXT
+W7128705392,https://doi.org/10.48448/5w39-ca56,291 - MultiMedBench: A Scenario-Aware Benchmark for Evaluating Knowledge Editing in Medical VQA,2026,,EXCLUDE,NO_FULLTEXT
+W7154467340,https://doi.org/10.3390/rs18081182,2D Orthogonal Matching Pursuit for Fully Polarimetric SAR Image Formation,2026,,EXCLUDE,NO_FULLTEXT
+W7157247276,https://doi.org/10.48550/arxiv.2604.22830,2D Pre-Training for 3D Pose Estimation,2026,,EXCLUDE,NO_FULLTEXT
+W7171994576,https://doi.org/10.5281/zenodo.21728818,2d_min The Minimum Topological Structural Unit: A First-Principles Framework for Lossless Neural Network Reconstruction and Holographic Virtual Data Storage,2026,,EXCLUDE,NO_FULLTEXT
+W7172007069,https://doi.org/10.5281/zenodo.21728817,2d_min The Minimum Topological Structural Unit: A First-Principles Framework for Lossless Neural Network Reconstruction and Holographic Virtual Data Storage,2026,,EXCLUDE,NO_FULLTEXT
+W7172098171,https://doi.org/10.5281/zenodo.21731719,2d_min The Minimum Topological Structural Unit: A First-Principles Framework for Lossless Neural Network Reconstruction and Holographic Virtual Data Storage,2026,,EXCLUDE,NO_FULLTEXT
+W7172263211,https://doi.org/10.5281/zenodo.21777009,2d_min The Minimum Topological Structural Unit: A First-Principles Framework for Lossless Neural Network Reconstruction and Holographic Virtual Data Storage,2026,,EXCLUDE,NO_FULLTEXT
+W4406972281,https://doi.org/10.4071/001c.129075,2nd Generation 3D V-Cache TM Enablement,2025,https://imapsource.org/article/129075.pdf,INCLUDE,pending fulltext check
+W3047750253,https://doi.org/10.31114/2078-7707-2020-2-132-139,3 design recommendations for radiation-hardened high-density SRAM cells,2020,https://doi.org/10.31114/2078-7707-2020-2-132-139,INCLUDE,pending fulltext check
+W7111055242,https://doi.org/10.1371/journal.pone.0332870.g007,3-D comparison of key data across models.,2025,,EXCLUDE,NO_FULLTEXT
+W7155182131,https://doi.org/10.1109/access.2026.3686742,3-D FDTD Optimization for Rectangular Waveguide via the Aligned Runtime Yield Accelerator (ARYA) Framework Based on Dimensional Linear Indexing (DLI),2026,,EXCLUDE,NO_FULLTEXT
+W4312426373,https://doi.org/10.1109/jeds.2022.3230542,3-D Monolithic Stacking of Complementary-FET on CMOS for Next Generation Compute-In-Memory SRAM,2022,https://ieeexplore.ieee.org/ielx7/6245494/10049274/09999326.pdf,INCLUDE,pending fulltext check

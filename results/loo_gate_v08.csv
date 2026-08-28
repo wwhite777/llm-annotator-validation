@@ -1,0 +1,6 @@
+held_out,openalex_id,reachable,how,seeds_used
+ZeRO,W3129831491,0,NOT REACHABLE,DNNMem Sohoni MCUNet
+DNNMem,W3035078899,0,NOT REACHABLE,ZeRO Sohoni MCUNet
+Sohoni,W2941620283,0,NOT REACHABLE,ZeRO DNNMem MCUNet
+MCUNet,W3044604993,0,NOT REACHABLE,ZeRO DNNMem Sohoni
+GATE,,0,fail,threshold 3 of 4

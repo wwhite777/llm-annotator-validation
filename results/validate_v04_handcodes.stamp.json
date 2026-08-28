@@ -1,0 +1,13 @@
+{
+  "artifact": "validate_v04_handcodes.csv",
+  "config": {
+    "coder": "builder [claude], blind to automated codes",
+    "n": 10,
+    "procedure": "v04 \u00a73.2 blind hand-coding"
+  },
+  "config_sha256": "25db0ffcb76b93840705c47f7db28a21d14c22440bf8de26481c28aa59d78ed4",
+  "dirty": true,
+  "generator": "HAND-AUTHORED (not generated)",
+  "git_commit": "fa7504a43e9e0dd8654690ad8644738a09b6a2b6",
+  "seed": null
+}

@@ -1,0 +1,18 @@
+# Nothing in this repository may become the private material AGENTS.md §11.5
+# keeps local. These patterns are belt-and-braces on top of the allowlisted
+# copy: if one of them ever matches something, the export was wrong.
+*.gpg
+*.docx
+*.tex.bak
+.pdfcache/
+reports/
+reviews/
+handoff.md
+memory.md
+CLAUDE.md
+AGENTS.md
+DEVIATIONS.md
+verification/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,11 @@
+openalex_id,hand_code,rationale
+W4287558198,TOTAL_ONLY,"4GB is the Jetson platform spec and <1MB is the model; two unrelated figures, not a decomposition of one total"
+W3037798905,NO_RESOURCE_CLAIM,"no number bound to a memory unit"
+W7153977465,TOTAL_ONLY,"Model Size 142KB and Peak RAM 12.4MB are two distinct quantities, not components summing to one total"
+W4378942398,TOTAL_ONLY,"200/268.44/67.22/485.12/122.48MB are sizes of DIFFERENT models before/after compression, a total per configuration"
+W4415036193,NO_RESOURCE_CLAIM,"no number bound to a memory unit"
+W3045422318,TOTAL_ONLY,"global buffer total 128KB present; RF size given in words not memory units, so no component breakdown in resource units"
+W4386113760,TOTAL_ONLY,"single figure 15.6GB, the test platform RAM"
+W4391124158,TOTAL_ONLY,"single figure 80GB, the GPU used for experiments"
+W7129704904,TOTAL_ONLY,"platform quotas plus one 390MB footprint; no decomposition"
+W4382603347,NO_RESOURCE_CLAIM,"no number bound to a memory unit"

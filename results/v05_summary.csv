@@ -1,0 +1,14 @@
+quantity,value
+n_usable,73
+k_term_level,9
+k_over_n_pct,12.3
+wilson95_low_pct,6.6
+wilson95_high_pct,21.8
+n_total_only,50
+n_ambiguous,14
+n_no_resource_claim,37
+n_coincidental_subset_sums,2
+coincidence0_sum,267.22
+coincidence0_pct_off,0.5
+coincidence1_sum,468.44
+coincidence1_pct_off,3.4

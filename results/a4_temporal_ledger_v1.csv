@@ -1,0 +1,4 @@
+schedule,description,peak_kib,additive_kib,additive_minus_peak_kib,additive_over_peak,peak_reached_at
+backward_then_step,standard loss.backward() then opt.step(),493.43,510.58,17.15,1.0347,alloc grad params[2]
+fused_per_layer_step,per-layer fused update; one gradient live at a time,471.79,510.58,38.79,1.0822,alloc grad params[3]
+forward_only,forward pass only (reference floor),359.06,510.58,151.52,1.422,alloc act out[4]

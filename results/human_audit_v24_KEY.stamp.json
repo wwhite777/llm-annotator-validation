@@ -1,0 +1,11 @@
+{
+  "artifact": "human_audit_v24_KEY.csv",
+  "config": {
+    "warning": "DO NOT OPEN until the worksheet is filled in"
+  },
+  "config_sha256": "082aeb43627805a8786e4767c2f4e13ad209d7a902b78a8f0c5bf1a5900a0353",
+  "dirty": true,
+  "generator": "build_human_audit_worksheet_v24.py",
+  "git_commit": "743caf35d281786c99e5281b8686d3c21b38d518",
+  "seed": 20260828
+}

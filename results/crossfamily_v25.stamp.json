@@ -1,0 +1,16 @@
+{
+  "artifact": "crossfamily_v25.csv",
+  "config": {
+    "inputs": [
+      "v18_coder_vectors.csv",
+      "crossfamily_v25_codes.csv",
+      "v18_adjudications.csv"
+    ],
+    "note": "no adjudication of which family is correct is attempted or implied"
+  },
+  "config_sha256": "39eb7b2644e67c95da4d992c39cb86be2213c55660593f473af77928b8ce0c9e",
+  "dirty": true,
+  "generator": "derive_crossfamily_v25.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}

@@ -1,0 +1,6 @@
+candidate,claim_type,where_claimed,outcome,n_terms,published_value,artifact_present,detail
+md-asb SRAM budget,training memory M_train (KB),"Table 8, k=1",term_level,9,507.0,1,9 resource terms via a declared decomposition
+p2 LLM compression,model memory (GB) per compression setting,"p2_corrections.md, Table 1 memory_gb",total_only,1,,1,numbers exist but no per-term resource breakdown; only a total is reconstructible
+BrainFuse parameter budget,total parameters and a 6-component split,"Table 3, BrainFuse parameter summary",no_artifact,0,127.4,0,the paper prints a figure and no artifact on this machine supports it
+DeltaRoute parameter scale,parameter scale (1.3B / 3B),NeurIPS2026_Upgrade_Plan.md:72,no_artifact,0,,0,the paper prints a figure and no artifact on this machine supports it
+GATE,,,reframe,1,4,,"only 1 of 4 papers yield a term-level ledger. Per the pre-stated rule the study becomes 'n papers, of which k', and k=1 is the headline -- not reconstruction accuracy"

@@ -1,0 +1,12 @@
+{
+  "artifact": "bibliography_v20.csv",
+  "config": {
+    "note": "retrieved metadata only (\u00a76.1)",
+    "targets": 41
+  },
+  "config_sha256": "f3bec1844af240d5f829309de0a46be37f3e3f495e73646e76fd09a7027987a7",
+  "dirty": true,
+  "generator": "build_bibliography_v20.py",
+  "git_commit": "53a878617b75a6363096d45856d30bbbd59f8b9d",
+  "seed": null
+}

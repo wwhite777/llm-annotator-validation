@@ -1,0 +1,12 @@
+{
+  "artifact": "v19_recall_summary.csv",
+  "config": {
+    "derived_from": "retrieval_tests_v19.csv, same run",
+    "note": "generated; see F-06"
+  },
+  "config_sha256": "4f35d9243334f1d8a2aa3b6b7c0dfdeda5f335f275593df07089a830da3bacf0",
+  "dirty": true,
+  "generator": "retrieval_tests_v19.py",
+  "git_commit": "9c64bcffd246edcbc1e2b3c3103e19f500bf6b13",
+  "seed": null
+}

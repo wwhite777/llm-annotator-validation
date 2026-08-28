@@ -1,0 +1,9 @@
+paper,coderA,coderB,agreed_positive_in_reference_set,agreed_positive_in_rerun,state,note
+MCUNet,TOTAL_ONLY,TOTAL_ONLY,0,0,UNCONTRADICTED_NEGATIVE,
+TinyTL,TERM_LEVEL,TERM_LEVEL,1,1,CONTRADICTED,rerun agrees it is positive; it was never a negative
+MicroNets,TOTAL_ONLY,TOTAL_ONLY,1,0,CONTRADICTED,"rerun calls it negative, the reference set calls it positive -- a false negative against our own labels"
+Sublinear,TOTAL_ONLY,TOTAL_ONLY,1,0,CONTRADICTED,"rerun calls it negative, the reference set calls it positive -- a false negative against our own labels"
+MegatronLM,TOTAL_ONLY,TOTAL_ONLY,0,0,UNCONTRADICTED_NEGATIVE,
+GPipe,TOTAL_ONLY,TOTAL_ONLY,0,0,UNCONTRADICTED_NEGATIVE,
+W4378942398,TOTAL_ONLY,TOTAL_ONLY,0,0,UNCONTRADICTED_NEGATIVE,
+W4287558198,TOTAL_ONLY,TOTAL_ONLY,0,0,UNCONTRADICTED_NEGATIVE,

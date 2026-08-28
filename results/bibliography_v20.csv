@@ -1,0 +1,42 @@
+theme,query,source,doi,year,authors,venue,resolved
+search-validation,An evidence-based practice guideline for the peer review of electronic search strategies,crossref,10.1016/j.jclinepi.2008.10.012,2009,Margaret Sampson; Jessie McGowan; Elise Cogo; Jeremy Grimshaw; David Moher; Carol Lefebvre,Journal of Clinical Epidemiology,1
+search-validation,PRESS Peer Review of Electronic Search Strategies 2015 Guideline Statement,crossref,10.1016/j.jclinepi.2016.01.021,2016,Jessie McGowan; Margaret Sampson; Douglas M. Salzwedel; Elise Cogo; Vicki Foerster; Carol Lefebvre,Journal of Clinical Epidemiology,1
+search-validation,An evidence based checklist for the peer review of electronic search strategies,crossref,10.18438/b8sg8r,2010,Jessie McGowan; Margaret Sampson; Carol Lefebvre,Evidence Based Library and Information Practice,1
+search-validation,Recall precision and average precision,,,,,,0
+screening-automation,Toward systematic review automation a practical guide to using machine learning tools,crossref,10.1186/s13643-019-1074-9,2019,Iain J. Marshall; Byron C. Wallace,Systematic Reviews,1
+screening-automation,Reducing systematic review workload through certain semi-automation,,,,,,0
+screening-automation,Machine learning reduced workload with minimal risk of missing studies,,,,,,0
+screening-automation,Automating data extraction in systematic reviews a systematic review,crossref,10.1186/s13643-015-0066-7,2015,Siddhartha R. Jonnalagadda; Pawan Goyal; Mark D. Huffman,Systematic Reviews,1
+llm-screening,Performance of ChatGPT in title and abstract screening for systematic reviews,,,,,,0
+llm-screening,Large language models for conducting systematic reviews,,,,,,0
+llm-screening,The role of generative artificial intelligence in evidence synthesis,,,,,,0
+reliability,The measurement of observer agreement for categorical data,crossref,10.2307/2529310,1977,J. Richard Landis; Gary G. Koch,Biometrics,1
+reliability,A coefficient of agreement for nominal scales,crossref,10.1177/001316446002000104,1960,Jacob Cohen,Educational and Psychological Measurement,1
+reliability,Content analysis an introduction to its methodology,openalex,10.2307/2288384,1984,Mack Shelley; Klaus Krippendorff,Journal of the American Statistical Association,1
+reliability,Answering the call for a standard reliability measure for coding data,crossref,10.1080/19312450709336664,2007,Andrew F. Hayes; Klaus Krippendorff,Communication Methods and Measures,1
+reliability,Interrater reliability the kappa statistic,crossref,10.11613/bm.2012.031,2012,Marry L. McHugh,Biochemia Medica,1
+reliability,High agreement but low kappa the problems of two paradoxes,crossref,10.1016/0895-4356(90)90158-l,1990,Alvan R. Feinstein; Domenic V. Cicchetti,Journal of Clinical Epidemiology,1
+meta-research,Why most published research findings are false,crossref,10.1371/journal.pmed.0020124,2005,John P. A. Ioannidis,PLoS Medicine,1
+meta-research,Meta-research evaluation and improvement of research methods and practices,crossref,10.7767/9783205233008.101,2020,John P. A. Ioannidis,Krise der Demokratie - Krise der Wissenschaften?,1
+meta-research,Avoidable waste in the production and reporting of research evidence,crossref,10.1097/aog.0b013e3181c3020d,2009,Iain Chalmers; Paul Glasziou,Obstetrics &amp; Gynecology,1
+meta-research,Reducing waste from incomplete or unusable reports of biomedical research,crossref,10.1016/s0140-6736(13)62228-x,2014,Paul Glasziou; Douglas G Altman; Patrick Bossuyt; Isabelle Boutron; Mike Clarke; Steven Julious; Susan Michie; David Moher,The Lancet,1
+lbd,Fish oil Raynaud's syndrome and undiscovered public knowledge,crossref,10.1353/pbm.1986.0087,1986,Don R. Swanson,Perspectives in Biology and Medicine,1
+lbd,Undiscovered public knowledge a ten year update,openalex,,1996,Don R. Swanson; Neil R. Smalheiser,Knowledge Discovery and Data Mining,1
+lbd,Literature based discovery models methods and trends,crossref,10.1016/j.jbi.2017.08.011,2017,Sam Henry; Bridget T. McInnes,Journal of Biomedical Informatics,1
+lbd,Implicit text linkages between Medline records,,,,,,0
+convergent-discovery,Priorities in scientific discovery a chapter in the sociology of science,crossref,10.2307/2089193,1957,Robert K. Merton,American Sociological Review,1
+reproducibility,Improving reproducibility in machine learning research,openalex,,2021,Philippe Vincent‐Lamarre,,1
+reproducibility,Show your work improved reporting of experimental results,crossref,10.18653/v1/d19-1224,2019,Jesse Dodge; Suchin Gururangan; Dallas Card; Roy Schwartz; Noah A. Smith,Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP),1
+reproducibility,Green AI,openalex,10.1145/3381831,2020,Roy Schwartz; Jesse Dodge; Noah A. Smith; Oren Etzioni,Communications of the ACM,1
+reporting-practice,Towards the systematic reporting of the energy and carbon footprints of machine learning,openalex,10.48550/arxiv.2002.05651,2020,Peter Henderson; Jieru Hu; Joshua Romoff; Emma Brunskill; Dan Jurafsky; Joëlle Pineau,arXiv (Cornell University),1
+resource-accounting,Estimating GPU memory consumption of deep learning models,crossref,10.1145/3368089.3417050,2020,Yanjie Gao; Yu Liu; Hongyu Zhang; Zhengxian Li; Yonghao Zhu; Haoxiang Lin; Mao Yang,Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering,1
+resource-accounting,ZeRO memory optimizations toward training trillion parameter models,crossref,10.1109/sc41405.2020.00024,2020,Samyam Rajbhandari; Jeff Rasley; Olatunji Ruwase; Yuxiong He,"SC20: International Conference for High Performance Computing, Networking, Storage and Analysis",1
+resource-accounting,Low-memory neural network training a technical report,openalex,10.48550/arxiv.1904.10631,2019,Nimit S. Sohoni; Christopher R. Aberger; Megan Leszczynski; Jian Zhang; Christopher Ré,arXiv (Cornell University),1
+resource-accounting,TinyTL reduce memory not parameters for efficient on-device learning,openalex,,2020,Han Cai; Chuang Gan; Ligeng Zhu; Song Han,arXiv (Cornell University),1
+resource-accounting,MicroNets neural network architectures for deploying TinyML applications,openalex,10.48550/arxiv.2010.11267,2020,Colby Banbury; Chuteng Zhou; Igor Fedorov; Ramon Matas Navarro; Urmish Thakker; Dibakar Gope; Vijay Janapa Reddi; Matthew Mattina,arXiv (Cornell University),1
+resource-accounting,Reducing activation recomputation in large transformer models,openalex,10.48550/arxiv.2205.05198,2022,Vijay Anand Korthikanti; Jared Casper; Sangkug Lym; Lawrence McAfee; Michael Andersch; Mohammad Shoeybi; Bryan Catanzaro,arXiv (Cornell University),1
+resource-accounting,GaLore memory-efficient LLM training by gradient low-rank projection,openalex,10.48550/arxiv.2403.03507,2024,Jiawei Zhao; Zhenyu Zhang; Beidi Chen; Zhangyang Wang; Anima Anandkumar; Yuandong Tian,arXiv (Cornell University),1
+resource-accounting,Training deep nets with sublinear memory cost,openalex,10.48550/arxiv.1604.06174,2016,Tianqi Chen; Bing Xu; Chiyuan Zhang; Carlos Guestrin,arXiv (Cornell University),1
+bibliometric-coverage,OpenAlex a fully open index of scholarly works authors venues institutions and concepts,openalex,10.5281/zenodo.6936227,2022,Jason R Priem; Heather Piwowar; Richard A. Orr,Zenodo (CERN European Organization for Nuclear Research),1
+bibliometric-coverage,Which academic search systems are suitable for systematic reviews or meta-analyses,,,,,,0
+bibliometric-coverage,Comparison of bibliographic data sources implications for the robustness of university ran,crossref,10.1101/750075,2019,Chun-Kai (Karl) Huang; Cameron Neylon; Chloe Brookes-Kenworthy; Richard Hosking; Lucy Montgomery; Katie Wilson; Alkim Ozaygen,,1

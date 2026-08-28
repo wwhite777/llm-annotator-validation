@@ -1,0 +1,6 @@
+platform,kib,kind,trusted
+model: additive,718.12,model,1
+model: analytic lifetime,683.83,model,1
+model: analytic fused,640.54,model,1
+measured: CPU (torch.profiler accumulation),12477.17,measurement,0
+measured: L40S+cuDNN (WITHDRAWN),913.04,withdrawn,0

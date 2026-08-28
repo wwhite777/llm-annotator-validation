@@ -1,0 +1,13 @@
+{
+  "artifact": "fig2_corpus_flow.pdf",
+  "config": {
+    "caption": "Corpus and analysis sets. The final row is the same 59 papers judged by a rater from a different model family.",
+    "font_pt": 9,
+    "greyscale": true
+  },
+  "config_sha256": "f0055bcaed46f17ca105bd64cbc3daea1345528a11fc608505a3aab0130c1df2",
+  "dirty": true,
+  "generator": "build_figures_v28.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}

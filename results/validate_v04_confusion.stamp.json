@@ -1,0 +1,12 @@
+{
+  "artifact": "validate_v04_confusion.csv",
+  "config": {
+    "selection": "every k-th, v04 \u00a73.1",
+    "threshold": 3
+  },
+  "config_sha256": "62f518def16d48ca07b04a8d3ef6ca024c2ab0658bf1178ee8ced283554ecc69",
+  "dirty": true,
+  "generator": "validate_coder_v04.py",
+  "git_commit": "fa7504a43e9e0dd8654690ad8644738a09b6a2b6",
+  "seed": null
+}

@@ -1,0 +1,5 @@
+frame,kib,kind
+additive (the paper's Mcore),718.12,model
+"analytic trace, backward_then_step",683.83,model
+"analytic trace, fused_per_layer_step",640.54,model
+MEASURED peak (instrumented),1222.04,measurement

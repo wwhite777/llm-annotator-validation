@@ -1,0 +1,16 @@
+{
+  "artifact": "v18_derived_stats.csv",
+  "config": {
+    "inputs": [
+      "v18_coder_vectors.csv",
+      "v18_adjudications.csv"
+    ],
+    "rule": "reliability on raw codes; prevalence post-adjudication",
+    "z": 1.959963985
+  },
+  "config_sha256": "57f1020a3588a20fd0655e5e59b5ce100dc82af2f44ba1006ebb3ed76e8857fd",
+  "dirty": true,
+  "generator": "derive_v18_main_study.py",
+  "git_commit": "ab0a46d041ad0980bf0fd559d029a546f55924ac",
+  "seed": null
+}

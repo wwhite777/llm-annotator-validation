@@ -1,0 +1,16 @@
+{
+  "artifact": "handcode_v06_subsample.csv",
+  "config": {
+    "caveat": "single unblinded coder; not independent of the automated extractor, which produced the evidence read",
+    "coder": "builder [claude], from extracted evidence only",
+    "k": 0,
+    "n": 37,
+    "procedure": "preregistration_v06.md \u00a74 fallback",
+    "rule": "every 2nd of the 74 usable papers"
+  },
+  "config_sha256": "edce958591da0daf541c1efa7cea226959990b65e8c1ccebbfd26ab2352bc9d6",
+  "dirty": false,
+  "generator": "HAND-AUTHORED (not generated)",
+  "git_commit": "b0578bae41a64d8c128435ab145896a24c8b8966",
+  "seed": null
+}

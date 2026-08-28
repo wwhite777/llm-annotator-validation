@@ -1,0 +1,8 @@
+finding,case,description,clean_bound,measured,coverage,honesty,verdict,share_of_clean,share_of_total
+D1,correct,models both real terms exactly,100.0,100.0,1.0,1.0,holds,,
+D1,two_errors,"omits activations (-40), overestimates weights (+40)",100.0,100.0,1.0,1.0,holds,,
+D1,under_only,"omits activations (-40), overestimates weights (+20)",80.0,100.0,0.8,0.8,undeclared_overrun,,
+D2,narrow_honest,declares the actual 40-unit workspace,60.0,100.0,0.6,1.0,holds_only_augmented,,
+D2,declare_slop,declares a single vague 'other: 10000',60.0,100.0,0.6,100.6,overdeclared,,
+D3,w,share_of_clean divides by clean bound; component_shares divides by clean+off+unmodeled,60.0,100.0,,,,1.0,0.6
+D3,ws,share_of_clean divides by clean bound; component_shares divides by clean+off+unmodeled,60.0,100.0,,,,0.6666666666666666,0.4

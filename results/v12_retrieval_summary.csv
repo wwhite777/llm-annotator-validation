@@ -1,0 +1,14 @@
+quantity,value
+keyword_recall_v04_terms,0
+keyword_recall_v07_terms,1
+loo_reachability,1
+loo_within_lab,1
+loo_cross_community,0
+positive_set_n,4
+union_of_citers,998
+citing_two_or_more,29
+citing_three_or_more,4
+zero_zerooffload_shared_same_lab,21
+max_cross_community_overlap,8
+published_keyword_recall_was,2
+published_loo_was,0

@@ -1,0 +1,16 @@
+test,paper,v04_terms,v07_terms,is_oa,ml_concept,reachable_loo,note
+keyword,ZeRO,0,0,0,0,,
+keyword,ZeRO-Offload,0,0,1,0,,
+keyword,DNNMem,0,1,0,1,,
+keyword,Sohoni,0,0,1,1,,
+loo,ZeRO,,,,,0,
+loo,ZeRO-Offload,,,,,1,ZeRO
+loo,DNNMem,,,,,0,
+loo,Sohoni,,,,,0,
+pairwise,ZeRO & ZeRO-Offload,,,,,21,
+pairwise,ZeRO & DNNMem,,,,,8,
+pairwise,ZeRO & Sohoni,,,,,3,
+pairwise,ZeRO-Offload & DNNMem,,,,,3,
+pairwise,ZeRO-Offload & Sohoni,,,,,1,
+pairwise,DNNMem & Sohoni,,,,,1,
+summary,SUMMARY,0,1,,,1,union=998 two=29 three=4 n=4

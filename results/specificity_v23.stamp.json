@@ -1,0 +1,11 @@
+{
+  "artifact": "specificity_v23.csv",
+  "config": {
+    "rule": "denominator excludes every paper any frozen run calls an agreed positive"
+  },
+  "config_sha256": "c20bd922f82b9c2538e9911222d32f2a27b1d28ba42e79e6f86ee895d28a8dc4",
+  "dirty": true,
+  "generator": "derive_specificity_v23.py",
+  "git_commit": "068fabbc4ae1146341eeec2de8356037a0108a7f",
+  "seed": null
+}

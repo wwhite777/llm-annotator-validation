@@ -1,0 +1,5 @@
+comparison,n,kappa,agreement,n_disagreements
+all fetched,59,0.7774,0.8983,6
+usable subset,44,0.12,0.8636,6
+single_positive_W4376122835,1,,,1
+KAPPA_FLOOR,,0.6,,

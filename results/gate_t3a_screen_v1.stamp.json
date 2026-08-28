@@ -1,0 +1,18 @@
+{
+  "artifact": "gate_t3a_screen_v1.csv",
+  "config": {
+    "candidates": [
+      "md-asb SRAM budget",
+      "p2 LLM compression",
+      "BrainFuse parameter budget",
+      "DeltaRoute parameter scale"
+    ],
+    "preregistration": "v01 \u00a75",
+    "rule": "k*2 >= n"
+  },
+  "config_sha256": "08a17709c7ab0300ee5c880af340056786d3d33ea1a83e01932201df4023c800",
+  "dirty": true,
+  "generator": "gate_t3a_screen.py",
+  "git_commit": "aad1a83ad37566473ae86a09cd97d6c8a0ab096b",
+  "seed": null
+}

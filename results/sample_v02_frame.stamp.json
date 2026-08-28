@@ -1,0 +1,15 @@
+{
+  "artifact": "sample_v02_frame.csv",
+  "config": {
+    "filters": "publication_year:>2019,has_doi:true,is_oa:true",
+    "preregistration": "v02 \u00a72-\u00a74 @ a66e447",
+    "query": "\"memory footprint\" OR \"peak memory\" OR \"SRAM\" OR \"activation memory\" OR \"model size\"",
+    "sort": "display_name asc (preregistration v03)",
+    "target_n": 40
+  },
+  "config_sha256": "03ff94ef3ca2030d624d12c2147874ea8ebe38add0e9d186039e5b2e009d5c19",
+  "dirty": true,
+  "generator": "draw_sample_v02.py",
+  "git_commit": "4335014d0264968a3db7a958a9ec7ff02b5bf5d4",
+  "seed": null
+}

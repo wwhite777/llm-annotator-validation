@@ -1,0 +1,15 @@
+{
+  "artifact": "crossfamily_v25_codes.csv",
+  "config": {
+    "byte_budget": 120000,
+    "family": "different from the main study's coders",
+    "rater": "codex-cli 0.146.1",
+    "rule": "byte-identical to the frozen protocol",
+    "text_source": "the same /tmp/study_*.txt the original sessions read"
+  },
+  "config_sha256": "cd220865719533a9a9a6f9649e5315559fdc8da30c4be696c62ec9e58a435afe",
+  "dirty": true,
+  "generator": "crossfamily_rater_v25.py",
+  "git_commit": "cc1ef6e798ec5c2d35283b31d5d779fbe76c5e0e",
+  "seed": null
+}

@@ -1,0 +1,1631 @@
+{
+  "repo": "t3-audited-guarantees",
+  "git": {
+    "tracked": true,
+    "note": "commit and dirty state are recorded by the audit runner, not here -- see the docstring of _git_block"
+  },
+  "source_digest_sha256": "75c1483aca09363b4545acc8049bad2ca9185c57dc44dceaa4a30970d0fef2a4",
+  "manifest_note": "`source_digest_sha256` is the identity of this tree's SOURCE, computed over every tracked file except MANIFEST.json. It is the field to verify against, and it does not move when the manifest is written. Regenerating this file on a clean tree must leave it clean; if it does not, a non-deterministic field has crept back in and the audit protocol is blocked.",
+  "environment": {
+    "venv": "/home/wjeong/envs/wjeong_audited_guarantees",
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-130-generic-x86_64-with-glibc2.35",
+    "numpy": "2.2.6",
+    "scipy": null,
+    "torch": null,
+    "pytest": "9.1.1"
+  },
+  "tests": {
+    "command": "PYTHONPATH=src python -m pytest tests/ -q",
+    "result": "720 passed"
+  },
+  "artifacts": {
+    "evidence/protocols/f016_negatives_rerun.executed.js": {
+      "sha256": "fd744111ad7d30420eebfb5ece5f6303edd14f8060bd4c05ce199760154b13d9",
+      "bytes": 4217,
+      "verification": "human_input"
+    },
+    "evidence/protocols/v16_negatives_initial.executed.js": {
+      "sha256": "16c8e17a21154ae8588e58715fae429c6bee885cfb84f1ea39d0b0aa48ff0f79",
+      "bytes": 3678,
+      "verification": "human_input"
+    },
+    "evidence/protocols/v18_main_study.ABANDONED_require_fs.js": {
+      "sha256": "1983d341df23d1bad0836d08374d886bbac74c7259b864ea870d1ba7f01d43d5",
+      "bytes": 6256,
+      "verification": "human_input"
+    },
+    "evidence/protocols/v18_main_study.executed.js": {
+      "sha256": "aba2c111023b76a94a00f6e8719e43df4a84d9b3893dc20970577cd676fd7b9f",
+      "bytes": 6065,
+      "verification": "human_input"
+    },
+    "evidence/protocols/v18_reference_set.executed.js": {
+      "sha256": "97d7eb383232c581ac20a16f3e5a06aee876326e9e205155ae14e618cae84f91",
+      "bytes": 5463,
+      "verification": "human_input"
+    },
+    "evidence/protocols/v21_test_retest.executed.js": {
+      "sha256": "3ab145994dbacb0247654bcb6e4f8d62fc0df22b45cff2a34d24cec9d08c97d2",
+      "bytes": 2817,
+      "verification": "human_input"
+    },
+    "evidence/workflow_runs/f016_negatives_rerun_20260815.json": {
+      "sha256": "c057fb5a4289869cdfc1ddd26dc602db5ba9819c7983569537dd307ca8061ce6",
+      "bytes": 26327,
+      "verification": "human_input"
+    },
+    "evidence/workflow_runs/v16_negatives_initial_20260813.json": {
+      "sha256": "9e9fcf5274922ac71cb20e27dc8f7bdde8c96dc2dd879ac0fa09cf506f2d8ba7",
+      "bytes": 15807,
+      "verification": "human_input"
+    },
+    "evidence/workflow_runs/v18_main_study_20260813.json": {
+      "sha256": "09ff6dbc18712e0441e3b6cf26dd84ddee774d75eff8c3b9742fa21603da7b07",
+      "bytes": 166026,
+      "verification": "human_input"
+    },
+    "evidence/workflow_runs/v18_reference_set_20260813.json": {
+      "sha256": "8904fcf7164fb3fa04a13d5742b8dc2cae50af37ba7116d3ffc01168808ee82b",
+      "bytes": 55184,
+      "verification": "human_input"
+    },
+    "evidence/workflow_runs/v21_test_retest_20260815.json": {
+      "sha256": "e0a79fe5d66e4a996935711f7843bc99601509ee886c62755bae184abc371fec",
+      "bytes": 63971,
+      "verification": "human_input"
+    },
+    "figures/fig1_crossfamily.pdf": {
+      "sha256": "e4e5504e2a773a25a1f770a05982689d86c4f5dd99149527449b9f2c50a8582d",
+      "bytes": 13241,
+      "verification": "deterministic",
+      "normalized_sha256": "482afd06f85aed34f53e0910fc1d69e2ba0103477e5d46301323fc73443172f2"
+    },
+    "figures/fig1_crossfamily.png": {
+      "sha256": "e68a6eae2f5845d7b16c7bdd6aaf0c095fc1d68c5100ffd77401b1a8e86b0da3",
+      "bytes": 138358,
+      "verification": "deterministic"
+    },
+    "figures/fig1_crossfamily.stamp.json": {
+      "sha256": "461bdcbd38a8cf463d5e020767ed9ff17d10d5ee901718f24b24de2449d34c0f",
+      "bytes": 441,
+      "verification": "provenance_stamp"
+    },
+    "figures/fig2_corpus_flow.pdf": {
+      "sha256": "48583e1a075ef1b26e91597120aff95a3056f7ffee6824d4560387296b5ceb42",
+      "bytes": 9573,
+      "verification": "deterministic",
+      "normalized_sha256": "97f2ac47b986e758114e0d9fb90f8a30ae9119d4e28bfdefbf321703cfe4eb9d"
+    },
+    "figures/fig2_corpus_flow.png": {
+      "sha256": "bb7b1559a5bbd8ab7f7c78d75b7d2187e5f0519fbedc1723804bf0a4e55a3c87",
+      "bytes": 121852,
+      "verification": "deterministic"
+    },
+    "figures/fig2_corpus_flow.stamp.json": {
+      "sha256": "b409a372ae9ecd9fc6f03da64efa8ff0ae89176805d4fb1a08e737add0b4d771",
+      "bytes": 448,
+      "verification": "provenance_stamp"
+    },
+    "figures/fig3_disagreement_matrix.pdf": {
+      "sha256": "17307908084d91f6fe44875f4685462678036f94097991bb9130348f8496be8f",
+      "bytes": 12846,
+      "verification": "deterministic",
+      "normalized_sha256": "71c757f7d6a1daa867b13c67809682e1e31aae602769fd82e1285be0bbc5e38b"
+    },
+    "figures/fig3_disagreement_matrix.png": {
+      "sha256": "2f128295be1b2d0b96388df6262232b4b97dbc95af3e1c0787a3930522bc9ab6",
+      "bytes": 119228,
+      "verification": "deterministic"
+    },
+    "figures/fig3_disagreement_matrix.stamp.json": {
+      "sha256": "56118bfbdd6d72314380491bae1450f82083c7e3632b96ca922846709d9d90f3",
+      "bytes": 495,
+      "verification": "provenance_stamp"
+    },
+    "figures/fig4_cascade.pdf": {
+      "sha256": "7b3b908b61216175e842e66f96ac1dff0243ffcd954670ca5864854d5d6d4797",
+      "bytes": 20160,
+      "verification": "deterministic",
+      "normalized_sha256": "dec4009616489a955966197605bbc0af22f894d6694bb4f020de6dceedf24879"
+    },
+    "figures/fig4_cascade.png": {
+      "sha256": "5c6ea97e66fcf252200fa660cd47c67a85b352e32abc1cfa3019ed8c43fe0b2d",
+      "bytes": 226890,
+      "verification": "deterministic"
+    },
+    "figures/fig4_cascade.stamp.json": {
+      "sha256": "bb1c5fc9f841fbd49063fa05611652d48e9615d03b48bbb36ca20a93c127b086",
+      "bytes": 517,
+      "verification": "provenance_stamp"
+    },
+    "results/a2_identifiability_v1.csv": {
+      "sha256": "45ffdad769cc19b70b3411a66623c2a4f80e979c91c4133bf1db8a2571ba2893",
+      "bytes": 817,
+      "verification": "deterministic"
+    },
+    "results/a2_identifiability_v1.stamp.json": {
+      "sha256": "51cb11c114f6efd5dec31c3ee9cd4f1045cd9508bdd36b15e521ae3462f8f13c",
+      "bytes": 354,
+      "verification": "provenance_stamp"
+    },
+    "results/a2_threshold_sensitivity_v1.csv": {
+      "sha256": "22eb288d3ac6d1b85c8d87af8d102c0762f92d5e7bb55ef3adbdc43f638c948f",
+      "bytes": 681,
+      "verification": "deterministic"
+    },
+    "results/a2_threshold_sensitivity_v1.stamp.json": {
+      "sha256": "a6e4385c63c3128adf67a5b1fd08cfe2352988e4f272adbaafec0da98260ccea",
+      "bytes": 356,
+      "verification": "provenance_stamp"
+    },
+    "results/a3_block_split_v1.csv": {
+      "sha256": "f8b21df42b29d9190735fd393ca5b901f2af8b40c713b699821bb2cab3ea537f",
+      "bytes": 184,
+      "verification": "deterministic"
+    },
+    "results/a3_block_split_v1.stamp.json": {
+      "sha256": "9f3a79a0cd4a6239f7742d0f2b687613040846f8ffc58981baccc01eca6cbe5b",
+      "bytes": 457,
+      "verification": "provenance_stamp"
+    },
+    "results/a3_flagship_ledger_v1.csv": {
+      "sha256": "6e73b440275f7b3aa7de91373965d4f71d1dd1edbe8672caad5930b7913e0f8a",
+      "bytes": 524,
+      "verification": "deterministic"
+    },
+    "results/a3_flagship_ledger_v1.stamp.json": {
+      "sha256": "f0f99650144ee6cc45c41daf8cc5b40a66b84507c0321beb8bd31fc46e403daa",
+      "bytes": 461,
+      "verification": "provenance_stamp"
+    },
+    "results/a4_schedule_trace_v1.csv": {
+      "sha256": "ef4d446ac0e34118fff5449b4f9ef05ff49a4a05c5556fc1c0299a7b5f6b1def",
+      "bytes": 2409,
+      "verification": "deterministic"
+    },
+    "results/a4_schedule_trace_v1.stamp.json": {
+      "sha256": "95de0b4c10e41765345b96b9bb1b2e7c1b32495eddeb4db4c3ac4dc900ea7833",
+      "bytes": 446,
+      "verification": "provenance_stamp"
+    },
+    "results/a4_temporal_ledger_v1.csv": {
+      "sha256": "9fc74d2e6ceeea7ec5748c2a8ece5ba9214009c389dbf6053c467f5d7aa85336",
+      "bytes": 428,
+      "verification": "deterministic"
+    },
+    "results/a4_temporal_ledger_v1.stamp.json": {
+      "sha256": "a3fe477d66585dde0d03cb67dbd3652730a681b7721c2f90eac329b2d60dd779",
+      "bytes": 447,
+      "verification": "provenance_stamp"
+    },
+    "results/adjudication_v26.csv": {
+      "sha256": "e603c037e7130d849279ac10de183a7c5b36557460855147c80f31b2b2cb8f3a",
+      "bytes": 566,
+      "verification": "deterministic"
+    },
+    "results/adjudication_v26.stamp.json": {
+      "sha256": "0d2a49aec90326917b800f78cb754d81001924b1fcc99fba7cb9830b966958d5",
+      "bytes": 350,
+      "verification": "provenance_stamp"
+    },
+    "results/adjudication_v26_rows.csv": {
+      "sha256": "489894d3d37f8b54ab4cd8abb562cc5164f868920e191b3e3064a3a438b8da5f",
+      "bytes": 4825,
+      "verification": "deterministic"
+    },
+    "results/adjudication_v26_rows.stamp.json": {
+      "sha256": "9dc9e765ac5d0cbfb5f6ab1d842e3ee786a6154ce7f6501328d156168efeec08",
+      "bytes": 387,
+      "verification": "provenance_stamp"
+    },
+    "results/bibliography_v20.csv": {
+      "sha256": "1ae5fcc9f430697ea535ecb9d85273cca8a7713fd2f90cec83f6fa6c69e81d2f",
+      "bytes": 7830,
+      "verification": "deterministic"
+    },
+    "results/bibliography_v20.stamp.json": {
+      "sha256": "9e04365bbbbdee71ab33f581c686c2eb42bc8b0fff8e4a941e2c5574176e6559",
+      "bytes": 353,
+      "verification": "provenance_stamp"
+    },
+    "results/coder2_codes_v13.txt": {
+      "sha256": "5173b53b8d793fc56cf5507a8d946a0b5b6c23c35cb4770f8eeda7ea5a43eafe",
+      "bytes": 1651,
+      "verification": "human_input"
+    },
+    "results/coderA_codes_v14.txt": {
+      "sha256": "95f1d7cbb198d16af03ab9f0c9a52ca34603631d9a14e297bf626e9798e003f7",
+      "bytes": 1933,
+      "verification": "human_input"
+    },
+    "results/coderA_codes_v15.txt": {
+      "sha256": "b4a80a43368ac0823c7e7b6efdbfd9b6e82026af1cd9e1c33669700921fe1fb7",
+      "bytes": 1829,
+      "verification": "human_input"
+    },
+    "results/coderB_codes_v14.txt": {
+      "sha256": "95f1d7cbb198d16af03ab9f0c9a52ca34603631d9a14e297bf626e9798e003f7",
+      "bytes": 1933,
+      "verification": "human_input"
+    },
+    "results/coderB_codes_v15.txt": {
+      "sha256": "b4a80a43368ac0823c7e7b6efdbfd9b6e82026af1cd9e1c33669700921fe1fb7",
+      "bytes": 1829,
+      "verification": "human_input"
+    },
+    "results/coding_conditions_v22.csv": {
+      "sha256": "63a536249245af11863e96fa3743a6e8b772990821829154ac2ac919755af8c9",
+      "bytes": 587,
+      "verification": "deterministic"
+    },
+    "results/coding_conditions_v22.stamp.json": {
+      "sha256": "24e3726c7b07672eebeaace4af4529250a8727eefd31c302d2054fdb67fd987b",
+      "bytes": 559,
+      "verification": "provenance_stamp"
+    },
+    "results/crossfamily_v25.csv": {
+      "sha256": "a0c5e7c8c28f47f3c010f1fb28282f51c34cdfea09ac42c63e3b030ae8b9ab0c",
+      "bytes": 747,
+      "verification": "deterministic"
+    },
+    "results/crossfamily_v25.stamp.json": {
+      "sha256": "4be2bebdb35955852370496c5d4431ab5a661144f29582e73f952f999f0d90f3",
+      "bytes": 483,
+      "verification": "provenance_stamp"
+    },
+    "results/crossfamily_v25_codes.csv": {
+      "sha256": "ab989af26fe5d0d6a9ddd8cc2831105838b253ba831835717d2f0f9023d23df6",
+      "bytes": 11951,
+      "verification": "human_input"
+    },
+    "results/crossfamily_v25_codes.stamp.json": {
+      "sha256": "385f14cd0516b31b5826dc95de5db039242b1b8b61664e15abc9a5dfb931e17e",
+      "bytes": 532,
+      "verification": "provenance_stamp"
+    },
+    "results/dietcnn_additivity_v12.csv": {
+      "sha256": "7a16797ec61b32865204fac02515b9805628208042c4c411322a2f9dca4cc500",
+      "bytes": 804,
+      "verification": "human_input"
+    },
+    "results/dietcnn_additivity_v12.stamp.json": {
+      "sha256": "696d6242a6f61e1ff90693f011f2042ae7bd72e4291c52b08c159a20e6e21e09",
+      "bytes": 438,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_coding_conditions.csv": {
+      "sha256": "3d42358150e70edeccb2f21043b176149892e763c7a1e3b65f321959a96c1124",
+      "bytes": 13023,
+      "verification": "deterministic"
+    },
+    "results/evidence_coding_conditions.stamp.json": {
+      "sha256": "ac1d46c645b4e54b195edf7801281aba415e5c1858ad08fc08b3767921871973",
+      "bytes": 496,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_f016_negatives.csv": {
+      "sha256": "4f47de2605968595f5f762fd46fbfc791909367ee3b28b124018c1012bfd47ad",
+      "bytes": 2079,
+      "verification": "deterministic"
+    },
+    "results/evidence_f016_negatives.stamp.json": {
+      "sha256": "3e77bbe21a155d2f2ff11818ffbfd210a950324a698beeb7dcb3aeab9641d090",
+      "bytes": 522,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_reconciliation.csv": {
+      "sha256": "115e4d7128ee094d9bf32fef823b97074253cd4a67484243d5776f3031b127d5",
+      "bytes": 4038,
+      "verification": "deterministic"
+    },
+    "results/evidence_reconciliation.stamp.json": {
+      "sha256": "fcf6104705ce10f64ed462e8aed364661d79233f864726ede8e066d91594b46d",
+      "bytes": 440,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_v16_negatives_initial.csv": {
+      "sha256": "a471a5968c07d05204ee4d8f7c17da5316e8a19b4226ca4dcf91a30dd18499ab",
+      "bytes": 3057,
+      "verification": "deterministic"
+    },
+    "results/evidence_v16_negatives_initial.stamp.json": {
+      "sha256": "ebad31932b520a5f6c2e1cd69e28b59167f596ac42d3ad5883ce3629bd6e9155",
+      "bytes": 491,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_v18_main_study.csv": {
+      "sha256": "b6a070ea5350a1b1dca3a9c72cda88ff32f1b0ddea09cfa5cfbca225e47a98ee",
+      "bytes": 6679,
+      "verification": "deterministic"
+    },
+    "results/evidence_v18_main_study.stamp.json": {
+      "sha256": "7d090b55bbe73406fce9234ff1bbb279c939a4246c19d7e962d4ab6794a72d18",
+      "bytes": 518,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_v18_reference_set.csv": {
+      "sha256": "fc0f56c9baed2bf72a684ca573578cd43a177f236af2d114ead0737c93057798",
+      "bytes": 6838,
+      "verification": "deterministic"
+    },
+    "results/evidence_v18_reference_set.stamp.json": {
+      "sha256": "6e0294620e90076f86c338bea007c0ed6f0816069d9a44cde074f2045c481c7c",
+      "bytes": 520,
+      "verification": "provenance_stamp"
+    },
+    "results/evidence_v21_test_retest.csv": {
+      "sha256": "2e8105fb05d011d049493964804779fc006cc96d45c29306d9be6a6c523bf041",
+      "bytes": 1706,
+      "verification": "deterministic"
+    },
+    "results/evidence_v21_test_retest.stamp.json": {
+      "sha256": "f441a9f70a45a1ebb4b2dda790f74ccaa09da1e15fe545e21190a006e891d54a",
+      "bytes": 518,
+      "verification": "provenance_stamp"
+    },
+    "results/extraction_attempts_v15.csv": {
+      "sha256": "6e8603607b1cd7bb0b07cf5d11be986a9bf973da797412899ccf751093b3d366",
+      "bytes": 536,
+      "verification": "human_input"
+    },
+    "results/extraction_attempts_v15.stamp.json": {
+      "sha256": "cddbe1934f88a47d7adba2600989c4ab0acc59564664268c740238210a1c9479",
+      "bytes": 430,
+      "verification": "provenance_stamp"
+    },
+    "results/extractor_heldout_v16.csv": {
+      "sha256": "cd71c546fe0ae5571e8c99483d25cbee611e75dabd0cadfa38be4cbfac9689eb",
+      "bytes": 182,
+      "verification": "human_input"
+    },
+    "results/extractor_heldout_v16.stamp.json": {
+      "sha256": "8ae8d539c7bb7aad2b5a8bcd66a8e90bbaec4e13dbdc0b20f9cb299d5a6446e7",
+      "bytes": 365,
+      "verification": "provenance_stamp"
+    },
+    "results/f016_specificity.csv": {
+      "sha256": "7cb5d560021ca07eaa52a9ff43ab0bad3421ee276c9f10a5bca8d16a2d09335e",
+      "bytes": 190,
+      "verification": "superseded"
+    },
+    "results/f016_specificity.stamp.json": {
+      "sha256": "1a71a403f6367ddcfc79b3f8901a0dabef789616ae22bdac8614c9e984103cd9",
+      "bytes": 393,
+      "verification": "provenance_stamp"
+    },
+    "results/figure/a2/a2_diagnostic_limits_v1.pdf.gpg": {
+      "sha256": "3a565458f2005789e2c7b1fc202be065b47b112432d0dfaeda9a28cc05e9083a",
+      "bytes": 19056,
+      "verification": "encrypted_derivative",
+      "decrypted_sha256": "a5a832fb6c4ee749bcc9c8f343f443509c6c0095c89a4e6f01a687e74d9b5d54",
+      "normalized_sha256": "1a265fa17bc491824ea9939b450ebaccfe3c12f1ac8c133e8ef5e5cf3d489860"
+    },
+    "results/figure/a2/a2_diagnostic_limits_v1.png.gpg": {
+      "sha256": "48987c0c90c4a7bb820aec64ea9885225b57f7bdd054b6a86a302b2049202605",
+      "bytes": 140398,
+      "verification": "encrypted_derivative",
+      "decrypted_sha256": "ace59ec0f4c2313d8918cd6ff056a94140fd41783078816148a16479bb9d8c55"
+    },
+    "results/frame_sensitivity_v07.csv": {
+      "sha256": "b59657715477e504c5d5ee4b444b7809fbfa3af9c5fd6cb1efc8779ab695b12c",
+      "bytes": 1054,
+      "verification": "deterministic"
+    },
+    "results/frame_sensitivity_v07.stamp.json": {
+      "sha256": "3cdf649ecc8f59061d3bd4e05634b3e5aff003d525d88d2bd8f19f7a52b2efc9",
+      "bytes": 643,
+      "verification": "provenance_stamp"
+    },
+    "results/gate_t3a_screen_v1.csv": {
+      "sha256": "0cabc7b4a6560184b6b885659c1880e7726c68f009e86da822a08f315e84d881",
+      "bytes": 986,
+      "verification": "deterministic"
+    },
+    "results/gate_t3a_screen_v1.stamp.json": {
+      "sha256": "3623b704e55799a85bd0b63bbdcd339c358da6df0e493339800e8ec926933999",
+      "bytes": 494,
+      "verification": "provenance_stamp"
+    },
+    "results/handcode_v06_subsample.csv": {
+      "sha256": "28b2239ec7b0472d191dbec33819976b46aae04858875187da5779a0ac46d64a",
+      "bytes": 6485,
+      "verification": "human_input"
+    },
+    "results/handcode_v06_subsample.stamp.json": {
+      "sha256": "b7a1d1b14b2cb382f73b40ea0c72bedcf15b109bc7097e019343f973557d98ee",
+      "bytes": 609,
+      "verification": "provenance_stamp"
+    },
+    "results/human_audit_v24_KEY.csv": {
+      "sha256": "5469cabbddcdd7cc408af7ccf8525e64ec72d15a0aa5c66245923cd824a56e04",
+      "bytes": 2167,
+      "verification": "deterministic"
+    },
+    "results/human_audit_v24_KEY.stamp.json": {
+      "sha256": "1cd78056056a2b544b64d32064da4ea5211bd0d5017fe8d433fdc4862a5e97dc",
+      "bytes": 362,
+      "verification": "provenance_stamp"
+    },
+    "results/human_audit_v24_worksheet.csv": {
+      "sha256": "6db887ddebd7bf9e5ec2949373b8dd36cbaa8383674107d6e3d9ef2fab7e454f",
+      "bytes": 8282,
+      "verification": "deterministic"
+    },
+    "results/human_audit_v24_worksheet.stamp.json": {
+      "sha256": "266e787b8db2eaa71b9d9c9a13955d201b7266f86e9076f0a15dd744b0f5ce6f",
+      "bytes": 566,
+      "verification": "provenance_stamp"
+    },
+    "results/irr_v13.csv": {
+      "sha256": "8b09212065efbef9379b36fb5817b2267a65cad31eb74c7a5a51afa83b47ec11",
+      "bytes": 165,
+      "verification": "deterministic"
+    },
+    "results/irr_v13.stamp.json": {
+      "sha256": "5439af93dfbbe71a113cc60020f682c102aed4238f0a0699c631e9cdcd8716fd",
+      "bytes": 397,
+      "verification": "provenance_stamp"
+    },
+    "results/irr_v14.csv": {
+      "sha256": "6e97a3e4abc6f6d351b3c4cbae7bb071b5a475cf9a048713f8c46a8025ad108c",
+      "bytes": 213,
+      "verification": "deterministic"
+    },
+    "results/irr_v14.stamp.json": {
+      "sha256": "58fb3a9d99850f983c17d025bfa43656343af11a19f10dfc453a0a46aaa3e832",
+      "bytes": 417,
+      "verification": "provenance_stamp"
+    },
+    "results/irr_v15.csv": {
+      "sha256": "ce75a40e2d3cb58c41ba7de226658089a7a9a0441d55a7d167fabf64dce2fb5d",
+      "bytes": 213,
+      "verification": "deterministic"
+    },
+    "results/irr_v15.stamp.json": {
+      "sha256": "1c4c6053a18585b7b48f1681dc6cfb0814f4e789d5b4b1e83ceaeb2c954d1217",
+      "bytes": 417,
+      "verification": "provenance_stamp"
+    },
+    "results/known_items_v16.csv": {
+      "sha256": "f701be3ee06f519a7b0301175e970f0db94deabb55a15b8c28787f345fae3e3c",
+      "bytes": 904,
+      "verification": "deterministic"
+    },
+    "results/known_items_v16.stamp.json": {
+      "sha256": "4207af9107a37d33c802693986e988950ab6a0ac82a56f31d81703d45ee9d330",
+      "bytes": 444,
+      "verification": "provenance_stamp"
+    },
+    "results/loo_gate_v08.csv": {
+      "sha256": "e63ad6cda47b38709b1fe7f2714a14492f3e816402458f12d12360fe075aadb6",
+      "bytes": 298,
+      "verification": "deterministic"
+    },
+    "results/loo_gate_v08.stamp.json": {
+      "sha256": "1fedd0eaa0f3eee12fd2ae974d739ab33985be51b5c97831b17c769868e32886",
+      "bytes": 486,
+      "verification": "provenance_stamp"
+    },
+    "results/packet_defect_v14.csv": {
+      "sha256": "facf518a33331af24ea74a2e6e8f508394ccc430a6d7b731094a0f435c1b0b81",
+      "bytes": 260,
+      "verification": "human_input"
+    },
+    "results/packet_defect_v14.stamp.json": {
+      "sha256": "58b931d2d69fa8c5d98c2dacb0bc183f9202f7372aeefc850415f77be3743467",
+      "bytes": 404,
+      "verification": "provenance_stamp"
+    },
+    "results/reference_set_v18.csv": {
+      "sha256": "41e1e9751e933064044d11632da64d9ec995115391b83151ee2a7c248b00d917",
+      "bytes": 301,
+      "verification": "human_input"
+    },
+    "results/reference_set_v18.stamp.json": {
+      "sha256": "2ab737afc45e099388875c881b8bd8f95aac1cdcdff3e633d7368961620fd3d8",
+      "bytes": 326,
+      "verification": "provenance_stamp"
+    },
+    "results/retrieval_tests_v12.csv": {
+      "sha256": "4528fbcc2538c8dbc63e4d76e1fde3cd41525850d7cb753baa07f939c9458992",
+      "bytes": 525,
+      "verification": "deterministic"
+    },
+    "results/retrieval_tests_v12.stamp.json": {
+      "sha256": "547659ddd1a4530efca634b2b373e8fbd26e05c1bb78a3055a16e42808bcfae7",
+      "bytes": 788,
+      "verification": "provenance_stamp"
+    },
+    "results/retrieval_tests_v19.csv": {
+      "sha256": "9697d83b65cff80066196aaa0c7f8e89a1a7e60d5a16cd1fdcef53963f3207ab",
+      "bytes": 1327,
+      "verification": "deterministic"
+    },
+    "results/retrieval_tests_v19.stamp.json": {
+      "sha256": "60578ee7c207e2c8ee7a9cc918b6f1c9c8c99e74a92e2d2f11d94b9cc941973b",
+      "bytes": 848,
+      "verification": "provenance_stamp"
+    },
+    "results/sample_v02_frame.csv": {
+      "sha256": "059c8e3fe9dd7764570a30851c2bc7f238ee7bd276bd8e6884047afdfe9e85d0",
+      "bytes": 22158,
+      "verification": "superseded"
+    },
+    "results/sample_v02_frame.stamp.json": {
+      "sha256": "88d894c48a0b766403010528ade8b4c72216f73eb8b5e53370cb4b540ebfc8f5",
+      "bytes": 582,
+      "verification": "provenance_stamp"
+    },
+    "results/sample_v02_included.csv": {
+      "sha256": "2ee2aa592e53de0af5e7d2384670ffa4170e3b73142588bd476a0f27232822b0",
+      "bytes": 10045,
+      "verification": "superseded"
+    },
+    "results/sample_v02_included.stamp.json": {
+      "sha256": "e4b65c208b35b95221f6a33e394653fb107c87079d41ccced367b5fea792119e",
+      "bytes": 585,
+      "verification": "provenance_stamp"
+    },
+    "results/sample_v04_frame.csv": {
+      "sha256": "df3e937bc848de763e20d90ba3308cd2b16ee42b900da80a04db7760d62ab499",
+      "bytes": 55378,
+      "verification": "deterministic"
+    },
+    "results/sample_v04_frame.stamp.json": {
+      "sha256": "6d2beb419f0e2cce37068ee0a9e7115d817dd53a7bb69a15ca6b58d45d0ee2a2",
+      "bytes": 588,
+      "verification": "provenance_stamp"
+    },
+    "results/sample_v04_included.csv": {
+      "sha256": "8b994b6ecfa65a8f74a566e576afe02cce6898c4fc5ab14cb699b038df21e376",
+      "bytes": 34828,
+      "verification": "deterministic"
+    },
+    "results/sample_v04_included.stamp.json": {
+      "sha256": "ca24bf044a6df9a7100008a3fbce5230392916dbd2236268114e7152a98f8690",
+      "bytes": 591,
+      "verification": "provenance_stamp"
+    },
+    "results/scoped_extraction_v15.csv": {
+      "sha256": "c620b5348c43fb535fcbf5f9b0068ffad1427cc4a58ae526c266cd638f1f44c4",
+      "bytes": 5450,
+      "verification": "deterministic"
+    },
+    "results/scoped_extraction_v15.stamp.json": {
+      "sha256": "1140e579cdf2b8027553d2de6b946c1c72994fc4d703832858926232a278275f",
+      "bytes": 365,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v02_codes.csv": {
+      "sha256": "99d8fb255523d7a28b75c452ded9d76c7e04c6b91cf42acfd29ca40ed6d95817",
+      "bytes": 13654,
+      "verification": "superseded"
+    },
+    "results/screen_v02_codes.stamp.json": {
+      "sha256": "345cde76ea28164ac7d567aa5c944e2efffdd687faaaefdf85daa06f7ce9d992",
+      "bytes": 386,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v02_evidence.csv": {
+      "sha256": "a5472ff2d8b31241ad81642e6520e412dae4dd291cf1085a1b2ff13a8e061627",
+      "bytes": 7435,
+      "verification": "superseded"
+    },
+    "results/screen_v02_evidence.stamp.json": {
+      "sha256": "3b474d6cc1188c05f171683a2eb2a1bf30a92f9ab49d4f69611c067ab29f2446",
+      "bytes": 389,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v02_outcome.csv": {
+      "sha256": "587b2f93f5a9b223e67021de58969166f82641f05015ae2def8d8f19ad389cd2",
+      "bytes": 281,
+      "verification": "superseded"
+    },
+    "results/screen_v02_outcome.stamp.json": {
+      "sha256": "342fed9c37565d94ca4a95fb7b2ef90728294504e3454f7cd3d11f4a309dec6e",
+      "bytes": 388,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v04_codes.csv": {
+      "sha256": "905620f7243eb2f1b5d0a535bbb635db72188082bac67c9e486a1cd395174483",
+      "bytes": 55725,
+      "verification": "superseded"
+    },
+    "results/screen_v04_codes.stamp.json": {
+      "sha256": "add88aa78193d6710df7be9b3322bb7e488984aae354d09bdee602ead50ccea6",
+      "bytes": 381,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v04_evidence.csv": {
+      "sha256": "7c7eb0b7ef6dfa343d7e9734943c674763b4d6c1ac52d022068b7e6115531754",
+      "bytes": 85234,
+      "verification": "superseded"
+    },
+    "results/screen_v04_evidence.stamp.json": {
+      "sha256": "824a118c2de3c90773fccef51666b66d85cc8b9ec5881aa013da6a75de603441",
+      "bytes": 384,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v04_outcome.csv": {
+      "sha256": "e9845f2bdc80975f42fd3510879e079e36a4f85465fc22de1fb5ffa9780091f0",
+      "bytes": 289,
+      "verification": "superseded"
+    },
+    "results/screen_v04_outcome.stamp.json": {
+      "sha256": "d694dac942370512a8241c1459ab11249d04e399ca79fd69066ee65675038b57",
+      "bytes": 383,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v05_codes.csv": {
+      "sha256": "8ad12d46fe012357a646af455463e099e9fff04187d5e7941154b8c77c8b7109",
+      "bytes": 58320,
+      "verification": "superseded"
+    },
+    "results/screen_v05_codes.stamp.json": {
+      "sha256": "85287a65723e87101a735ccbb87e979f926f7938502935f55882e80298216a32",
+      "bytes": 389,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v05_evidence.csv": {
+      "sha256": "7c7eb0b7ef6dfa343d7e9734943c674763b4d6c1ac52d022068b7e6115531754",
+      "bytes": 85234,
+      "verification": "superseded"
+    },
+    "results/screen_v05_evidence.stamp.json": {
+      "sha256": "93874dbf52ec4da6041a36f414836e76fff59ae7506eac7623951a0dcdfdc78b",
+      "bytes": 392,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v05_outcome.csv": {
+      "sha256": "5c0fd3c874cf7a216321ec64bdc62bb7b5ca71a77fdc597bcea2b1310ec5ce00",
+      "bytes": 286,
+      "verification": "superseded"
+    },
+    "results/screen_v05_outcome.stamp.json": {
+      "sha256": "26b17d67100c68d195071c61a9fad0465a7231415452e08cbe3f9a8417e64ad8",
+      "bytes": 391,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v06_codes.csv": {
+      "sha256": "ae13fa3515fa68c659c81daed3577346cc2c226459da9a9cd3a4097116e780ac",
+      "bytes": 57115,
+      "verification": "deterministic"
+    },
+    "results/screen_v06_codes.stamp.json": {
+      "sha256": "09a797f87b630e285d239a037c7d0cdb65866df85c3e8eba94f439afa832b377",
+      "bytes": 389,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v06_evidence.csv": {
+      "sha256": "5a891e8ad3c9e5e44d7da19fef6ce37fe60bd58608595a7fe1e3262dff854590",
+      "bytes": 85927,
+      "verification": "deterministic"
+    },
+    "results/screen_v06_evidence.stamp.json": {
+      "sha256": "0e1fba7592dea97bb2023dd14707e0a1a17878106a05eb595e388842b07e846d",
+      "bytes": 392,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v06_outcome.csv": {
+      "sha256": "7c3727e2a10062d934398b55f8b1072a14a4d653eee05f63df3128dde50b8f77",
+      "bytes": 278,
+      "verification": "deterministic"
+    },
+    "results/screen_v06_outcome.stamp.json": {
+      "sha256": "ca49034a9ab8a900759d8a7c0de93528a90992138f2fe6a6a18233c2d9c404c3",
+      "bytes": 391,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v10_codes.csv": {
+      "sha256": "f9329a7c8af5f0f33ca0563d78c7e2ae239784ccfc8f57c768cfb27f2407dab9",
+      "bytes": 15924,
+      "verification": "superseded"
+    },
+    "results/screen_v10_codes.stamp.json": {
+      "sha256": "197edaa803e1514d2cc690f63e153084beccfa236d209d9b6a3e8fb0dca502c9",
+      "bytes": 380,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v10_evidence.csv": {
+      "sha256": "e68044f5e649f9d90a9c9f0c664a4b15bb4ce6b14f6af613d6b20d5c88e9ff9a",
+      "bytes": 18397,
+      "verification": "superseded"
+    },
+    "results/screen_v10_evidence.stamp.json": {
+      "sha256": "a75f966ff6d40605a684ce0ba8fd4efa080f408f505083d4c886dcfbe2a6b3f3",
+      "bytes": 383,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v10_outcome.csv": {
+      "sha256": "e14a6dd5a0f6e828cc43f099285f310f9bcd9ead79ceed27d8d62a96a1dd4ec2",
+      "bytes": 276,
+      "verification": "superseded"
+    },
+    "results/screen_v10_outcome.stamp.json": {
+      "sha256": "a6631ea3588210c97ca800fd2d3768043ff114b453d7bd87fb0bb8bc639c3539",
+      "bytes": 382,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v11_codes.csv": {
+      "sha256": "9e37577c578c358874c8dc9134c492b7eff7c6e0d0ccbd34bb76f43dc2822979",
+      "bytes": 48838,
+      "verification": "deterministic"
+    },
+    "results/screen_v11_codes.stamp.json": {
+      "sha256": "033ff90440d5023f3677a2354567b018886764ab1471edf25fc383574e2a6fe0",
+      "bytes": 421,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v11_evidence.csv": {
+      "sha256": "e3fe2e82fef672a4d31eb6a2b4a5b951c04f711c07f72ab5d1b2857d2c6f29b7",
+      "bytes": 55546,
+      "verification": "deterministic"
+    },
+    "results/screen_v11_evidence.stamp.json": {
+      "sha256": "e340d9dc15023112b11713d12f5228273edce53db89f6f335022dd0a72a0660c",
+      "bytes": 384,
+      "verification": "provenance_stamp"
+    },
+    "results/screen_v11_outcome.csv": {
+      "sha256": "00dbb8b4567124b235f1b0d2a168bfbf66e397eb220064345a36473c77dd4526",
+      "bytes": 278,
+      "verification": "deterministic"
+    },
+    "results/screen_v11_outcome.stamp.json": {
+      "sha256": "d14eb41e9f752b883c8e97a4599e28f3604c08557d3fb37ca9f91a200ab522f8",
+      "bytes": 383,
+      "verification": "provenance_stamp"
+    },
+    "results/specificity_v23.csv": {
+      "sha256": "168cdcd9bdf59d78c4328cca86dc750989affab25977263be2027feaa8713fb6",
+      "bytes": 262,
+      "verification": "deterministic"
+    },
+    "results/specificity_v23.stamp.json": {
+      "sha256": "4bf15d106b806a80ea7dcfe630d5ffe6166199255f8bef6b8f50f28d858c1288",
+      "bytes": 370,
+      "verification": "provenance_stamp"
+    },
+    "results/specificity_v23_rows.csv": {
+      "sha256": "8740c7f84ca7fcacb024ff1bb8ce24b499e97b14fa035e4e7de78596a8b0879c",
+      "bytes": 810,
+      "verification": "deterministic"
+    },
+    "results/specificity_v23_rows.stamp.json": {
+      "sha256": "3d3f06e03fd3fff87881550b3d28fce2b13d373b43faf713ba67817cc729cf60",
+      "bytes": 386,
+      "verification": "provenance_stamp"
+    },
+    "results/strata_v10_drawn.csv": {
+      "sha256": "52b9b8beabb7f5d6f5905151aa02535e1574af95ddfdee248e3fcf7142a4da2e",
+      "bytes": 10264,
+      "verification": "superseded"
+    },
+    "results/strata_v10_drawn.stamp.json": {
+      "sha256": "df3af7f80b562d8e49cc3aea1c93ae71f77862c49e99f1761b77f772f17f28c8",
+      "bytes": 472,
+      "verification": "provenance_stamp"
+    },
+    "results/strata_v11_drawn.csv": {
+      "sha256": "436b6bf781429185f76e251a4040e6004b11d0450ae0d8a8a6f824b1524a85af",
+      "bytes": 31049,
+      "verification": "deterministic"
+    },
+    "results/strata_v11_drawn.stamp.json": {
+      "sha256": "57cf49295c733b1e11465c9809d43d25c89be6bb41205f8292cb2462b2b3a55c",
+      "bytes": 488,
+      "verification": "provenance_stamp"
+    },
+    "results/v04_summary.csv": {
+      "sha256": "a6937295c3d39a06a0e2a335c4adfb4c121b13baed77dd6c5b1f1d97a3e7bb65",
+      "bytes": 284,
+      "verification": "superseded"
+    },
+    "results/v04_summary.stamp.json": {
+      "sha256": "c53290ad1cb23e95c23248f2bc4d7c04e21e71c9deef14a3bc999052d2d24d8d",
+      "bytes": 399,
+      "verification": "provenance_stamp"
+    },
+    "results/v05_summary.csv": {
+      "sha256": "c13dfaec442a8060ba3f3d787e506e691adc882e90ae0fa108d300e2346bce64",
+      "bytes": 299,
+      "verification": "superseded"
+    },
+    "results/v05_summary.stamp.json": {
+      "sha256": "9b83849e82692e8a4dde90ea784e993850815b69f044ccc33a13d8b223c9c46b",
+      "bytes": 336,
+      "verification": "provenance_stamp"
+    },
+    "results/v08_neighbourhood.csv": {
+      "sha256": "150fda0fe191e56d39eeec58c474172e96f9761002fdd57eb366f796e2508c50",
+      "bytes": 351,
+      "verification": "human_input"
+    },
+    "results/v08_neighbourhood.stamp.json": {
+      "sha256": "aa794d47929ca37985a366f8b32e4996ca2ffb832b4f13d83e5dac9786be4611",
+      "bytes": 423,
+      "verification": "provenance_stamp"
+    },
+    "results/v09_positive_set_summary.csv": {
+      "sha256": "dd4606b94d97a6779e1df248cba402d6899be07d6f130806be7a6a67dbcd3bf0",
+      "bytes": 284,
+      "verification": "human_input"
+    },
+    "results/v09_positive_set_summary.stamp.json": {
+      "sha256": "28c10523f2806133afdaf64bffbf29f12938a6594b71b9e120b7397fbcdecf67",
+      "bytes": 423,
+      "verification": "provenance_stamp"
+    },
+    "results/v11_summary.csv": {
+      "sha256": "75861f862aae149e2915bdc3141b22f4968d01e8c112717c546043339a2a7464",
+      "bytes": 583,
+      "verification": "human_input"
+    },
+    "results/v11_summary.stamp.json": {
+      "sha256": "89c3b9fdfa6ae1a5134828359939676438cdc06fb8768a5d7a402b0073ebda58",
+      "bytes": 416,
+      "verification": "provenance_stamp"
+    },
+    "results/v12_retrieval_summary.csv": {
+      "sha256": "7440d7d4764d1b303397c05c08c01ad1e845096229052a72dfbf06426aee8380",
+      "bytes": 340,
+      "verification": "human_input"
+    },
+    "results/v12_retrieval_summary.stamp.json": {
+      "sha256": "d1ceaeed4e693655f8f861c6585a5e4f59e2b800915a8183d2f5362e79fca7fe",
+      "bytes": 359,
+      "verification": "provenance_stamp"
+    },
+    "results/v15_summary.csv": {
+      "sha256": "9b7981af92052176826f6e709a25ce7cb89d751e819225e1733bc26d1a5ae145",
+      "bytes": 321,
+      "verification": "human_input"
+    },
+    "results/v15_summary.stamp.json": {
+      "sha256": "ae1aa9d338d8c681bf78747d8f25e7354de968b50face3ca2cc4a00231a6591c",
+      "bytes": 294,
+      "verification": "provenance_stamp"
+    },
+    "results/v17_fulltext_test.csv": {
+      "sha256": "23975138d91415a3d17c9999dc263956f634a792f296821edb6117360e08e111",
+      "bytes": 360,
+      "verification": "human_input"
+    },
+    "results/v17_fulltext_test.stamp.json": {
+      "sha256": "1266ee3b70a35a7f5db0fd5ef11bd6f8d3d504931a86474ce41c395a3d0be34b",
+      "bytes": 317,
+      "verification": "provenance_stamp"
+    },
+    "results/v18_adjudications.csv": {
+      "sha256": "6df17a95d137d9a15eddf54ce6e12ecbc39187b6a19ffc1f7d02a9add62d31de",
+      "bytes": 695,
+      "verification": "human_input"
+    },
+    "results/v18_adjudications.stamp.json": {
+      "sha256": "818e89453f129268658e5e54a609e9709a25fd2584239bcb2b54c1ed733ee24d",
+      "bytes": 630,
+      "verification": "provenance_stamp"
+    },
+    "results/v18_coder_vectors.csv": {
+      "sha256": "961d6851717f39a8916c42295c4e83d58b84a6630bfeccca02b552a7efb3c93e",
+      "bytes": 2211,
+      "verification": "deterministic"
+    },
+    "results/v18_coder_vectors.stamp.json": {
+      "sha256": "555242d6992bd1fca25216a6ba085c9aa2deed9fa0455532ad9231347d6c64fe",
+      "bytes": 545,
+      "verification": "provenance_stamp"
+    },
+    "results/v18_coder_vectors_handcopied_superseded.csv": {
+      "sha256": "7d5e58193eaf5a10acc2d83cce55571aed0590596fe9c6c43ecc2f5b3f1a79fb",
+      "bytes": 2213,
+      "verification": "superseded"
+    },
+    "results/v18_coder_vectors_handcopied_superseded.stamp.json": {
+      "sha256": "5ce1edd1e41277a5eda02bc03135e86d11b05e61069255e007cb2adba69c11a2",
+      "bytes": 605,
+      "verification": "provenance_stamp"
+    },
+    "results/v18_derived_stats.csv": {
+      "sha256": "b4ac7480f927e04af85d66f8f32b42e3a4d7213738f428478b9d871bc60640bd",
+      "bytes": 430,
+      "verification": "deterministic"
+    },
+    "results/v18_derived_stats.stamp.json": {
+      "sha256": "3da334f28549e65f48fbaa469ff556dbe6fdf1f3f04192225a5054ebc79b5d27",
+      "bytes": 460,
+      "verification": "provenance_stamp"
+    },
+    "results/v18_main_study.csv": {
+      "sha256": "80d28bd97cb7f62e83b9a16ede34696bea15c6bef2bdac84ed5cd32b3ad62d4d",
+      "bytes": 1779,
+      "verification": "human_input"
+    },
+    "results/v18_main_study.stamp.json": {
+      "sha256": "a968d2a6f93c52f8309f62a1f0094092325e7e66c2dcc2ef1dd39e64b7beb80c",
+      "bytes": 332,
+      "verification": "provenance_stamp"
+    },
+    "results/v18_negatives_gate.csv": {
+      "sha256": "a3a0a41ff4a47acb9d9fe3d28c52a3f54ab57e0d151fb3f36d7748f5171ec5e8",
+      "bytes": 535,
+      "verification": "human_input"
+    },
+    "results/v18_negatives_gate.stamp.json": {
+      "sha256": "10504756a8c5efbe79ad4e93e4c0147d6e97093bf6963463b6da446450f810f0",
+      "bytes": 328,
+      "verification": "provenance_stamp"
+    },
+    "results/v19_recall_summary.csv": {
+      "sha256": "c74348eccb2ecaa998964404b64cffb3405e8a02b4c8516a517e31661a922d10",
+      "bytes": 285,
+      "verification": "deterministic"
+    },
+    "results/v19_recall_summary.stamp.json": {
+      "sha256": "75abacf9929fc501128227a736faa4912cffa351cbcb7e1ef8ce02f29d4756b3",
+      "bytes": 374,
+      "verification": "provenance_stamp"
+    },
+    "results/v21_test_retest.csv": {
+      "sha256": "76eaab94dd8f0053b2746a784eebfd592e03fba1f2078bbe1d97edfaa803d1f1",
+      "bytes": 252,
+      "verification": "human_input"
+    },
+    "results/v21_test_retest.stamp.json": {
+      "sha256": "c64c6b669afb1773ea54260184d985770cec8bdcd646826d06d2f6c63bb69549",
+      "bytes": 368,
+      "verification": "provenance_stamp"
+    },
+    "results/validate_v04_confusion.csv": {
+      "sha256": "a968cca46525f30cc44ec0383964aa4f81672c226d73ac7abf5e839795335c32",
+      "bytes": 544,
+      "verification": "deterministic"
+    },
+    "results/validate_v04_confusion.stamp.json": {
+      "sha256": "f163fd8cfe3f3ffe24eb0bf94551805726bd6783deed9a9f45bc0fc7cfadb4bb",
+      "bytes": 351,
+      "verification": "provenance_stamp"
+    },
+    "results/validate_v04_handcodes.csv": {
+      "sha256": "ed9d0dad8832f141a080347b9c26c4ca2800ef59a0a2a3651a8a0a0d377a4d7f",
+      "bytes": 1002,
+      "verification": "human_input"
+    },
+    "results/validate_v04_handcodes.stamp.json": {
+      "sha256": "26c8304769685998b40c333639fa61779fcf4380927d58fcaaf0af8090abd977",
+      "bytes": 417,
+      "verification": "provenance_stamp"
+    },
+    "results/validate_v06_confusion.csv": {
+      "sha256": "09695ad01e8b363be6889011a47b04703ed7ef3bf50d7252155e7ef4eff85c17",
+      "bytes": 566,
+      "verification": "deterministic"
+    },
+    "results/validate_v06_confusion.stamp.json": {
+      "sha256": "452658e3ade0626791215b595676a75e4fdf9ed8f4b99b9636a11ead545a1fdd",
+      "bytes": 351,
+      "verification": "provenance_stamp"
+    },
+    "results/validate_v06_setB_handcodes.csv": {
+      "sha256": "200682f1bbf35bdcfb6ffcdddcc2b32a67308d5447a61c2213c772be14a3508a",
+      "bytes": 923,
+      "verification": "human_input"
+    },
+    "results/validate_v06_setB_handcodes.stamp.json": {
+      "sha256": "b77de4e699acdf361759b9c80bc08628c298b85f86637da4f5776851106101e2",
+      "bytes": 540,
+      "verification": "provenance_stamp"
+    },
+    "results/verified_positives_v09.csv": {
+      "sha256": "497d1965c08d20d7beab2dbf1c9dceaefd6bb1f3a3edc5180f7e2b1f192b739d",
+      "bytes": 2780,
+      "verification": "deterministic"
+    },
+    "results/verified_positives_v09.stamp.json": {
+      "sha256": "12a3d4659de5fbfc0dd021a72b5d8496baa2f6bbd2946115b214491848a7e1f0",
+      "bytes": 376,
+      "verification": "provenance_stamp"
+    }
+  },
+  "regeneration_records": [
+    {
+      "outputs": [
+        "results/evidence_v18_main_study.csv",
+        "results/evidence_v18_reference_set.csv",
+        "results/evidence_f016_negatives.csv",
+        "results/evidence_v16_negatives_initial.csv",
+        "results/evidence_v21_test_retest.csv",
+        "results/evidence_reconciliation.csv",
+        "results/evidence_coding_conditions.csv",
+        "results/coding_conditions_v22.csv",
+        "results/v18_coder_vectors.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/freeze_coder_evidence.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/evidence_v18_main_study.stamp.json",
+        "results/evidence_v18_reference_set.stamp.json",
+        "results/evidence_f016_negatives.stamp.json",
+        "results/evidence_v16_negatives_initial.stamp.json",
+        "results/evidence_v21_test_retest.stamp.json",
+        "results/evidence_reconciliation.stamp.json",
+        "results/evidence_coding_conditions.stamp.json",
+        "results/coding_conditions_v22.stamp.json",
+        "results/v18_coder_vectors.stamp.json"
+      ],
+      "note": "Reconciles the run records against the reported vectors and FAILS on any mismatch (backlog R-M01)."
+    },
+    {
+      "outputs": [
+        "figures/fig1_crossfamily.png",
+        "figures/fig1_crossfamily.pdf",
+        "figures/fig2_corpus_flow.png",
+        "figures/fig2_corpus_flow.pdf",
+        "figures/fig3_disagreement_matrix.png",
+        "figures/fig3_disagreement_matrix.pdf",
+        "figures/fig4_cascade.png",
+        "figures/fig4_cascade.pdf"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/build_figures_v28.py",
+      "oracle": "png_sha256_and_pdf_normalized",
+      "stamp_outputs": [
+        "figures/fig1_crossfamily.stamp.json",
+        "figures/fig2_corpus_flow.stamp.json",
+        "figures/fig3_disagreement_matrix.stamp.json",
+        "figures/fig4_cascade.stamp.json"
+      ]
+    },
+    {
+      "outputs": [
+        "results/adjudication_v26.csv",
+        "results/adjudication_v26_rows.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/adjudicate_mechanical_v26.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/adjudication_v26.stamp.json",
+        "results/adjudication_v26_rows.stamp.json"
+      ],
+      "note": "Checks T1 grounding and T3 arithmetic for BOTH families with the same code; T2/T4 are judgement and are left."
+    },
+    {
+      "outputs": [
+        "results/crossfamily_v25.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/derive_crossfamily_v25.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/crossfamily_v25.stamp.json"
+      ]
+    },
+    {
+      "outputs": [
+        "results/human_audit_v24_worksheet.csv",
+        "results/human_audit_v24_KEY.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/build_human_audit_worksheet_v24.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/human_audit_v24_worksheet.stamp.json",
+        "results/human_audit_v24_KEY.stamp.json"
+      ],
+      "note": "Blind worksheet for independent HUMAN verification of the decisive labels; stable negatives drawn at seed 20260828."
+    },
+    {
+      "outputs": [
+        "results/specificity_v23.csv",
+        "results/specificity_v23_rows.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/derive_specificity_v23.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/specificity_v23.stamp.json",
+        "results/specificity_v23_rows.stamp.json"
+      ],
+      "note": "Excludes every paper any frozen run calls an agreed positive (routine audit 2026-08-27 F3)."
+    },
+    {
+      "outputs": [
+        "results/v18_derived_stats.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/derive_v18_main_study.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/v18_derived_stats.stamp.json"
+      ]
+    },
+    {
+      "outputs": [
+        "results/a2_identifiability_v1.csv",
+        "results/a2_threshold_sensitivity_v1.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/a2_diagnostic_identifiability_audit.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/a2_identifiability_v1.stamp.json",
+        "results/a2_threshold_sensitivity_v1.stamp.json"
+      ]
+    },
+    {
+      "outputs": [
+        "results/a3_flagship_ledger_v1.csv",
+        "results/a3_block_split_v1.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/a3_flagship_provenance_audit.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/a3_flagship_ledger_v1.stamp.json",
+        "results/a3_block_split_v1.stamp.json"
+      ],
+      "note": "no verdict is produced; consistency artifacts only"
+    },
+    {
+      "outputs": [
+        "results/a4_temporal_ledger_v1.csv",
+        "results/a4_schedule_trace_v1.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/a4_temporal_ledger.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/a4_temporal_ledger_v1.stamp.json",
+        "results/a4_schedule_trace_v1.stamp.json"
+      ],
+      "note": "analytic sensitivity; no verdict"
+    },
+    {
+      "outputs": [
+        "results/bibliography_v20.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/build_bibliography_v20.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/bibliography_v20.stamp.json"
+      ],
+      "note": "NETWORK. Also writes refs_v20.bib, from retrieved metadata only."
+    },
+    {
+      "outputs": [
+        "results/retrieval_tests_v19.csv",
+        "results/v19_recall_summary.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/retrieval_tests_v19.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/retrieval_tests_v19.stamp.json",
+        "results/v19_recall_summary.stamp.json"
+      ],
+      "note": "NETWORK. Recall against the v18 \u00a76 agreed set of seven. The summary is now emitted by this script (routine F-06); it was hand-authored while its stamp already named this producer, so the eval gate was checking a generator that generated nothing. Its two historical figures are recomputed by re-running the preserved pre-F003 abstract reconstruction, so the claim about what that defect cost is itself measured rather than remembered."
+    },
+    {
+      "outputs": [
+        "results/known_items_v16.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/expand_known_items_v16.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/known_items_v16.stamp.json"
+      ],
+      "note": "NETWORK + gitignored pdf cache. Zero proposals from 24 candidates; see extractor_heldout_v16.csv for why."
+    },
+    {
+      "outputs": [
+        "results/scoped_extraction_v15.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/extract_scoped_v15.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/scoped_extraction_v15.stamp.json"
+      ],
+      "note": "Deterministic over the cached PDFs."
+    },
+    {
+      "outputs": [
+        "results/irr_v15.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/irr_v14.py",
+      "args": [
+        "results/coderA_codes_v15.txt",
+        "results/coderB_codes_v15.txt",
+        "results/irr_v15.csv"
+      ],
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/irr_v15.stamp.json"
+      ],
+      "note": "Deterministic given the two coders' hand-authored codes."
+    },
+    {
+      "outputs": [
+        "results/irr_v14.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/irr_v14.py",
+      "args": [
+        "results/coderA_codes_v14.txt",
+        "results/coderB_codes_v14.txt",
+        "results/irr_v14.csv"
+      ],
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/irr_v14.stamp.json"
+      ],
+      "note": "Deterministic given the two coders' hand-authored codes."
+    },
+    {
+      "outputs": [
+        "results/irr_v13.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/irr_v13.py",
+      "args": [
+        "/tmp/coder2_codes.txt"
+      ],
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/irr_v13.stamp.json"
+      ],
+      "note": "Second coder was a separate agent session; its codes are a HAND-AUTHORED input captured at results/coder2_codes_v13.txt and cannot be regenerated."
+    },
+    {
+      "outputs": [
+        "results/retrieval_tests_v12.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/retrieval_tests_v12.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/retrieval_tests_v12.stamp.json"
+      ],
+      "note": "NETWORK. Recomputes both retrieval tests on the VERIFIED positive set; MCUNet excluded by v09 adjudication."
+    },
+    {
+      "outputs": [
+        "results/strata_v11_drawn.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/draw_strata_v11.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/strata_v11_drawn.stamp.json"
+      ],
+      "note": "NETWORK. Four citation strata, 145 drawn."
+    },
+    {
+      "outputs": [
+        "results/screen_v11_codes.csv",
+        "results/screen_v11_evidence.csv",
+        "results/screen_v11_outcome.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/screen_strata_v11.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/screen_v11_codes.stamp.json",
+        "results/screen_v11_evidence.stamp.json",
+        "results/screen_v11_outcome.stamp.json"
+      ],
+      "note": "NETWORK. codes.csv carries a HAND ADJUDICATION (DietCNN corrected to TERM_LEVEL); re-running reverts it."
+    },
+    {
+      "outputs": [
+        "results/verified_positives_v09.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/verify_positives_v09.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/verified_positives_v09.stamp.json"
+      ],
+      "note": "NETWORK. Detector output; the adjudicated column is HAND-ADDED."
+    },
+    {
+      "outputs": [
+        "results/loo_gate_v08.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/loo_gate_v08.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/loo_gate_v08.stamp.json"
+      ],
+      "note": "NETWORK. Gate FAILED 0/4 -- no draw was made."
+    },
+    {
+      "outputs": [
+        "results/frame_sensitivity_v07.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/frame_sensitivity_v07.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/frame_sensitivity_v07.stamp.json"
+      ],
+      "note": "NETWORK. Gate FAILED 2/4 -- no draw was made."
+    },
+    {
+      "outputs": [
+        "results/screen_v06_codes.csv",
+        "results/screen_v06_evidence.csv",
+        "results/screen_v06_outcome.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/screen_sample_v06.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/screen_v06_codes.stamp.json",
+        "results/screen_v06_evidence.stamp.json",
+        "results/screen_v06_outcome.stamp.json"
+      ],
+      "note": "NETWORK-DEPENDENT. All v06 gates pass; k=0 and the test applied to only 4 of 74 papers."
+    },
+    {
+      "outputs": [
+        "results/validate_v06_confusion.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/validate_coder_v06.py",
+      "args": [
+        "--compare"
+      ],
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/validate_v06_confusion.stamp.json"
+      ],
+      "note": "Set B, 10/10 -- but contains NO positive cases, so it tests specificity only"
+    },
+    {
+      "outputs": [
+        "results/validate_v04_confusion.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/validate_coder_v04.py",
+      "args": [
+        "--compare"
+      ],
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/validate_v04_confusion.stamp.json"
+      ],
+      "note": "reads the hand-authored codes; deterministic given them"
+    },
+    {
+      "outputs": [
+        "results/sample_v04_frame.csv",
+        "results/sample_v04_included.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/draw_sample_v04.py",
+      "oracle": "not_byte_reproducible",
+      "stamp_outputs": [
+        "results/sample_v04_frame.stamp.json",
+        "results/sample_v04_included.stamp.json"
+      ],
+      "note": "NETWORK-DEPENDENT (live API)."
+    },
+    {
+      "outputs": [
+        "results/gate_t3a_screen_v1.csv"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/gate_t3a_screen.py",
+      "oracle": "sha256",
+      "stamp_outputs": [
+        "results/gate_t3a_screen_v1.stamp.json"
+      ],
+      "note": "kill gate; reads external artifacts read-only"
+    },
+    {
+      "outputs": [],
+      "intermediate_outputs": [
+        "results/figure/a2/a2_diagnostic_limits_v1.png",
+        "results/figure/a2/a2_diagnostic_limits_v1.pdf"
+      ],
+      "interpreter": "/home/wjeong/envs/wjeong_audited_guarantees/bin/python",
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "script": "experiments/a2_diagnostic_identifiability_figure.py",
+      "oracle": "png_sha256_and_pdf_normalized",
+      "encryption_stage": {
+        "outputs": [
+          "results/figure/a2/a2_diagnostic_limits_v1.png.gpg",
+          "results/figure/a2/a2_diagnostic_limits_v1.pdf.gpg"
+        ],
+        "script": "scripts/vault.sh lock",
+        "status": "BLOCKED -- scripts/vault.sh and ~/.paper_vault_pass do not exist, so the .gpg artifacts have NO complete regeneration path. Removal-first verification proved this: the generator recreates the plaintext figures and cannot recreate the ciphertext. Do not record a .gpg as regenerable until the vault stage exists."
+      }
+    }
+  ],
+  "retired_instruments": [
+    "experiments/draw_sample_v02.py",
+    "experiments/screen_sample_v02.py",
+    "experiments/screen_sample_v04.py",
+    "experiments/screen_sample_v05.py",
+    "experiments/summarise_v04.py",
+    "experiments/summarise_v05.py"
+  ],
+  "hand_authored": [
+    "results/handcode_v06_subsample.csv",
+    "results/coder2_codes_v13.txt",
+    "results/coderA_codes_v14.txt",
+    "results/coderA_codes_v15.txt",
+    "results/coderB_codes_v15.txt",
+    "evidence/protocols/v18_main_study.executed.js",
+    "evidence/protocols/v18_main_study.ABANDONED_require_fs.js",
+    "evidence/protocols/v18_reference_set.executed.js",
+    "evidence/protocols/v21_test_retest.executed.js",
+    "evidence/protocols/f016_negatives_rerun.executed.js",
+    "evidence/protocols/v16_negatives_initial.executed.js",
+    "evidence/workflow_runs/v18_main_study_20260813.json",
+    "evidence/workflow_runs/v18_reference_set_20260813.json",
+    "evidence/workflow_runs/v21_test_retest_20260815.json",
+    "evidence/workflow_runs/f016_negatives_rerun_20260815.json",
+    "evidence/workflow_runs/v16_negatives_initial_20260813.json",
+    "results/v21_test_retest.csv",
+    "results/v21_test_retest.stamp.json",
+    "results/v18_coder_vectors.stamp.json",
+    "results/reference_set_v18.csv",
+    "results/reference_set_v18.stamp.json",
+    "results/v18_negatives_gate.csv",
+    "results/v18_negatives_gate.stamp.json",
+    "results/v18_main_study.csv",
+    "results/v18_main_study.stamp.json",
+    "results/v17_fulltext_test.csv",
+    "results/v17_fulltext_test.stamp.json",
+    "results/crossfamily_v25_codes.csv",
+    "results/crossfamily_v25_codes.stamp.json",
+    "results/v18_adjudications.csv",
+    "results/v18_adjudications.stamp.json",
+    "results/extractor_heldout_v16.csv",
+    "results/extractor_heldout_v16.stamp.json",
+    "results/v15_summary.csv",
+    "results/v15_summary.stamp.json",
+    "results/extraction_attempts_v15.csv",
+    "results/extractor_heldout_v16.csv",
+    "results/extractor_heldout_v16.stamp.json",
+    "results/extraction_attempts_v15.stamp.json",
+    "results/coderB_codes_v14.txt",
+    "results/packet_defect_v14.csv",
+    "results/packet_defect_v14.stamp.json",
+    "results/v08_neighbourhood.csv",
+    "results/v09_positive_set_summary.csv",
+    "results/v11_summary.csv",
+    "results/v12_retrieval_summary.csv",
+    "results/v12_retrieval_summary.stamp.json",
+    "results/dietcnn_additivity_v12.csv",
+    "results/dietcnn_additivity_v12.stamp.json",
+    "results/v11_summary.stamp.json",
+    "results/v09_positive_set_summary.stamp.json",
+    "results/v08_neighbourhood.stamp.json",
+    "results/handcode_v06_subsample.stamp.json",
+    "results/validate_v04_handcodes.csv",
+    "results/validate_v04_handcodes.stamp.json",
+    "results/validate_v06_setB_handcodes.csv",
+    "results/validate_v06_setB_handcodes.stamp.json"
+  ],
+  "superseded": [
+    "results/f016_specificity.csv",
+    "results/f016_specificity.stamp.json",
+    "results/v18_coder_vectors_handcopied_superseded.csv",
+    "results/strata_v10_drawn.csv",
+    "results/screen_v10_codes.csv",
+    "results/screen_v10_evidence.csv",
+    "results/screen_v10_outcome.csv",
+    "results/screen_v04_codes.csv",
+    "results/screen_v04_evidence.csv",
+    "results/screen_v04_outcome.csv",
+    "results/v04_summary.csv",
+    "results/screen_v05_codes.csv",
+    "results/screen_v05_evidence.csv",
+    "results/screen_v05_outcome.csv",
+    "results/v05_summary.csv",
+    "results/sample_v02_frame.csv",
+    "results/sample_v02_included.csv",
+    "results/screen_v02_codes.csv",
+    "results/screen_v02_evidence.csv",
+    "results/screen_v02_outcome.csv"
+  ],
+  "artifact_invariant": "every tracked result artifact is live-and-manifested or withdrawn-and-registered",
+  "unaccounted_artifacts": [],
+  "note": "Any number quoted from this repo must match this manifest. T3's measurement layer is INACTIVE: no active artifact carries Provenance.MEASURED, and A5's peak is WITHDRAWN, not merely environment-dependent. See results/WITHDRAWN.json."
+}

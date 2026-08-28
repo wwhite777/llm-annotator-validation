@@ -1,0 +1,11 @@
+{
+  "artifact": "v12_retrieval_summary.csv",
+  "config": {
+    "positive_set": "v09 verified only; MCUNet excluded by adjudication"
+  },
+  "config_sha256": "bf7c6155f91fe1f557ec264e94229e8d223e6861c1604ec9c44bec9338306c5d",
+  "dirty": true,
+  "generator": "retrieval_tests_v12.py",
+  "git_commit": "eec0f9d402ce4f3155e81f2c2b20b0e7b5a40283",
+  "seed": null
+}

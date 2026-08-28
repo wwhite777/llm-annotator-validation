@@ -1,0 +1,11 @@
+{
+  "artifact": "f016_specificity.csv",
+  "config": {
+    "note": "both main-study coders on the negatives; TinyTL excluded as a known true positive"
+  },
+  "config_sha256": "a468b8294da477f86b34ccd24aac7451ef9b6dc5f4e6b2d33bb99b5f9c282904",
+  "dirty": true,
+  "generator": "t3-f016-negatives-both-coders workflow",
+  "git_commit": "b33c0789bdaa6f081642fb5833e483dd2b0190a3",
+  "seed": null
+}

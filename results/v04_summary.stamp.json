@@ -1,0 +1,15 @@
+{
+  "artifact": "v04_summary.csv",
+  "config": {
+    "derived_from": [
+      "screen_v04_codes.csv",
+      "validate_v04_handcodes.csv",
+      "validate_v04_confusion.csv"
+    ]
+  },
+  "config_sha256": "e3a887f88f1e9b8e89acc2fa8e77621c8ca13e31ca8cba66a4205d3973e4452f",
+  "dirty": true,
+  "generator": "summarise_v04.py",
+  "git_commit": "c9f91bd7a9341b78fc73ff95982cc7e1c0b11050",
+  "seed": null
+}

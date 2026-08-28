@@ -1,0 +1,18 @@
+community,paper,status,n_units,n_phrases,evidence,adjudicated,adjudication_note
+hpc-systems,ZeRO,POSITIVE,26,1,"lassify it into two parts: 1) For large models, the majority of the memory is occupied by model states which include the optimizer states (such as mom",VERIFIED,'classify it into two parts ... memory is occupied by model states which include the optimizer states' -- decomposition of a memory total into named parts
+hpc-systems,ZeRO-Offload,POSITIVE,9,4,"g the mem- ory boundaries of single GPU/accelerator device by splitting the model states (parameters, gradients and optimizer states) across multiple ",VERIFIED,"'model states (parameters, gradients and optimizer states)' -- names the three components"
+hpc-systems,Megatron-LM,REJECTED,5,0,,REJECTED_BY_DETECTOR,
+hpc-systems,GPipe,REJECTED,17,0,,REJECTED_BY_DETECTOR,
+hpc-systems,ActRecompute,POSITIVE,5,1,"scale towards trillions of parameters, model parallelism is required to distribute model parameters, activations, and optimizer state across devices f",REJECTED_ON_READ,"detector false positive: the phrase lists components in the context of DISTRIBUTING them across devices, not decomposing a published total; 5 byte figures, decomposition is symbolic in s,b,h"
+ml-methods,Sohoni-LowMemory,POSITIVE,22,7,"We categorize each component of memory as one of the following: (1) model memory, which consists of the model parameters, (2) optimizer memory, which ",VERIFIED,'We categorize each component of memory as one of the following: (1) model memory ... (2) optimizer memory' -- explicit taxonomy
+ml-methods,Checkmate,REJECTED,14,0,,REJECTED_BY_DETECTOR,
+ml-methods,vDNN,REJECTED,31,0,,REJECTED_BY_DETECTOR,
+ml-methods,MONeT,REJECTED,32,0,,REJECTED_BY_DETECTOR,
+ml-methods,Sublinear,REJECTED,1,0,,REJECTED_BY_DETECTOR,
+embedded,MCUNet,REJECTED,53,0,,REJECTED_BY_DETECTOR,
+embedded,MCUNetV3-256KB,POSITIVE,47,1,"As such, we trace the dependency of all tensors (weights, gradients, activation) and reorder the operators, so that some operators can be fused to red",REJECTED_ON_READ,"detector false positive: 'trace the dependency of all tensors ... reorder the operators' is about operator fusion; its memory table reports per-method figures with reduction factors (5.7MB / 2.9MB 2.0x / 335KB), not components"
+embedded,TinyTL,REJECTED,54,0,,REJECTED_BY_DETECTOR,
+embedded,MicroNets,REJECTED,53,0,,REJECTED_BY_DETECTOR,
+ml-methods,LoRA,REJECTED,11,0,,REJECTED_BY_DETECTOR,
+ml-methods,GaLore,REJECTED,8,0,,REJECTED_BY_DETECTOR,
+(external),DNNMem,POSITIVE,,,"Table 2 classifies every byte into weight / in-out / ephemeral tensor / resident buffer, validated against measured peak",VERIFIED,"ESEC/FSE 2020; surfaced by an external referee, confirmed by first-party abstract + referee retrieval"

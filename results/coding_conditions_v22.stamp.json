@@ -1,0 +1,13 @@
+{
+  "artifact": "coding_conditions_v22.csv",
+  "config": {
+    "note": "structural conditions, computed from the run record; prompts reconstructed in full from the protocol",
+    "protocol": "evidence/protocols/v18_main_study.executed.js",
+    "protocol_sha256": "aba2c111023b76a94a00f6e8719e43df4a84d9b3893dc20970577cd676fd7b9f"
+  },
+  "config_sha256": "22d852f5a7b34d2ebc1314f8d9e4a7b7826f1466575b93e4ef265ea1c466ebec",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

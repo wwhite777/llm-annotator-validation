@@ -1,0 +1,34 @@
+{
+  "artifact": "retrieval_tests_v12.csv",
+  "config": {
+    "excluded": "MCUNet -- rejected by v09 first-party reading",
+    "positive_set": [
+      "ZeRO",
+      "ZeRO-Offload",
+      "DNNMem",
+      "Sohoni"
+    ],
+    "terms_v04": [
+      "memory footprint",
+      "peak memory",
+      "activation memory",
+      "SRAM"
+    ],
+    "terms_v07": [
+      "memory footprint",
+      "peak memory",
+      "activation memory",
+      "SRAM",
+      "GPU memory",
+      "memory consumption",
+      "memory usage",
+      "model states",
+      "memory breakdown"
+    ]
+  },
+  "config_sha256": "cbeebdd479fbffbb166b8700f4eb88f7ac8a6b76626d0d229800d4dadf33912a",
+  "dirty": true,
+  "generator": "retrieval_tests_v12.py",
+  "git_commit": "eec0f9d402ce4f3155e81f2c2b20b0e7b5a40283",
+  "seed": null
+}

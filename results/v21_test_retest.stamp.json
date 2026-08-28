@@ -1,0 +1,12 @@
+{
+  "artifact": "v21_test_retest.csv",
+  "config": {
+    "coder": "coder-A role re-run in fresh sessions",
+    "preregistration": "v21"
+  },
+  "config_sha256": "69e5a06ada987d7f4bb3b0b5f55fd9b75bb9c3db9a324108da065a6b4439ff1a",
+  "dirty": true,
+  "generator": "t3-v21-test-retest workflow",
+  "git_commit": "e8e05ed2e21bc71d6391fdec70f334a5069273a7",
+  "seed": null
+}

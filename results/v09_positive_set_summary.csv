@@ -1,0 +1,12 @@
+quantity,value
+candidates_screened,16
+detector_positive,6
+verified_on_read,4
+detector_false_positives,2
+verified_hpc_systems,2
+verified_software_eng,1
+verified_ml_methods,1
+verified_embedded,0
+embedded_candidates,4
+embedded_byte_figures_total,207
+independent_groups_max,3

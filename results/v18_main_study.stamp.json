@@ -1,0 +1,11 @@
+{
+  "artifact": "v18_main_study.csv",
+  "config": {
+    "note": "positive_jaccard corrected after F013"
+  },
+  "config_sha256": "b80ce21a0dc1c21e08ea4321d6855343e77e07f288832e1c864191c1038da53d",
+  "dirty": true,
+  "generator": "v18 + audit corrections",
+  "git_commit": "e58c7b9e99077cd4e2a9029762dfb3ff28d0730d",
+  "seed": null
+}

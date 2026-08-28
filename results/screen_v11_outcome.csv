@@ -1,0 +1,15 @@
+quantity,value
+n_considered_in_frame,326
+n_drawn,145
+n_fetch_blocked,86
+n_no_resource_claim,15
+n_usable,44
+k_term_level,0
+n_total_only,44
+n_ambiguous,0
+k_over_n,0.0
+wilson95_low,0.0
+wilson95_high,0.0803
+wilson95_low_pct,0.0
+wilson95_high_pct,8.0
+k_over_n_pct,0.0

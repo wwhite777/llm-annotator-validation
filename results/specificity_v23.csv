@@ -1,0 +1,9 @@
+quantity,value
+negatives_presented,8
+contradicted_across_runs,3
+uncontradicted_negatives,5
+false_positives_on_uncontradicted,0
+specificity,1.0
+false_negatives_against_reference_labels,2
+superseded_true_negatives_claim,7
+superseded_specificity_claim,1.0

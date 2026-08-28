@@ -1,0 +1,60 @@
+openalex_id,coderA,coderB,coderA_flags,coderB_flags,total_quote,components,sum_check,evidence_captured
+W3202388704,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4414116693,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4396833660,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4400951158,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4417491017,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4385764034,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3211899359,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3086170896,TOTAL_ONLY,TERM_LEVEL,NYYY,YYYY,"NONE — nearest candidate is an installed hardware-capacity spec for the proposed box, not a system/model memory total: ""With the configuration shown, up to 5.5TB of memor","HBM2E memory = 1.5TB (Table XIV; 6 stacks, 96GB/chip x 16 chips) | DDR4 bulk memory = 4TB (1-channel, up to 256GB 3D TSV DIMM x 16 chips) — both are provisioned hardware ","1.5TB + 4.0TB = 5.5TB vs stated 5.5TB (0% error), and 1.5/5.5 = 27.3% matches the stated ""27% would be fast HBM"", so T2/T3/T4 would pass on arithmetic and single-artifact",quote+components+sum
+W7130502443,TERM_LEVEL,TERM_LEVEL,,,The peak VRAM usage during training of the 1.1 billion parameter TinyLlama model has been reduced from 17.6 GB to 6.6 GB.,"Pweight (model weights, FP16)=2 Byte per parameter | Pgrad (gradients, FP16)=2 Byte per parameter | Popt (AdamW optimizer states, momentum+variance)=~2 Byte per parameter","Paper's own Eq.2 arithmetic: M = 1.1e9 x (2 + 2 + 2) bytes / 1e9 = 1.1 x 6 = 6.6 GB, matching the stated 6.6 GB peak/per-client VRAM total exactly (0% deviation). Cross-c",quote+components+sum
+W3213938204,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4387803927,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3159351344,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W7129409960,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4385573648,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4400009261,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4405376708,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4414343946,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W3112475255,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W4306801122,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4403702038,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3210239237,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4400322767,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3147036542,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3214727809,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4210597842,TOTAL_ONLY,NO_RESOURCE_CLAIM,NNNN,NNNN,,,,flags only
+W4362673027,AMBIGUOUS,AMBIGUOUS,,,,,,code only
+W4407184949,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4367555175,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W4396775772,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3192348266,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4210292558,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W3159395934,AMBIGUOUS,AMBIGUOUS,,,,,,code only
+W3208617247,TERM_LEVEL,TERM_LEVEL,,,"Sec. 3.2: ""We denote the memory footprint as 𝑀𝑑 and 𝑀𝑏 for stashing activations in a dense format and bitmap format respectively. For single-precision (FP32), the mem","non-zero activation value vector = 4 bytes x non-zero activations (at 50% sparsity of 2,408,448 elements: 4 x 1,204,224 = 4,816,896 B = 4.59 MB) | bitmap index field = 1 ","Table 1, tensor 16x3x224x224 = 2,408,448 elements, 50% non-zeros: values 4 x 1,204,224 = 4,816,896 B; bitmap 2,408,448/8 = 301,056 B; sum = 5,117,952 B = 4.881 MiB vs sta",quote+components+sum
+W2984315581,TERM_LEVEL,TERM_LEVEL,,,"Table 2 (N=512, RoBERTa-1seq), column ""Memory (per GPU, GB)"": ""9.73"" [same run described in Sec. 2.1: ""Figure 1(a) shows the profiling result for a single GPU, where the ","model memory=0.21 GB (2.1%) | optimizer memory=1.03 GB (10.3%) | activation memory=8.49 GB (87.6%) | [sub-split of activation, Table 1, N=512, b=8: O(N) component=4.83 GB",0.21 + 1.03 + 8.49 = 9.73 GB vs stated total 9.73 GB per GPU -> 0.0% error. Activation sub-split: 4.83 + 3.66 = 8.49 GB = activation term exactly. Consistency check on th,quote+components+sum
+W3000181403,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W2997710335,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3157863280,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W2976872728,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3036438999,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3138479315,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3105909918,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W3170460529,TERM_LEVEL,TERM_LEVEL,,,"Figure 4(b) ""memory matrix M (MB)"" cell for dataset 1 (CIFAR-10) x configuration a: ""181"" — the quantity defined in Section 3.1 as ""The total memory consists of memory ne","Figure 5 (ResNet-18 on CIFAR-10, batch size 32) — low precision: activations=136 MB | optimizer=37 MB | weights=6 MB; full precision: activations=872 MB | optimizer=85 MB","Low-precision run: 136 + 37 + 6 = 179 MB vs stated total 181 MB (Fig. 4(b), CIFAR-10 x config a = Format A (3,1) 5-bit for activations/weights, Format B (6,7) 14-bit for ",quote+components+sum
+W3207770598,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3171089140,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W2996232440,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W2972078341,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3173063387,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4213112742,TOTAL_ONLY,AMBIGUOUS,YNNN,YYNY,,,,flags only
+W2994673210,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W2986943082,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W3105437945,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,,,,,,code only
+W3096998353,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4414765542,NO_RESOURCE_CLAIM,TOTAL_ONLY,NNNN,NNNN,,,,flags only
+W4388579061,TERM_LEVEL,TERM_LEVEL,,,Total number of parameters: 478.150 (478 neurons and 477.672 weights),Conv2D 32 (7x7) s=2=1600 | Inception Block (total)=11408 [32 (1x1)=1056 | 8 (1x1)=264 | 8 (1x1)=264 | 32 (3x3)=2336 | 32 (5x5)=6432 | 32 (1x1) after MaxPool2D (3x3)=1056],"Top level: 1600 + 11408 + 1548 + 12644 + 121220 + 329730 = 478150, vs stated total 478.150 (= 478,150, European decimal separator). Exact match, 0.00% deviation. Inceptio",quote+components+sum
+W4391607015,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4376122835,TERM_LEVEL,TERM_LEVEL,,,Total: 23 LUTs of size 14MB. Note that this is the final size of the DietVGG-11 model.,conv_lut=80KB | fc_lut=92KB | add_lut=392KB | relu_lut=4KB | centroid_lut=4KB | c1_sym_filter=4KB | c2_sym_filter=96KB | c3_sym_filter=392KB | c4_sym_filter=748KB | c5_sy,Main LUTs: 80+92+392+4+4 = 572 KB. Filter LUTs (1MB=1024KB): 4+96+392+748+1638.4+3276.8+3276.8+3276.8+8 = 12716.8 KB. Bias LUTs: 48+88+140+140+224+256+220+204+8 = 1328 KB,quote+components+sum
+W3175549063,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4386355230,TOTAL_ONLY,TOTAL_ONLY,,,,,,code only
+W4214951654,AMBIGUOUS,AMBIGUOUS,,,,,,code only

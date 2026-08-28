@@ -1,0 +1,11 @@
+{
+  "artifact": "adjudication_v26.csv",
+  "config": {
+    "note": "T2/T4 are judgement and are not adjudicated here"
+  },
+  "config_sha256": "3afae9daaf73b3b8b83ebdec88e50af664f8a86910e438c080b534f10e116dd5",
+  "dirty": true,
+  "generator": "adjudicate_mechanical_v26.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}

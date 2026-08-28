@@ -1,0 +1,13 @@
+boundary,allocated_bytes,allocated_kib
+fwd_end_block0,17767424,17351.0
+fwd_end_block1,18031616,17609.0
+fwd_end_block2,18198528,17772.0
+fwd_end_block3,18283520,17855.0
+fwd_end_block4,18284544,17856.0
+forward_complete,18286080,17857.5
+bwd_end_block4,18305024,17876.0
+bwd_end_block3,18484736,18051.5
+bwd_end_block2,18427392,17995.5
+bwd_end_block1,18394624,17963.5
+backward_complete,18019328,17597.0
+after_opt_step,18019328,17597.0

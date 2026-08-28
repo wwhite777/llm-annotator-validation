@@ -1,0 +1,13 @@
+{
+  "artifact": "irr_v13.csv",
+  "config": {
+    "coder2": "separate agent session, blind to codes and hypothesis; same model family",
+    "floor": 0.6,
+    "preregistration": "v13"
+  },
+  "config_sha256": "85acbe5e47dc2449d8317d5d6fb96e19e39cf748002b9534247ce85bf2ae50c4",
+  "dirty": true,
+  "generator": "irr_v13.py",
+  "git_commit": "fa171377b9c43e15c2bec9d0bff22a35ccb7959d",
+  "seed": null
+}

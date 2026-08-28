@@ -1,0 +1,12 @@
+{
+  "artifact": "v05_summary.csv",
+  "config": {
+    "derived_from": "screen_v05_codes.csv",
+    "tolerance": 0.05
+  },
+  "config_sha256": "098c98c1b1a35bdcdd4cdc8996908a22b6d11da52bf39caa3fad52e38ef32d11",
+  "dirty": true,
+  "generator": "summarise_v05.py",
+  "git_commit": "5d67812a025fc5494cfdd09dfe19094d320702e0",
+  "seed": null
+}

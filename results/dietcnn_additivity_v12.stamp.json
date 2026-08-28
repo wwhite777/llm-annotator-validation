@@ -1,0 +1,13 @@
+{
+  "artifact": "dietcnn_additivity_v12.csv",
+  "config": {
+    "claim": "Total: 23 LUTs of size 14MB",
+    "paper": "DietCNN",
+    "test": "preregistration_v06 \u00a72 additivity, 5% tolerance"
+  },
+  "config_sha256": "ed9e4d7c55cca2849f1497117ced51a6d1f29b83ac27caa9c3e3b9a1ab9b15e9",
+  "dirty": true,
+  "generator": "retrieval_tests_v12.py companion audit",
+  "git_commit": "eec0f9d402ce4f3155e81f2c2b20b0e7b5a40283",
+  "seed": null
+}

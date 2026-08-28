@@ -1,0 +1,14 @@
+{
+  "artifact": "evidence_v18_main_study.csv",
+  "config": {
+    "agents": 118,
+    "note": "59 papers x 2 blind coders, full text; author coded nothing",
+    "source": "v18_main_study_20260813.json",
+    "source_sha256": "09ff6dbc18712e0441e3b6cf26dd84ddee774d75eff8c3b9742fa21603da7b07"
+  },
+  "config_sha256": "97591ab384266238295c700fd881b20b78e5a2db4ff4efc27900b5d40a9f51ed",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

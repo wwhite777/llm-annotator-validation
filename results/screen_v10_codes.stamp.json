@@ -1,0 +1,13 @@
+{
+  "artifact": "screen_v10_codes.csv",
+  "config": {
+    "access_level": "M (manuscript only)",
+    "n_drawn": 48,
+    "preregistration": "v10 @ 3464906"
+  },
+  "config_sha256": "142e2e9dabce2570c107df3f3718d187bbd6db13218be276d091060d25031cdd",
+  "dirty": true,
+  "generator": "screen_strata_v10.py",
+  "git_commit": "3464906f431c9e4acc8c1c65dbd4c0b6f2b894f1",
+  "seed": null
+}

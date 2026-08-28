@@ -1,0 +1,9 @@
+ledger,term,value_kb,coverage_class
+sram_as_printed,"M_train printed total (Table 8, k=1)",507.0000,on_ledger
+sram_code_rederived,Mact  activations,56.0200,on_ledger
+sram_code_rederived,Mgrad gradients,151.5200,on_ledger
+sram_code_rederived,Mopt  optimizer state,303.0400,on_ledger
+sram_code_rederived,Mproxy proxy head (optional),56.3800,off_ledger
+sram_code_rederived,Mef error feedback (optional),75.7600,off_ledger
+derived,code re-derived Mcore,510.5800,derived
+declared,paper printed M_train,507.0000,declared

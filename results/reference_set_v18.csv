@@ -1,0 +1,14 @@
+quantity,value
+kappa,0.803
+agreement,0.875
+positive_jaccard,0.875
+candidates,16
+agreed_positives,7
+contested,2
+v09_claimed_positives,4
+v09_false_negatives,5
+v09_false_negative_rate,0.31
+sohoni_derived_model_mb,5.84
+sohoni_params_millions,1.46
+lora_adapter_total_gb,3.5
+lora_adapters,100

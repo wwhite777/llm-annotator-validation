@@ -1,0 +1,12 @@
+{
+  "artifact": "verified_positives_v09.csv",
+  "config": {
+    "n_candidates": 16,
+    "rule": "decomposition language AND >=5 unit-bound numbers"
+  },
+  "config_sha256": "9f5f31df069101d10ca8c6cfa27b5f64ab6779da587d621f9db6a0dfa1c683e8",
+  "dirty": true,
+  "generator": "verify_positives_v09.py",
+  "git_commit": "822cd610ef9c9cb9104560f61348ccead326784e",
+  "seed": null
+}

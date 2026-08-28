@@ -1,0 +1,13 @@
+{
+  "artifact": "fig4_cascade.pdf",
+  "config": {
+    "caption": "Each component and the check of a different kind that exposed its failure. No component was caught by the validation built for it. The row in bold is reported here for the first time.",
+    "font_pt": 9,
+    "greyscale": true
+  },
+  "config_sha256": "c5a5abf0b77fded3b6321845652ce49bf87c18c629e025ab7095ca7345d05834",
+  "dirty": true,
+  "generator": "build_figures_v28.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}

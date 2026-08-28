@@ -1,0 +1,11 @@
+{
+  "artifact": "extractor_heldout_v16.csv",
+  "config": {
+    "test": "v15 scoped extractor against known positives it was NOT calibrated on"
+  },
+  "config_sha256": "e18ee482eed98ea0f8062e6375ccc3cc337df81272b42e932af537b5d21e7168",
+  "dirty": true,
+  "generator": "v16 held-out test",
+  "git_commit": "b22e92b3d6df9d1790919ea8adf0cbedb1533224",
+  "seed": null
+}

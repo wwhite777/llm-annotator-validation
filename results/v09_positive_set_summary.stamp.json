@@ -1,0 +1,12 @@
+{
+  "artifact": "v09_positive_set_summary.csv",
+  "config": {
+    "adjudication": "first-party read of every detector hit",
+    "derived_from": "verified_positives_v09.csv"
+  },
+  "config_sha256": "69022afd05d03c899c8060693de39d8a6fa5c9e5c9e7aea218554e8ca40bb3e2",
+  "dirty": true,
+  "generator": "verify_positives_v09.py + manual adjudication",
+  "git_commit": "822cd610ef9c9cb9104560f61348ccead326784e",
+  "seed": null
+}

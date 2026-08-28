@@ -1,0 +1,15 @@
+quantity,value
+attempt1_backward_only_dietcnn_dev_pct,2.5
+attempt1_backward_only_dietcnn_ok,1
+attempt1_backward_only_4byte_components,0
+attempt1_backward_only_4byte_ok,0
+attempt2_bidirectional_dietcnn_dev_pct,60.1
+attempt2_bidirectional_dietcnn_components,41
+attempt2_bidirectional_dietcnn_ok,0
+attempt2_bidirectional_4byte_ok,1
+attempt3_contiguity_dietcnn_dev_pct,2.5
+attempt3_contiguity_dietcnn_components,23
+attempt3_contiguity_4byte_dev_pct,0.0
+attempt3_contiguity_both_ok,1
+gap_threshold_chars,260
+window_chars,1500

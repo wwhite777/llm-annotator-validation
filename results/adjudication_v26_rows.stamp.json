@@ -1,0 +1,13 @@
+{
+  "artifact": "adjudication_v26_rows.csv",
+  "config": {
+    "both_families": true,
+    "checked": "T1 grounding, T3 arithmetic",
+    "tolerance": 0.05
+  },
+  "config_sha256": "1e5f521e3abec23b1e9bc719c6d45b4c50d275c179bb35cd67a58eeec95b526e",
+  "dirty": true,
+  "generator": "adjudicate_mechanical_v26.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}

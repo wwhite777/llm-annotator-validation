@@ -1,0 +1,9 @@
+quantity,value
+candidates_screened,24
+candidates_fetched,24
+proposals,0
+calibration_cases,2
+calibration_found,2
+heldout_known_positives,3
+heldout_found,0
+heldout_recall,0.0

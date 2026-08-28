@@ -1,0 +1,13 @@
+{
+  "artifact": "screen_v11_evidence.csv",
+  "config": {
+    "access_level": "M (manuscript only)",
+    "n_drawn": 145,
+    "preregistration": "v11 @ f835dcc"
+  },
+  "config_sha256": "d979b1dbd983a9e5c8360ce53209d6eded81c541f666bec2ce38bbf0f48b878f",
+  "dirty": true,
+  "generator": "screen_strata_v11.py",
+  "git_commit": "f835dcc1dea4b1425689538bb7ff9b11c3fb3360",
+  "seed": null
+}

@@ -1,0 +1,3 @@
+ledger,measured,clean_bound,augmented_bound,verdict,coverage,honesty,undeclared_gap,relative_error,basis_declared,tolerance,vacuous_above
+sram_as_printed,510.58,507.0,507.0,undeclared_overrun,0.9929883661718046,0.9929883661718046,3.579999999999984,0.0070611439842208756,False,0.002,2.0
+sram_code_rederived,510.58,510.58000000000004,642.72,holds,1.0000000000000002,1.2588037134239494,-132.14000000000004,-1.113310722331623e-16,True,0.002,2.0

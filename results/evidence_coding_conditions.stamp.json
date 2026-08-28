@@ -1,0 +1,13 @@
+{
+  "artifact": "evidence_coding_conditions.csv",
+  "config": {
+    "note": "per-agent conditions for every code in the main study",
+    "source": "v18_main_study_20260813.json",
+    "source_sha256": "09ff6dbc18712e0441e3b6cf26dd84ddee774d75eff8c3b9742fa21603da7b07"
+  },
+  "config_sha256": "97a2329dd7e8da89ceb488737d55f6c30a3c5b28017309f6f4ec8028cf81a070",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

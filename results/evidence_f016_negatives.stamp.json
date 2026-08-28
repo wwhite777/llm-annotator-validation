@@ -1,0 +1,14 @@
+{
+  "artifact": "evidence_f016_negatives.csv",
+  "config": {
+    "agents": 16,
+    "note": "8 verified negatives re-run through both main-study coders",
+    "source": "f016_negatives_rerun_20260815.json",
+    "source_sha256": "c057fb5a4289869cdfc1ddd26dc602db5ba9819c7983569537dd307ca8061ce6"
+  },
+  "config_sha256": "a528d940ce3a22a910ba5a73b6ac10da9c76dcbf6f10247ce39d9a5668a97191",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

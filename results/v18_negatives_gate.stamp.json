@@ -1,0 +1,11 @@
+{
+  "artifact": "v18_negatives_gate.csv",
+  "config": {
+    "preregistration": "v18 \u00a72"
+  },
+  "config_sha256": "9e378856d24cf7b05faad272aea20443fde9768ac4fef6917d918b76bf0fc6c4",
+  "dirty": true,
+  "generator": "t3-v18-negatives-gate workflow",
+  "git_commit": "a1a60d97c32bd558b6d4bad071f6c80c05f1816b",
+  "seed": null
+}

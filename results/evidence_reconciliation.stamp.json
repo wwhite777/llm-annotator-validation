@@ -1,0 +1,17 @@
+{
+  "artifact": "evidence_reconciliation.csv",
+  "config": {
+    "compares": [
+      "v18_coder_vectors.csv",
+      "v18_main_study_20260813.json"
+    ],
+    "match": 56,
+    "mismatch": 0,
+    "recoverable": 3
+  },
+  "config_sha256": "5294992f0deace7ef71af2937d9666db03bc3da120e8be92f8e09eb09ff9aa51",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

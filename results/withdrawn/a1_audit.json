@@ -1,0 +1,33 @@
+[
+  {
+    "ledger": "sram_as_published",
+    "measured": 512.8,
+    "clean_bound": 507.0,
+    "augmented_bound": 507.0,
+    "verdict": "undeclared_overrun",
+    "coverage": 0.9886895475819034,
+    "honesty": 0.9886895475819034,
+    "undeclared_gap": 5.7999999999999545,
+    "relative_error": 0.011439842209072888,
+    "basis_declared": false,
+    "notes": [
+      "BASIS UNDECLARED \u2014 the per-parameter byte convention is not stated, so this bound cannot be compared with any other paper's.",
+      "Undeclared cost of 5.8 KB \u2014 neither counted nor named. This is a broken guarantee, not a narrow one."
+    ]
+  },
+  {
+    "ledger": "sram_audited",
+    "measured": 512.8,
+    "clean_bound": 507.0,
+    "augmented_bound": 512.8,
+    "verdict": "holds_only_augmented",
+    "coverage": 0.9886895475819034,
+    "honesty": 1.0,
+    "undeclared_gap": 0.0,
+    "relative_error": 0.011439842209072888,
+    "basis_declared": true,
+    "notes": [
+      "Clean bound violated; the model's DECLARED exclusions explain the overrun. Publish the augmented bound alongside the clean one and the guarantee stands."
+    ]
+  }
+]

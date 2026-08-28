@@ -1,0 +1,60 @@
+openalex_id,title,n_candidate_totals,best_total,n_components,sum_bytes,deviation_pct,additive
+W3202388704,8-bit Optimizers via Block-wise Quantization,0,,0,,,0
+W4414116693,A curriculum learning approach to training antibody language models,0,,0,,,0
+W4396833660,A Large Financial Chat Model,0,,0,,,0
+W4400951158,A study of pipeline parallelism in deep neural networks,0,,0,,,0
+W4417491017,A Survey on Accelerated Technologies for Mixture-of-Experts Model Training Syste,0,,0,,,0
+W4385764034,A Survey on Efficient Training of Transformers,0,,0,,,0
+W3211899359,A Survey on Green Deep Learning,0,,0,,,0
+W3086170896,"Accelerating Recommender Systems via Hardware ""scale-in""",0,,0,,,0
+W7130502443,Adversarial attack detection in resource-constrained environments: A stable and ,1,4bytes,2,4,0.0,1
+W3213938204,Amazon SageMaker Model Parallelism: A General and Flexible Framework for Large M,0,,0,,,0
+W4387803927,An Agenda for Multimodal Foundation Models for Earth Observation,0,,0,,,0
+W3159351344,An Efficient 2D Method for Training Super-Large Deep Learning Models,0,,0,,,0
+W7129409960,An efficient strategy for fine-tuning large language models,0,,0,,,0
+W4385573648,Analyzing the Limits of Self-Supervision in Handling Bias in Language,0,,0,,,0
+W4400009261,Architectural Insights and Training Methodology Optimization of Pangu-Weather,0,,0,,,0
+W4405376708,Architectural insights into and training methodology optimization of Pangu-Weath,0,,0,,,0
+W4414343946,Ares: Fair and Efficient Scheduling of Deep Learning Jobs with Elastic Fair Queu,0,,0,,,0
+W3112475255,A software engineering perspective on engineering machine learning systems: Stat,0,,0,,,0
+W4306801122,Accelerating Transfer Learning with Near-Data Computation on Cloud Object Stores,0,,0,,,0
+W4403702038,An Adapted Convolutional Neural Network for Brain Tumor Detection,0,,0,,,0
+W3210239237,Analysis of memory consumption by neural networks based on hyperparameters,0,,0,,,0
+W4400322767,Can Semi-Supervised Learning Improve Prediction of Deep Learning Model Resource ,0,,0,,,0
+W3147036542,DiNTS: Differentiable Neural Network Topology Search for 3D Medical Image Segmen,0,,0,,,0
+W3214727809,DistIR: An Intermediate Representation and Simulator for Efficient Neural Networ,0,,0,,,0
+W4210597842,Dynamic hand gesture recognition of Arabic sign language by using deep convoluti,0,,0,,,0
+W4362673027,Efficient training of spiking neural networks with temporally-truncated local ba,0,,0,,,0
+W4407184949,LeaFi: Data Series Indexes on Steroids with Learned Filters,0,,0,,,0
+W4367555175,Learning to Adapt - Deep Reinforcement Learning in Treatment-Resistant Prostate ,0,,0,,,0
+W4396775772,Legal Documents Drafting with Fine-Tuned Pre-Trained Large Language Model,0,,0,,,0
+W3192348266,Memory Optimization Techniques in Neural Networks: A Review,0,,0,,,0
+W4210292558,A predictive maintenance system for wireless sensor networks: a machine learning,0,,0,,,0
+W3159395934,Artificial Neural Network Performance Boost using Probabilistic Recovery with Fa,0,,0,,,0
+W3208617247,BitTrain: Sparse Bitmap Compression for Memory-Efficient Training on the Edge,0,,0,,,0
+W2984315581,Blockwise Self-Attention for Long Document Understanding,0,,0,,,0
+W3000181403,"Campfire: Compressible, Regularization-Free, Structured Sparse Training for Hard",0,,0,,,0
+W2997710335,Compressing BERT: Studying the Effects of Weight Pruning on Transfer Learning,0,,0,,,0
+W3157863280,Designing Low-Correlation GPS Spreading Codes with a Natural Evolution Strategy ,0,,0,,,0
+W2976872728,Drawing Early-Bird Tickets: Towards More Efficient Training of Deep Networks,0,,0,,,0
+W3036438999,Dynamic Tensor Rematerialization,0,,0,,,0
+W3138479315,Enabling Incremental Training with Forward Pass for Edge Devices,0,,0,,,0
+W3105909918,High Performance Natural Language Processing,0,,0,,,0
+W3170460529,How Low Can We Go: Trading Memory for Error in Low-Precision Training,0,,0,,,0
+W3207770598,Hydra: A System for Large Multi-Model Deep Learning,0,,0,,,0
+W3171089140,Improving Formality Style Transfer with Context-Aware Rule Injection,0,,0,,,0
+W2996232440,Minimizing FLOPs to Learn Efficient Sparse Representations,0,,0,,,0
+W2972078341,On the Downstream Performance of Compressed Word Embeddings,0,,0,,,0
+W3173063387,On using distributed representations of source code for the detection of C secur,0,,0,,,0
+W4213112742,Proceedings of the 5th Workshop on Representation Learning for NLP,0,,0,,,0
+W2994673210,Reformer: The Efficient Transformer,0,,0,,,0
+W2986943082,word2ket: Space-efficient Word Embeddings inspired by Quantum Entanglement,0,,0,,,0
+W3105437945,Zero-shot Entity Linking with Efficient Long Range Sequence Modeling,0,,0,,,0
+W3096998353,$\mu$NAS: Constrained Neural Architecture Search for Microcontrollers.,0,,0,,,0
+W4414765542,A comparative review of deep and spiking neural networks for edge AI neuromorphi,0,,0,,,0
+W4388579061,Advancing Edge Artificial Intelligence,0,,0,,,0
+W4391607015,Designing Lightweight CNN for Images: Architectural Components and Techniques,0,,0,,,0
+W4376122835,DietCNN: Multiplication-free Inference for Quantized CNNs,9,14MB,23,14348000,2.5,1
+W3175549063,Dynamic-OFA: Runtime DNN Architecture Switching for Performance Scaling on Heter,0,,0,,,0
+W4386355230,Efficient Edge-AI Models for Robust ECG Abnormality Detection on Resource-Constr,0,,0,,,0
+W4214951654,"Enable Deep Learning on Mobile Devices: Methods, Systems, and Applications",0,,0,,,0

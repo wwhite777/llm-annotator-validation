@@ -1,0 +1,13 @@
+{
+  "artifact": "fig1_crossfamily.pdf",
+  "config": {
+    "caption": "Agreement within one model family and across families, on identical papers under a byte-identical rule.",
+    "font_pt": 9,
+    "greyscale": true
+  },
+  "config_sha256": "1dc3c3bffcdf0b1ba4bd7a6c71657546be092529a4e85542c1d02fc419aa4072",
+  "dirty": true,
+  "generator": "build_figures_v28.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}

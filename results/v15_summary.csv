@@ -1,0 +1,14 @@
+quantity,value
+k,2
+n_with_resource_claim,44
+pct_with_resource_claim,4.5
+wilson_lo_with_claim,1.3
+wilson_hi_with_claim,15.1
+n_all_fetched,59
+pct_all_fetched,3.4
+wilson_lo_all_fetched,0.9
+wilson_hi_all_fetched,11.5
+kappa_v15,1.0
+positive_jaccard_v15,1.0
+codes_changed_v14_to_v15,16
+nrc_collapsed_by_packet,15

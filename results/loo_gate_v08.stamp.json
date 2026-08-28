@@ -1,0 +1,18 @@
+{
+  "artifact": "loo_gate_v08.csv",
+  "config": {
+    "rule": "v08 \u00a74 leave-one-out reachability",
+    "seeds": {
+      "DNNMem": "W3035078899",
+      "MCUNet": "W3044604993",
+      "Sohoni": "W2941620283",
+      "ZeRO": "W3129831491"
+    },
+    "threshold": 3
+  },
+  "config_sha256": "09f3fed95566ec34dd919e4ed6a1197c1af0644459dd3ad9873941945927ccf8",
+  "dirty": true,
+  "generator": "loo_gate_v08.py",
+  "git_commit": "bd9cd9a3b1b18f16052a965c6cf76525142dc42b",
+  "seed": null
+}

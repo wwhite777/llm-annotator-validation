@@ -1,0 +1,11 @@
+{
+  "artifact": "packet_defect_v14.csv",
+  "config": {
+    "defect": "packet dedup on (label,value,unit) collapsed distinct components sharing a value; total admitted as a component"
+  },
+  "config_sha256": "582563ae02ddb4a7a157201bc6dc9d8a86e763bc031f3a5d8911071d1571e5d7",
+  "dirty": true,
+  "generator": "v14 packet audit",
+  "git_commit": "2b2489c3058543d771876e05e6ab71bd8303c5cd",
+  "seed": null
+}

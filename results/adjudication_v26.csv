@@ -1,0 +1,20 @@
+quantity,value
+ours_positives_checked,6
+ours_t1_quote_grounded,3
+ours_t1_quote_NOT_grounded,0
+ours_t1_table_ref_not_checkable,3
+ours_t1_no_quote_given,0
+ours_t3_arithmetic_closes,4
+ours_t3_arithmetic_FAILS,0
+ours_t3_symbolic,1
+ours_t3_not_checkable,1
+theirs_positives_checked,17
+theirs_t1_quote_grounded,17
+theirs_t1_quote_NOT_grounded,0
+theirs_t1_table_ref_not_checkable,0
+theirs_t1_no_quote_given,0
+theirs_t3_arithmetic_closes,6
+theirs_t3_arithmetic_FAILS,1
+theirs_t3_symbolic,6
+theirs_t3_not_checkable,4
+conditions_left_to_judgement,T2 and T4

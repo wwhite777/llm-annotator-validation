@@ -1,0 +1,33 @@
+openalex_id,selected_because,sessionA,sessionB,retest
+ActRecompute,known_item,(not in main study),(not in main study),
+GaLore,known_item,(not in main study),(not in main study),
+MicroNets,"cross_run_conflict,known_item",(not in main study),(not in main study),
+Sublinear,"cross_run_conflict,known_item",(not in main study),(not in main study),
+TinyTL,"cross_run_conflict,known_item",(not in main study),(not in main study),
+W2976872728,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W2984315581,positive_union,TERM_LEVEL,TERM_LEVEL,TERM_LEVEL
+W2996232440,retest_flip,TOTAL_ONLY,TOTAL_ONLY,NO_RESOURCE_CLAIM
+W3086170896,"disagreement,positive_union",TOTAL_ONLY,TERM_LEVEL,TOTAL_ONLY
+W3157863280,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W3159351344,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W3159395934,retest_flip,AMBIGUOUS,AMBIGUOUS,TOTAL_ONLY
+W3170460529,positive_union,TERM_LEVEL,TERM_LEVEL,TERM_LEVEL
+W3175549063,stable_negative,TOTAL_ONLY,TOTAL_ONLY,
+W3208617247,positive_union,TERM_LEVEL,TERM_LEVEL,TERM_LEVEL
+W3210239237,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W3213938204,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W3214727809,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W4210597842,"disagreement,retest_flip",TOTAL_ONLY,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM
+W4213112742,"disagreement,retest_flip",TOTAL_ONLY,AMBIGUOUS,AMBIGUOUS
+W4367555175,stable_negative,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM,NO_RESOURCE_CLAIM
+W4376122835,positive_union,TERM_LEVEL,TERM_LEVEL,TERM_LEVEL
+W4385764034,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W4388579061,positive_union,TERM_LEVEL,TERM_LEVEL,TERM_LEVEL
+W4396833660,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W4407184949,retest_flip,TOTAL_ONLY,TOTAL_ONLY,AMBIGUOUS
+W4414116693,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W4414765542,"disagreement,retest_flip",NO_RESOURCE_CLAIM,TOTAL_ONLY,TOTAL_ONLY
+W7129409960,stable_negative,TOTAL_ONLY,TOTAL_ONLY,TOTAL_ONLY
+W7130502443,positive_union,TERM_LEVEL,TERM_LEVEL,TERM_LEVEL
+ZeRO,known_item,(not in main study),(not in main study),
+ZeRO-Offload,known_item,(not in main study),(not in main study),

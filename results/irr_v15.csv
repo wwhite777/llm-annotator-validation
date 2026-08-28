@@ -1,0 +1,8 @@
+comparison,n,kappa,agreement,verdict
+kappa_4cat,59,1.0,1.0,pass
+positive_jaccard,2,,1.0,pass
+OVERALL,59,,,reportable
+condition_T1,59,,1.0,
+condition_T2,59,,1.0,
+condition_T3,59,,1.0,
+condition_T4,59,,1.0,

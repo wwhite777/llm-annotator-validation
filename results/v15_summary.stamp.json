@@ -1,0 +1,11 @@
+{
+  "artifact": "v15_summary.csv",
+  "config": {
+    "preregistration": "v15"
+  },
+  "config_sha256": "5860ed4e5f4e900fdd574648b193b7b965f3867fe877b4b9ed7f446206b6d518",
+  "dirty": true,
+  "generator": "v15 summary",
+  "git_commit": "446aea2f0f923d4c4dadb28ea267893456f538c7",
+  "seed": null
+}

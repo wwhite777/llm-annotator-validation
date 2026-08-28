@@ -1,0 +1,8 @@
+quantity,value
+negatives_presented,8
+mislabeled_in_negative_set,1
+true_negatives,7
+false_positives_coderA,0
+false_positives_coderB,0
+specificity,1.0
+micronets_flipped_between_runs,1

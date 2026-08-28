@@ -1,0 +1,19 @@
+{
+  "artifact": "strata_v11_drawn.csv",
+  "config": {
+    "anchors": [
+      "ZeRO",
+      "DNNMem",
+      "Sohoni",
+      "MCUNet"
+    ],
+    "per_stratum": 40,
+    "preregistration": "v11 @ f835dcc (v10 \u00a72-\u00a74 unchanged)",
+    "sort": "display_name asc"
+  },
+  "config_sha256": "287c40c2c51865c42d11d9b1876c00d929e7596a912d51fb8de3c992e6bf22a9",
+  "dirty": true,
+  "generator": "draw_strata_v11.py",
+  "git_commit": "f835dcc1dea4b1425689538bb7ff9b11c3fb3360",
+  "seed": null
+}

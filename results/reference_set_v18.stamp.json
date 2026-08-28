@@ -1,0 +1,11 @@
+{
+  "artifact": "reference_set_v18.csv",
+  "config": {
+    "preregistration": "v18 \u00a76"
+  },
+  "config_sha256": "1308119458bb13bfd76c5e6d8b70a34fd0cd7d5f72fac546c1e8d790edd6fe09",
+  "dirty": true,
+  "generator": "t3-v18-reference-set workflow",
+  "git_commit": "970095db6eb23aff0a99501d326485c038f17c13",
+  "seed": null
+}

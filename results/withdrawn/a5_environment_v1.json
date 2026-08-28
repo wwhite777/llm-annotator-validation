@@ -1,0 +1,15 @@
+{
+  "measured": "a5_instrumented_peak_v1.csv",
+  "python": "3.10.12",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "cudnn_benchmark": false,
+  "device": "NVIDIA L40S",
+  "allocator": "pytorch caching allocator (default)",
+  "statistic": "torch.cuda.max_memory_allocated (allocated, not reserved)",
+  "interpreter": "/home/wjeong/envs/wjeong_invariance_torch/bin/python",
+  "config": "M2",
+  "k": 1,
+  "warning": "this peak is specific to the row above; an MCU with static allocation and no cuDNN workspace may differ in SIGN, not only in magnitude"
+}

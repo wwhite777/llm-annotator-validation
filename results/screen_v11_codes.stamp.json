@@ -1,0 +1,12 @@
+{
+  "artifact": "screen_v11_codes.csv",
+  "config": {
+    "adjudication": "v10 \u00a74, 11 of 44 read; DietCNN corrected to TERM_LEVEL",
+    "preregistration": "v11 @ f835dcc"
+  },
+  "config_sha256": "41eeb40b011428d496f4cd60a29aabd34cb7e9adabd81f868abc79a4505c334b",
+  "dirty": true,
+  "generator": "screen_strata_v11.py + hand adjudication",
+  "git_commit": "f835dcc1dea4b1425689538bb7ff9b11c3fb3360",
+  "seed": null
+}

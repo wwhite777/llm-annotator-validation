@@ -1,0 +1,14 @@
+{
+  "artifact": "evidence_v18_reference_set.csv",
+  "config": {
+    "agents": 32,
+    "note": "16 candidates re-derived by two blind coders (\u00a75.1)",
+    "source": "v18_reference_set_20260813.json",
+    "source_sha256": "8904fcf7164fb3fa04a13d5742b8dc2cae50af37ba7116d3ffc01168808ee82b"
+  },
+  "config_sha256": "98ba2db717c864cd638b1e743326e5023c635124537563cf49527797df1008be",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

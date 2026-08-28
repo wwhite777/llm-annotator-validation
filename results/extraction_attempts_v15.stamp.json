@@ -1,0 +1,11 @@
+{
+  "artifact": "extraction_attempts_v15.csv",
+  "config": {
+    "note": "three extraction designs against the v15 \u00a73 calibration cases; attempts 1 and 2 each passed one case and failed the other"
+  },
+  "config_sha256": "37907c4df3e6468eff850a84c4dc3c6df2d7cac473feef82f2c52b935f12e05a",
+  "dirty": true,
+  "generator": "v15 calibration history",
+  "git_commit": "a3a43287d25b7da54fab3dd0f7f3b08f36e4b447",
+  "seed": null
+}

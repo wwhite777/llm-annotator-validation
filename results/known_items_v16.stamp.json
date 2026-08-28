@@ -1,0 +1,14 @@
+{
+  "artifact": "known_items_v16.csv",
+  "config": {
+    "n_candidates": 24,
+    "note": "PROPOSED is not ACCEPTED; acceptance requires reading",
+    "preregistration": "v16 \u00a72-\u00a73",
+    "tolerance": 0.05
+  },
+  "config_sha256": "64980e44febbe435b10aef2be5f16c5a0c16d37ce7b00830d120912eb295f910",
+  "dirty": true,
+  "generator": "expand_known_items_v16.py",
+  "git_commit": "b22e92b3d6df9d1790919ea8adf0cbedb1533224",
+  "seed": null
+}

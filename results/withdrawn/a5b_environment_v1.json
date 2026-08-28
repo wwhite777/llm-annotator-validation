@@ -1,0 +1,16 @@
+{
+  "measured": "a5b_cpu_peak_v1.csv",
+  "python": "3.10.12",
+  "torch": "2.10.0+cu128",
+  "device": "CPU",
+  "cudnn": null,
+  "allocator": "torch CPU allocator (no caching allocator)",
+  "statistic": "torch.profiler per-op cpu_memory_usage, accumulated",
+  "conserves": false,
+  "n_alloc_events": 430,
+  "n_free_events": 37,
+  "interpreter": "/home/wjeong/envs/wjeong_invariance_torch/bin/python",
+  "config": "M2",
+  "k": 1,
+  "status": "WITHDRAWN - the instrument does not conserve, so its running maximum is cumulative allocation, not peak residency"
+}

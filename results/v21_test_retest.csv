@@ -1,0 +1,12 @@
+quantity,value
+n,56
+test_retest_kappa,0.7848
+test_retest_agreement,0.8929
+test_retest_positive_jaccard,1.0
+inter_rater_kappa,0.857
+floor_absolute,0.6
+floor_relative,0.757
+codes_changed,6
+positives_run1,6
+positives_run2,6
+positives_shared,6

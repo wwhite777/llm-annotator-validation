@@ -1,0 +1,14 @@
+{
+  "artifact": "evidence_v16_negatives_initial.csv",
+  "config": {
+    "agents": 8,
+    "note": "first negatives pass",
+    "source": "v16_negatives_initial_20260813.json",
+    "source_sha256": "9e9fcf5274922ac71cb20e27dc8f7bdde8c96dc2dd879ac0fa09cf506f2d8ba7"
+  },
+  "config_sha256": "4d886ac24695d8e3d4251b7619f74d4fac75000a5113d66a50cd9b16de333771",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

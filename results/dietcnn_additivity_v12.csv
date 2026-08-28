@@ -1,0 +1,30 @@
+component_no,name,size_as_printed,bytes
+1,conv lut,80KB,80000
+2,fc lut,92KB,92000
+3,add lut,392KB,392000
+4,relu lut,4KB,4000
+5,centroid lut,4KB,4000
+6,c1 sym filter,4KB,4000
+7,c2 sym filter,96KB,96000
+8,c3 sym filter,392KB,392000
+9,c4 sym filter,748KB,748000
+10,c5 sym filter,1.6MB,1600000
+11,c6 sym filter,3.2MB,3200000
+12,c7 sym filter,3.2MB,3200000
+13,c8 sym filter,3.2MB,3200000
+14,f1 sym filter,8KB,8000
+15,c1b lut,48KB,48000
+16,c2b lut,88KB,88000
+17,c3b lut,140KB,140000
+18,c4b lut,140KB,140000
+19,c5b lut,224KB,224000
+20,c6b lut,256KB,256000
+21,c7b lut,220KB,220000
+22,c8b lut,204KB,204000
+23,f1b lut,8KB,8000
+SUM,23 components,,14348000
+STATED_TOTAL,paper text,14MB,14000000
+DEVIATION_PCT,,,2.5
+N_DISTINCT_SIZES,,,16
+MB_IN_COMPONENTS_OVER_1MB,,,11.2
+SUM_MB,,,14.348

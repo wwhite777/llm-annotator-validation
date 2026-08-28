@@ -1,0 +1,6 @@
+paper,found,term_match,is_oa,ml_concept,year,in_frame,term_match_v04,retrievable,why_positive
+ZeRO: Memory optimizations Toward Training Trillion Paramete,1,0,0,0,2020,0,0,0,"CONFIRMED first-party (arXiv:1910.02054 full text): 'model states which include the optimizer states, gradients'; 25 unit-bound numbers"
+Estimating GPU memory consumption of deep learning models,1,1,0,1,2020,1,0,0,"CONFIRMED (ESEC/FSE 2020 Table 2): every byte classified into weight / in-out / ephemeral tensor / resident buffer, validated against peak"
+Low-Memory Neural Network Training: A Technical Report,1,0,1,1,2019,0,0,1,CONFIRMED first-party (arXiv:1904.10631 full text): 'We categorize each component of memory as one of the following: (1) model memory ... (3) activation memory'; 22 unit-bound numbers
+MCUNet: Tiny Deep Learning on IoT Devices,1,1,1,0,2020,1,1,1,"PLAUSIBLE, weaker: per-block activation against an SRAM budget, 26 unit-bound numbers, but no single stated total decomposed into parts"
+SENSITIVITY,4,,,,,2,,,2 of 4 known positives enter the frame

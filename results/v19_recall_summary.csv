@@ -1,0 +1,12 @@
+quantity,value
+positive_set_n,7
+keyword_recall_v04,2
+keyword_recall_v07,5
+loo_reachability,3
+loo_unreachable,4
+loo_reachability_one_direction_bug,2
+union_citers,1546
+citing_two_or_more,119
+citing_three_or_more,14
+superseded_keyword_v07_buggy,2
+matches_suppressed_by_f003,3

@@ -1,0 +1,12 @@
+{
+  "results/withdrawn/a5_instrumented_peak_v1.csv": "A5 ledger-scope peak. The subtraction assumes baseline == params+optimizer; it is off by ~16.7 MB of retained cuDNN workspace, so neither 913.04 nor 1222.04 KiB estimates one quantity (audit v03 T3-F003).",
+  "results/withdrawn/a5_measured_trace_v1.csv": "Trajectory for the same invalid decomposition as a5_instrumented_peak_v1.",
+  "results/withdrawn/a5b_cpu_peak_v1.csv": "A5b: the CPU instrument does not conserve (430 allocs vs 37 frees), so its running maximum is cumulative allocation, not peak residency. It also re-published A5's withdrawn GPU row (audit v03 T3-F006).",
+  "results/withdrawn/a3_flagship_audit_v1.csv": "A3 verdict CSV. Both operands are accounting outputs (507.0 DECLARED, 510.58 DERIVED); there was never a measurement to audit against. A3 no longer audits: it regenerates its valid ledger and block-split artifacts and exits 0, performing no bound-vs-measurement comparison.",
+  "results/withdrawn/a4_frame_verdicts_v1.csv": "A4 verdict CSV. Promoted two analytically derived quantities to measurements through the measured_provenance escape hatch, which is now removed. A4 is recast as analytic frame/schedule SENSITIVITY.",
+  "results/withdrawn/a3_flagship_provenance_v1.png.gpg": "A3 figure: renders the retired bound-vs-model verdict.",
+  "results/withdrawn/a3_flagship_provenance_v1.pdf.gpg": "A3 figure (pdf): renders the retired bound-vs-model verdict.",
+  "results/withdrawn/a1_audit.json": "A1 verdict artifact. Publishes the UNSOURCED 512.8 as a measurement with verdicts; 512.8 appears in no readable file (memory.md 2026-08-03). A1's synthetic verdict-vocabulary demo survives only as test coverage.",
+  "results/withdrawn/a5_environment_v1.json": "Environment record for the withdrawn A5 ledger-scope peak.",
+  "results/withdrawn/a5b_environment_v1.json": "Environment record for the withdrawn, non-conserving A5b instrument."
+}

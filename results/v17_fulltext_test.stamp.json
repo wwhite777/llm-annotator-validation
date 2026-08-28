@@ -1,0 +1,11 @@
+{
+  "artifact": "v17_fulltext_test.csv",
+  "config": {
+    "criterion": "v17 \u00a73"
+  },
+  "config_sha256": "9a3fe7d8e13be648a7fad9849b6be92ba119bbe7438e6defa6af1c99bc3d929b",
+  "dirty": true,
+  "generator": "v17 bounded full-text test",
+  "git_commit": "aaa103628fbda3286db3369ef71db726d7c3ad88",
+  "seed": null
+}

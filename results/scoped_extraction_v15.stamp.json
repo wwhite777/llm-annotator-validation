@@ -1,0 +1,13 @@
+{
+  "artifact": "scoped_extraction_v15.csv",
+  "config": {
+    "preregistration": "v15 \u00a72",
+    "tolerance": 0.05,
+    "window": 1500
+  },
+  "config_sha256": "d71f000f85a15d67056d047ec15e427246faf1e170c41f46677f2aa0ebba6bc1",
+  "dirty": true,
+  "generator": "extract_scoped_v15.py",
+  "git_commit": "f41feed962e11bec9eb67fda755a4ecd5b960fb9",
+  "seed": null
+}

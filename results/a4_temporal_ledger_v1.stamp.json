@@ -1,0 +1,19 @@
+{
+  "artifact": "a4_temporal_ledger_v1.csv",
+  "config": {
+    "frames": [
+      "additive",
+      "temporal"
+    ],
+    "schedules": [
+      "backward_then_step",
+      "fused_per_layer_step",
+      "forward_only"
+    ]
+  },
+  "config_sha256": "0180c880d85b0d67c37684b10402c5e897158b8c3c2bbb05491c4b73187d3d0e",
+  "dirty": true,
+  "generator": "a4_temporal_ledger.py",
+  "git_commit": "aad1a83ad37566473ae86a09cd97d6c8a0ab096b",
+  "seed": null
+}

@@ -1,0 +1,15 @@
+{
+  "artifact": "a3_flagship_ledger_v1.csv",
+  "config": {
+    "config": "M1",
+    "k": "1",
+    "source_artifact": "/home/wjeong/ab/md-asb/results/audit/audit_artifact.json",
+    "tolerance": 0.002,
+    "vacuous_above": 2.0
+  },
+  "config_sha256": "14ee841450112c69dc9375a4bfc3dcf790d3a291a88292023dc5d54f78440f66",
+  "dirty": true,
+  "generator": "a3_flagship_provenance_audit.py",
+  "git_commit": "aad1a83ad37566473ae86a09cd97d6c8a0ab096b",
+  "seed": null
+}

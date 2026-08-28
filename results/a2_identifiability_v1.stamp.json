@@ -1,0 +1,12 @@
+{
+  "artifact": "a2_identifiability_v1.csv",
+  "config": {
+    "cases": "D1-D4",
+    "grid": "identifiability"
+  },
+  "config_sha256": "cb3b1b4f35c2e9f977a25cbd6ae2cb9968dcfeaa25dbca880ee2c79d2d570cc7",
+  "dirty": true,
+  "generator": "a2_diagnostic_identifiability_audit.py",
+  "git_commit": "aad1a83ad37566473ae86a09cd97d6c8a0ab096b",
+  "seed": null
+}

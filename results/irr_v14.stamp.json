@@ -1,0 +1,14 @@
+{
+  "artifact": "irr_v14.csv",
+  "config": {
+    "coders": "two fresh blind agent sessions; author codes nothing",
+    "jaccard_floor": 0.5,
+    "kappa_floor": 0.6,
+    "preregistration": "v14 \u00a74"
+  },
+  "config_sha256": "5a9ff99df0480941f28220a1be3fb0164d85fa3ae8f86f5cbdbe073238089a73",
+  "dirty": true,
+  "generator": "irr_v14.py",
+  "git_commit": "33065cb00859aa5e053f3f8bac76982736d0d24b",
+  "seed": null
+}

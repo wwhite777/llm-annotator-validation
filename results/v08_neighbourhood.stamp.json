@@ -1,0 +1,17 @@
+{
+  "artifact": "v08_neighbourhood.csv",
+  "config": {
+    "seeds": [
+      "ZeRO",
+      "DNNMem",
+      "Sohoni",
+      "MCUNet"
+    ],
+    "source": "OpenAlex cites: filter"
+  },
+  "config_sha256": "7baedf852f876bb43a48d3bb378579cb9546fd8db97a1ad24ba78820fbe911bf",
+  "dirty": true,
+  "generator": "loo_gate_v08.py + shared-citer diagnostic",
+  "git_commit": "f835dcc1dea4b1425689538bb7ff9b11c3fb3360",
+  "seed": null
+}

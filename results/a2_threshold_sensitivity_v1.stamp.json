@@ -1,0 +1,11 @@
+{
+  "artifact": "a2_threshold_sensitivity_v1.csv",
+  "config": {
+    "sweep": "threshold sensitivity over theta"
+  },
+  "config_sha256": "e6cd7c27fb7cbd3daa2bb8fbf683b9bd7d69b612adf419b4910a85355a0b34a2",
+  "dirty": true,
+  "generator": "a2_diagnostic_identifiability_audit.py",
+  "git_commit": "aad1a83ad37566473ae86a09cd97d6c8a0ab096b",
+  "seed": null
+}

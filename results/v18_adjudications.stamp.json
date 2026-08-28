@@ -1,0 +1,11 @@
+{
+  "artifact": "v18_adjudications.csv",
+  "config": {
+    "note": "HUMAN ADJUDICATION on the frozen coder codes. Each row names the rule the paper fails and argues it. Not regenerable: re-deciding is a new decision, not a recovery of this one. Introduced at routine F-06, where these decisions existed only as the unexplained difference between a typed k=5 and a recomputable k=6."
+  },
+  "config_sha256": "8ce2ea3aa3593cb0d2e066c3a8e9c89df30ed382d61e71a80b93f5d93dcbdded",
+  "dirty": true,
+  "generator": "HAND-AUTHORED adjudication of frozen codes",
+  "git_commit": "9c64bcffd246edcbc1e2b3c3103e19f500bf6b13",
+  "seed": null
+}

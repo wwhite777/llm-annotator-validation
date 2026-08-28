@@ -1,0 +1,14 @@
+{
+  "artifact": "specificity_v23_rows.csv",
+  "config": {
+    "inputs": [
+      "evidence_f016_negatives.csv",
+      "evidence_v18_reference_set.csv"
+    ]
+  },
+  "config_sha256": "05baddbb2b1c2ab5dde839d800fce757379c1ae7e65f4546df83adfc16a91d48",
+  "dirty": true,
+  "generator": "derive_specificity_v23.py",
+  "git_commit": "068fabbc4ae1146341eeec2de8356037a0108a7f",
+  "seed": null
+}

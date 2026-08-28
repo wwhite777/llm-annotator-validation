@@ -1,0 +1,146 @@
+% proofs_v01.tex -- v01
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\begin{document}
+\section*{Proofs (v01)}
+
+\begin{proposition}[Decomposition invariance --- a limitation, stated as a theorem]
+\label{prop:decomp}
+$\mathrm{TIGHTNESS}$, $\mathrm{HONESTY}$ and the verdict depend on the ledger
+only through $B_{\mathrm{clean}}$, $B_{\mathrm{aug}}$ and $M_{\mathrm{total}}$.
+Hence any two ledgers with the same on- and off-ledger \emph{sums} receive
+identical diagnostics and an identical verdict, however differently they
+partition those sums into terms.
+\end{proposition}
+\begin{proof}
+Immediate from the definitions: each is a function of the two sums and the
+truth. The partition enters only through $\sum_{t \in T_{\mathrm{on}}} v_t$,
+which is invariant under any regrouping of $T_{\mathrm{on}}$.
+\end{proof}
+
+\noindent\textbf{Why this is stated as a result and not hidden.} It is the
+sharpest limitation of the framework, and it is observable in the wild: in the
+flagship case the printed per-block parameter split is a \emph{different
+partition of nearly the same total} than the code's. Every diagnostic here is
+blind to that, by Proposition~\ref{prop:decomp}. A framework that advertised
+term-level attribution while computing only on totals would be making the very
+error the paper is about. Certified by
+\texttt{test\_the\_verdict\_is\_invariant\_to\_the\_decomposition}.
+
+\paragraph{Correction, 2026-08-07 (audit-v01, T3-F002).} Proposition 2 was
+TRUE as mathematics and FALSE in the implementation. The overdeclaration test
+was reachable only when the clean bound failed, so $B=M=1$, $D=100$ returned
+\textsc{holds} while declaring omission of a hundred times the measured cost.
+The code was corrected rather than the proposition weakened: overdeclaration is
+now tested first and independently. The test is on the \emph{residual}, not the
+augmented total --- an earlier attempt using the augmented ratio collapsed the
+certified distinction between a loose clean bound (\textsc{vacuous}) and a
+loose residual (\textsc{overdeclared}).
+
+\begin{proposition}[Over-declaration cannot buy a pass]
+Let $\theta_{\mathrm{aug}}$ be the augmented-slack threshold,
+$\tau \ge 0$ the pre-stated relative tolerance,
+$R = B_{\mathrm{aug}} - B_{\mathrm{clean}}$ the declared residual, and
+$M = M_{\mathrm{total}} > 0$. The verdict is $\mathrm{OVERDECLARED}$ exactly
+when either
+\[
+\text{(i)}\quad R \ge \theta_{\mathrm{aug}} M
+\qquad\text{or}\qquad
+\text{(ii)}\quad M > B_{\mathrm{clean}}(1+\tau)
+\ \text{ and }\ M \le B_{\mathrm{aug}}(1+\tau)
+\ \text{ and }\ B_{\mathrm{aug}}/M > \theta_{\mathrm{aug}} .
+\]
+Clause (i) catches a residual that is absurd on its own terms, whatever the
+clean bound does. Clause (ii) catches a clean bound that \emph{failed} and was
+rescued only by a large declared exclusion. They are different failures and the
+implementation tests both.
+\end{proposition}
+
+\paragraph{Correction, fourth revision --- the tolerance was missing
+(routine audit 2026-08-27, F1).} Clause (ii) previously read
+$B_{\mathrm{clean}} < M \le B_{\mathrm{aug}}$, with no $\tau$ anywhere in it.
+The implementation reaches that branch only when the clean bound has failed
+\emph{outside} the tolerance, $M > B_{\mathrm{clean}}(1+\tau)$, and admits
+augmented coverage up to $B_{\mathrm{aug}}(1+\tau)$. At $\tau = 0$ the two
+statements coincide, which is why three previous revisions and every regression
+test passed: the tests fixed $\tau = 0$. Executable counterexample at
+$\tau = 0.1$, now a regression test:
+\[
+B_{\mathrm{clean}} = 100,\quad R = 150,\quad B_{\mathrm{aug}} = 250,\quad
+M = 105,\quad \theta_{\mathrm{aug}} = 2 .
+\]
+The old clause~(ii) holds --- $100 < 105 \le 250$ and $250/105 = 2.38 > 2$ ---
+and so demanded \textsc{overdeclared}. The implementation returns
+\textsc{holds}, because $M = 105 \le B_{\mathrm{clean}}(1+\tau) = 110$: the
+clean bound did not fail, so there was nothing for a declared exclusion to
+rescue. \textbf{The implementation was right and the proposition was wrong.}
+
+That is the fourth revision of this one proposition, and the third time it broke
+somewhere the tests held a parameter fixed --- first the interior, then the
+boundary, now the tolerance. A statement checked only where a parameter is zero
+has not been checked against that parameter, and each repair here has been
+exactly as wide as the grid that tested it.
+
+\paragraph{Correction, third revision --- and the second attempt was also wrong.}
+The statement previously read $B_{\mathrm{aug}} \ge (1+\theta_{\mathrm{aug}})M$,
+which agrees with clause~(i) \emph{only} when $B_{\mathrm{clean}} = M$:
+take $B_{\mathrm{clean}}=2$, $R=1$, $M=1$, $\theta_{\mathrm{aug}}=2$, where
+$B_{\mathrm{aug}}=3\ge3$ but $R/M=1<2$.
+
+The obvious repair --- replacing the augmented ratio with $R \ge
+\theta_{\mathrm{aug}}M$ --- was attempted and is \emph{also} incomplete, because
+the implementation has always had two over-declaration branches and that
+predicate describes one of them. Clause~(ii) is the branch introduced with R2 to
+catch a guarantee ``rescued by vagueness''. A proposition naming either clause
+alone contradicts the code on the cases the other governs.
+
+Each revision corrected the defect it was shown and inherited the next one: the
+first fixed the interior and left the boundary; the second fixed the strictness
+and left the quantity; the third fixed the quantity and would have left the
+disjunction, had the test below not been written to vary $B_{\mathrm{clean}}$
+away from $M$.
+
+\paragraph{Why this took three revisions, recorded as a caution.}
+The first repair corrected the interior and left the equality boundary; the
+second corrected the strictness and left the \emph{quantity}. The second repair's
+regression test was written from the counterexample supplied with the finding,
+which used $B_{\mathrm{clean}} = M$ --- precisely the case where the two
+predicates coincide. \textbf{A test derived from a reported counterexample pins that counterexample
+and nothing else.} The test below varies $B_{\mathrm{clean}}$ away from $M$,
+which is what exposed the second clause: a row expected to be benign returned
+$\mathrm{OVERDECLARED}$ through a branch the author had forgotten existed.
+\begin{proof}
+The augmented test is evaluated independently of the clean test, so inflating
+$\sum_{t \in T_{\mathrm{off}}} v_t$ to make $\mathrm{HONESTY} \ge 1$ raises
+$B_{\mathrm{aug}}$ into the over-declared region rather than into $\mathrm{VALID}$.
+The two tests therefore bracket the ledger from both sides: understating the
+residual is caught by $\mathrm{HONESTY} < 1$, overstating it by
+$\mathrm{OVERDECLARED}$.
+\end{proof}
+
+\begin{proposition}[Temporal $\le$ additive]
+For any schedule $\sigma$, $\;\mathrm{peak}_\sigma(L) \le \mathrm{additive}(L)$,
+with equality iff some instant lies in the lifetime of every term \emph{whose
+value is strictly positive}.
+
+\textbf{Correction (audit-v02 F012).} The proposition previously quantified over
+every term. A zero-valued term contributes nothing to either side, so equality
+can hold while that term's lifetime is disjoint from all others: take
+$v_a = 1$ live on $[0,1]$ and $v_b = 0$ live on $[5,6]$, giving
+$\mathrm{peak} = \mathrm{additive} = 1$ with no shared instant. The ``only if''
+direction was therefore false as stated. Restricting the quantifier to
+positive-valued terms repairs it without weakening the useful direction.
+\end{proposition}
+\begin{proof}
+At each instant the live set is a subset of $T$, so its sum is at most
+$\sum_{t} v_t$; the maximum over instants of a quantity bounded by a constant
+is bounded by that constant. Equality requires an instant whose live set is all
+of $T$.
+\end{proof}
+
+\paragraph{Open in v01.} No proposition here concerns a measurement; all are
+algebraic (Assumption A8). The empirical question --- whether published
+guarantees are reconstructible at term level at all --- is not settled by any
+proof and is the subject of the audit-intervention pilot.
+\end{document}

@@ -1,0 +1,14 @@
+quantity,value
+n_drawn,150
+n_fetch_blocked,40
+n_fetched,110
+n_no_resource_claim,37
+no_resource_claim_pct_of_fetched,33.6
+automated_n_usable,73
+automated_k,19
+validation_agree,6
+validation_disagree,4
+validation_threshold,3
+automated_k_withheld,1
+hand_n_usable,7
+hand_k,0

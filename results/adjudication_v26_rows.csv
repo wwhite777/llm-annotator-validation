@@ -1,0 +1,24 @@
+openalex_id,family,disputed,t1_quote_grounded,t3_arithmetic,total_quote,sum_check
+W2984315581,this study,0,NOT_CHECKABLE,Y,"Table 2 (N=512, RoBERTa-1seq), column ""Memory (per GPU, GB)"": ""9.73"" [same run described in Sec. 2.1: ""Figure 1(a) shows",0.21 + 1.03 + 8.49 = 9.73 GB vs stated total 9.73 GB per GPU -> 0.0% error. Activation sub-split: 4.83 + 3.66 = 8.49 GB 
+W2984315581,second family,0,Y,Y,9.73,0.21 + 1.03 + 8.49 = 9.73 GB
+W2986943082,second family,1,Y,NOT_CHECKABLE,Test set questions and answers from DrQA model trained using rank-1 order-4 word2ketXS embedding that utilizes only 380 ,4×(19×5)=4×95=380 parameters; exact match to total.
+W3036438999,second family,1,Y,SYMBOLIC,Suppose we have 2 + k pieces of free memory to compute all of the gradients associated with an evicted forward tensor pa,2 + k = 2 + k pieces of free memory
+W3086170896,second family,1,Y,Y,"With the conﬁguration shown, up to 5.5TB of memory can be provided for a RecSpeed system, of which 27% would be fast HBM",1.5TB + 4TB = 5.5TB (exact)
+W3096998353,second family,1,Y,NOT_CHECKABLE,PMU: 5216 B,(7×7×64) + (7×7×32) + (4×4×32) = 3136 + 1568 + 512 = 5216 B
+W3105437945,second family,1,Y,Y,"For example, for a 1024 position embeddings model, we will initialize the ﬁrst 512 positions and the last 512 positions,",512 + 512 = 1024
+W3147036542,second family,1,Y,SYMBOLIC,The expected memory usage Me of the searched model is:,"Me=Σ_iΣ_j η_j^i(Σ_e cp_j(e)Σ_n α_n^(i,e)Mn); exact symbolic equality (0% discrepancy)"
+W3159351344,second family,1,Y,SYMBOLIC,"On the other hand, in a single Transformer layer, each device has to host intermediate activations of size 3𝑏𝑠ℎ at least",𝑏𝑠ℎ + 𝑏𝑠ℎ + 𝑏𝑠ℎ = 3𝑏𝑠ℎ
+W3159395934,second family,1,Y,Y,"In summary, training twice 8,070 variables (i.e. 16,140 variables) for 20 epochs with the use of the proposed topology, ","8,070 + 8,070 = 16,140 variables (0% difference)"
+W3170460529,this study,0,NOT_CHECKABLE,Y,"Figure 4(b) ""memory matrix M (MB)"" cell for dataset 1 (CIFAR-10) x configuration a: ""181"" — the quantity defined in Sect","Low-precision run: 136 + 37 + 6 = 179 MB vs stated total 181 MB (Fig. 4(b), CIFAR-10 x config a = Format A (3,1) 5-bit f"
+W3170460529,second family,0,Y,Y,181,"136MB + 37MB + 6MB = 179MB; vs 181MB total, difference = 2MB (1.1%)"
+W3202388704,second family,1,Y,Y,"For 32-bit states, Momentum and Adam consume 4 and 8 bytes per parameter.",32 + 32 = 64 bits/parameter = 8 bytes/parameter
+W3208617247,this study,0,NOT_CHECKABLE,NOT_CHECKABLE,"Sec. 3.2: ""We denote the memory footprint as 𝑀𝑑 and 𝑀𝑏 for stashing activations in a dense format and bitmap format resp","Table 1, tensor 16x3x224x224 = 2,408,448 elements, 50% non-zeros: values 4 x 1,204,224 = 4,816,896 B; bitmap 2,408,448/8"
+W3208617247,second family,0,Y,NOT_CHECKABLE,𝑀𝑏= 4× non-zero activations + (1/8) × total activations,4× non-zero activations + (1/8)× total activations = 𝑀𝑏 (exact; 0% discrepancy)
+W3211899359,second family,1,Y,SYMBOLIC,"With SVD decomposition, the spatial complexity can be reduced from O(mn) to O(r(m + n + 1)).",mr + r + rn = r(m + n + 1)
+W4362673027,second family,1,Y,SYMBOLIC,“The memory cost (MC) of an SNN can be determined by MC = N (w) + MC (CG) + C = N (w) + N (states) + N (inter.) + N (gra,MC=N(w)+N(states)+N(inter.)+N(grads)+C; exact equality (0% difference)
+W4376122835,this study,0,Y,Y,Total: 23 LUTs of size 14MB. Note that this is the final size of the DietVGG-11 model.,Main LUTs: 80+92+392+4+4 = 572 KB. Filter LUTs (1MB=1024KB): 4+96+392+748+1638.4+3276.8+3276.8+3276.8+8 = 12716.8 KB. Bi
+W4376122835,second family,0,Y,N,Total: 23 LUTs of size 14MB.,572KB + 1248KB + 1328KB + 1.6MB + 3.2MB + 3.2MB + 3.2MB = 14.274MB ≈ 14MB (1.96% difference)
+W4388579061,this study,1,Y,Y,Total number of parameters: 478.150 (478 neurons and 477.672 weights),"Top level: 1600 + 11408 + 1548 + 12644 + 121220 + 329730 = 478150, vs stated total 478.150 (= 478,150, European decimal "
+W4407184949,second family,1,Y,SYMBOLIC,"The space complexity of LeaFi O(𝑛𝑞+ 𝑠𝐹𝑛𝐹), although proportional to the training data size 𝑛𝑞 and number of inserted fil",O(𝑛𝑞) + O(𝑠𝐹𝑛𝐹) = O(𝑛𝑞 + 𝑠𝐹𝑛𝐹)
+W7130502443,this study,0,Y,SYMBOLIC,The peak VRAM usage during training of the 1.1 billion parameter TinyLlama model has been reduced from 17.6 GB to 6.6 GB,"Paper's own Eq.2 arithmetic: M = 1.1e9 x (2 + 2 + 2) bytes / 1e9 = 1.1 x 6 = 6.6 GB, matching the stated 6.6 GB peak/per"
+W7130502443,second family,0,Y,NOT_CHECKABLE,The peak VRAM usage during training of the 1.1 billion parameter TinyLlama model has been reduced from 17.6 GB to 6.6 GB,1.1×10^9 parameters × (2+2+2) bytes/parameter = 6.6×10^9 bytes ≈ 6.6 GB

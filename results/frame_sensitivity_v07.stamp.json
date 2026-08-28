@@ -1,0 +1,24 @@
+{
+  "artifact": "frame_sensitivity_v07.csv",
+  "config": {
+    "frame": "preregistration_v04 \u00a71.1",
+    "ml_concept": "C119857082",
+    "positives_verified_by": "reading each paper",
+    "terms": [
+      "memory footprint",
+      "peak memory",
+      "activation memory",
+      "SRAM",
+      "GPU memory",
+      "memory consumption",
+      "memory usage",
+      "model states",
+      "memory breakdown"
+    ]
+  },
+  "config_sha256": "9c15107a00a717d5715c0d9dab82d74a6513fae0220eb4f5eeebfa2854df8da7",
+  "dirty": true,
+  "generator": "frame_sensitivity_v07.py",
+  "git_commit": "7ec057f6b534fcfdd23d7ec2682c77c2c6a906f1",
+  "seed": null
+}

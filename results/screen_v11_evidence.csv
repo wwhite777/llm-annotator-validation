@@ -1,0 +1,326 @@
+openalex_id,value,unit,label,context
+W3202388704,11,GB,models are,"ates for the largest GPT-2 (Radford et al., 2019) and T5 (Raffel et al., 2019) models are 11 GB and 41 GB in size. In this paper, we de"
+W3202388704,41,GB,models are 11 GB and,"he largest GPT-2 (Radford et al., 2019) and T5 (Raffel et al., 2019) models are 11 GB and 41 GB in size. In this paper, we develop a fa"
+W3202388704,8,bytes,Momentum and Adam consume 4 and,"constant, and α is the learning rate. For 32-bit states, Momentum and Adam consume 4 and 8 bytes per parameter. That is 4 GB and 8 GB fo"
+W3202388704,4,GB,That is,"g rate. For 32-bit states, Momentum and Adam consume 4 and 8 bytes per parameter. That is 4 GB and 8 GB for a 1B parameter model. Our"
+W3202388704,8,GB,That is 4 GB and,"or 32-bit states, Momentum and Adam consume 4 and 8 bytes per parameter. That is 4 GB and 8 GB for a 1B parameter model. Our 8-bit non"
+W3202388704,1,GB,inear quantization reduces these costs to,d 8 GB for a 1B parameter model. Our 8-bit non-linear quantization reduces these costs to 1 GB and 2 GB. 1.2 NON-LINEAR QUANTIZATION Q
+W3202388704,2,GB,ntization reduces these costs to 1 GB and,r a 1B parameter model. Our 8-bit non-linear quantization reduces these costs to 1 GB and 2 GB. 1.2 NON-LINEAR QUANTIZATION Quantizati
+W3202388704,8.5,GB,Our 8-bit optimizers save up to,t Adam uses less memory and provides faster optimization. Our 8-bit optimizers save up to 8.5 GB of GPU memory for our largest 1.5B pa-
+W3202388704,0.0,GB,,Multiple RoBERTa-Large 88.9 – Reference 32-bit AdamW GLUE Multiple RoBERTa-Large 88.6 17h 0.0 GB 32-bit Adafactor GLUE Multiple RoBERTa-
+W3202388704,1.3,GB,,tiple RoBERTa-Large 88.6 17h 0.0 GB 32-bit Adafactor GLUE Multiple RoBERTa-Large 88.7 24h 1.3 GB 8-bit AdamW GLUE Multiple RoBERTa-Large
+W3202388704,2.0,GB,,E Multiple RoBERTa-Large 88.7 24h 1.3 GB 8-bit AdamW GLUE Multiple RoBERTa-Large 88.7 15h 2.0 GB 32-bit Momentum CLS ImageNet-1k ResNet-
+W3202388704,0.0,GB,,mageNet-1k ResNet-50 77.1 – Reference 32-bit Momentum CLS ImageNet-1k ResNet-50 77.1 118h 0.0 GB 8-bit Momentum CLS ImageNet-1k ResNet-5
+W3202388704,0.1,GB,,mageNet-1k ResNet-50 77.1 118h 0.0 GB 8-bit Momentum CLS ImageNet-1k ResNet-50 77.2 116 h 0.1 GB 32-bit Adam MT WMT’14+16 Transformer 29
+W3202388704,0.0,GB,,MT WMT’14+16 Transformer 29.3 – Reference 32-bit Adam MT WMT’14+16 Transformer 29.0 126h 0.0 GB 32-bit Adafactor MT WMT’14+16 Transform
+W3202388704,0.3,GB,,MT’14+16 Transformer 29.0 126h 0.0 GB 32-bit Adafactor MT WMT’14+16 Transformer 29.0 127h 0.3 GB 8-bit Adam MT WMT’14+16 Transformer 29.
+W3202388704,1.1,GB,,r MT WMT’14+16 Transformer 29.0 127h 0.3 GB 8-bit Adam MT WMT’14+16 Transformer 29.1 115h 1.1 GB 32-bit Momentum MoCo v2 ImageNet-1k Res
+W3202388704,0.0,GB,days,-1k ResNet-50 67.5 – Reference 32-bit Momentum MoCo v2 ImageNet-1k ResNet-50 67.3 30 days 0.0 GB 8-bit Momentum MoCo v2 ImageNet-1k ResN
+W3202388704,0.1,GB,days,k ResNet-50 67.3 30 days 0.0 GB 8-bit Momentum MoCo v2 ImageNet-1k ResNet-50 67.4 28 days 0.1 GB 32-bit Adam LM Multiple Transformer-1.5
+W3202388704,0.0,GB,days,et-1k ResNet-50 67.4 28 days 0.1 GB 32-bit Adam LM Multiple Transformer-1.5B 9.0 308 days 0.0 GB 32-bit Adafactor LM Multiple Transforme
+W3202388704,5.6,GB,days,ormer-1.5B 9.0 308 days 0.0 GB 32-bit Adafactor LM Multiple Transformer-1.5B 8.9 316 days 5.6 GB 8-bit Adam LM Multiple Transformer-1.5B
+W3202388704,8.5,GB,days,Transformer-1.5B 8.9 316 days 5.6 GB 8-bit Adam LM Multiple Transformer-1.5B 9.0 297 days 8.5 GB 32-bit Adam LM Multiple GPT3-Medium 10.
+W3202388704,0.0,GB,days,e Transformer-1.5B 9.0 297 days 8.5 GB 32-bit Adam LM Multiple GPT3-Medium 10.62 795 days 0.0 GB 32-bit Adafactor LM Multiple GPT3-Mediu
+W3202388704,1.5,GB,days,GPT3-Medium 10.62 795 days 0.0 GB 32-bit Adafactor LM Multiple GPT3-Medium 10.68 816 days 1.5 GB 8-bit Adam LM Multiple GPT3-Medium 10.6
+W3202388704,1.7,GB,days,tiple GPT3-Medium 10.68 816 days 1.5 GB 8-bit Adam LM Multiple GPT3-Medium 10.62 761 days 1.7 GB 32-bit Adam Masked-LM Multiple RoBERTa-
+W3202388704,0.0,GB,days,T3-Medium 10.62 761 days 1.7 GB 32-bit Adam Masked-LM Multiple RoBERTa-Base 3.49 101 days 0.0 GB 32-bit Adafactor Masked-LM Multiple RoB
+W3202388704,0.7,GB,days,-Base 3.49 101 days 0.0 GB 32-bit Adafactor Masked-LM Multiple RoBERTa-Base 3.59 112 days 0.7 GB 8-bit Adam Masked-LM Multiple RoBERTa-B
+W3202388704,1.1,GB,days,RoBERTa-Base 3.59 112 days 0.7 GB 8-bit Adam Masked-LM Multiple RoBERTa-Base 3.48 94 days 1.1 GB †Metric: GLUE=Mean Accuracy/Correlation
+W3202388704,2.0,GB,rameter language model and,"racy/Correlation. CLS/MoCo = Accuracy. MT=BLEU. LM=Perplexity. rameter language model and 2.0 GB for RoBERTa. Thus, 8-bit optimizers mai"
+W3202388704,64,kb,a limit size of around,le SRAM – known as shared memory – is 15x faster than DRAM but has a limit size of around 64 kb per core. The SRAM-Quantiles algorithm
+W3202388704,1,params,cultly for large models with more than,"oﬁle efforts to use 16-bit opti- mizers report difﬁcultly for large models with more than 1B parameters (Ramesh et al., 2021). Going from 16-bi"
+W3202388704,1,params,beyond,"maintain the quantization buckets. Finally, to maintain stability with huge models beyond 1B parameters, a quantization method needs to not onl"
+W3202388704,209,params,nal model has,"2, 16 heads, and input sub-sequences with a length of 512 tokens each. The ﬁnal model has 209m parameters. Table 3: Ablation analysis of 8-bit Ad"
+W3202388704,1,params,large-scale models beyond,"s in learning rates. We also include some partial ablations for large-scale models beyond 1B parameters. In the large-scale setting, we run sev"
+W3202388704,1.3,params,ve seeds for 8-bit Adam at,"e same hyperparameters. We use a single seed for 32-bit Adam, ﬁve seeds for 8-bit Adam at 1.3B parameters, and a single seed for 8-bit Adam at 1."
+W3202388704,1.5,params,and a single seed for 8-bit Adam at,"it Adam, ﬁve seeds for 8-bit Adam at 1.3B parameters, and a single seed for 8-bit Adam at 1.5B parameters.6 Results are shown in Table 3. The Abl"
+W3202388704,1,params,we observed that models with over,"to our knowledge, are not well understood. For example, we observed that models with over 1B parameters often have hard systemic divergence, wh"
+W3202388704,1,params,among those,"simultaneously cause exploding gradients. In other cases, a single parameter among those 1B parameters assumed a value too large, caused an ex"
+W3202388704,1,params,onds per update per,e of 8-bit optimizers vs commonly used 32-bit optimizers in millisec- onds per update per 1B parameters for 32-bit gradients. This comparision
+W3202388704,1,params,since a single model with more than,"train large models and record instabilities. However, since a single model with more than 1B parameters takes roughly 300 GPU days to run, and"
+W4414116693,3,params,,"prediction. However, despite this similar training approach and the large size of IgT5 (3B parameters), these models tend to perform poorly"
+W4396833660,800,gb,,"ang, Horace He, Anish Thite, Noa Nabeshima, Shawn Presser, and Connor Leahy. The pile: An 800gb dataset of diverse text for language mo"
+W4400951158,26,TB,with,"0 GPUs, along with 2 AMD EPYC 7742 processors. Likewise, it is made up of 24 nodes, with 26 TB of DDR4 memory and 8320 GB of GPU memor"
+W4400951158,8320,GB,with 26 TB of DDR4 memory and,"EPYC 7742 processors. Likewise, it is made up of 24 nodes, with 26 TB of DDR4 memory and 8320 GB of GPU memory. Theta performance is 11"
+W4400951158,"138,000,000",params,a small neural network with,"ble or other special criteria. In the following experiments, a small neural network with 138,000,000 parameters is used, which is considered small com"
+W4417491017,80,GB,ion overhead consumes significant part of,roughput may still under-perform if communication overhead consumes significant part of 80 GB Parameters Activations Gradients Optimi
+W4417491017,32,GB,,"an dense models, while the available bandwidth between CPU and GPU remains constrained at 32 GB/s for Peripheral Component Interconnect"
+W4417491017,3.2,TB,from,"compression results, compressing the 1.6-trillion-parameter Switch Transformer[4] from 3.2 TB to 160 GB, achieving extreme compressio"
+W4417491017,160,GB,TB to,"n results, compressing the 1.6-trillion-parameter Switch Transformer[4] from 3.2 TB to 160 GB, achieving extreme compression of less"
+W4417491017,50,params,fine-grained MoE beyond,"2024. [23] J. Krajewski, M. Chochowski, and D. Korzekwa, Scaling fine-grained MoE beyond 50B parameters: Empirical evaluation and practical ins"
+W4385764034,7.9,GB,,"precision training (305 vs. 124 images/s), as well as consuming 22% less peak GPU memory (7.9GB vs. 10.2GB). While it is commonly be- l"
+W4385764034,10.2,GB,,"training (305 vs. 124 images/s), as well as consuming 22% less peak GPU memory (7.9GB vs. 10.2GB). While it is commonly be- lieved that"
+W4385764034,16,GB,Nvidia V100 GPU equipped with,"ag- nitude improvements in energy efficiency compared to an Nvidia V100 GPU equipped with 16GB memory. Notably, FlashAttention [Dao et"
+W4385764034,530,params,equipped with,"ndreds of billions till now with models such as MT-NLG [Smith et al., 2022] equipped with 530B parameters. Therefore, these SOTA massive models c"
+W4385764034,16,params,The fp,"e fp16 gradients on the CPU memory, and computes the fp32 parameter updates on CPU. The fp16 parameters are kept on GPU and the forward and bac"
+W3211899359,45,TB,a generative model pre-trained on,"ieces. Researchers from OpenAI recently proposed GPT-3, a generative model pre-trained on 45TB data. These massive training examples l"
+W3211899359,1,mb,,"ally, and Kurt Keutzer. Squeezenet: Alexnet-level accuracy with 50x fewer parameters and <1mb model size. CoRR, abs/1602.07360, 2016."
+W3211899359,175,params,called GPT-3 with,"chers from OpenAI ﬁrst pre-trained a large-scale text generation model, called GPT-3 with 175B parameters. It shows that a super-large model can"
+W3086170896,10,TB,up to,"er vision or natural language processing, RecSys tend to have larger model sizes of up to 10TB [7], are memory access intensive [30],"
+W3086170896,10,TB,,key innovation of AIBox is the use of SSD memory to store the parameters of a model up to 10TB in size; the system uses CPU memory as
+W3086170896,10,TB,single-node AIBox is reported to train a,at about 85% after 250 training mini-batches. A single-node AIBox is reported to train a 10TB RecSys with 80% of the throughput of a
+W3086170896,25.6,GB,,"ocessor such as Intel Xeon CPU Memory speed DDR4 DRAM, 6 channels/socket, up to 3200MHz, ∼25.6GB/s/channel CPU memory capacity Typical 1"
+W3086170896,256,GB,up to,"ocket, up to 3200MHz, ∼25.6GB/s/channel CPU memory capacity Typical 1 DIMM/channel, up to 256GB/DIMM = 1.5TB/CPU CPU Interconnect Ultra"
+W3086170896,1.5,TB,GB/DIMM,"3200MHz, ∼25.6GB/s/channel CPU memory capacity Typical 1 DIMM/channel, up to 256GB/DIMM = 1.5TB/CPU CPU Interconnect UltraPath Intercon"
+W3086170896,30,GB,,"5TB/CPU CPU Interconnect UltraPath Interconnect, coherent CPU I/O PCIe Gen4 x16 per CPU, ∼30GB/s AI HW Accelerator Variable Accelerato"
+W3086170896,350,GB,,"r Variable Accelerator Interconnect 7 links per accelerator, x16 serdes lanes/link, 25G, ∼350GB/s/card Accelerator Memory On-package, l"
+W3086170896,100,Gb,typically,"ower Up to 500W @ 54V/48V, support for liquid cooling Scale-out 1x NIC per CPU, typically 100Gb Ethernet B. Homogeneous Platforms NVIDI"
+W3086170896,25.6,GB,,"D Rome 7742, 64 cores each CPU Memory speed DDR4 DRAM, 8 channels/socket, up to 3200MHz, ∼25.6GB/s/channel CPU memory capacity Typical 1"
+W3086170896,256,GB,up to,"ocket, up to 3200MHz, ∼25.6GB/s/channel CPU memory capacity Typical 1 DIMM/channel, up to 256GB/DIMM = 2TB/CPU AI HW Accelerator 8x NVI"
+W3086170896,2,TB,GB/DIMM,"3200MHz, ∼25.6GB/s/channel CPU memory capacity Typical 1 DIMM/channel, up to 256GB/DIMM = 2TB/CPU AI HW Accelerator 8x NVIDIA A100 Ac"
+W3086170896,300,GB,,"tor 8x NVIDIA A100 Accelerator Interconnect Switched all-to-all, NVLink3, 12 links/chip, ∼300GB/s bandwidth per chip Accelerator Memory"
+W3086170896,40,GB,,"Link3, 12 links/chip, ∼300GB/s bandwidth per chip Accelerator Memory HBM2 @ 2430MHz [75], 40GB/chip, 320GB total System Power ∼6.5kW m"
+W3086170896,320,GB,,"inks/chip, ∼300GB/s bandwidth per chip Accelerator Memory HBM2 @ 2430MHz [75], 40GB/chip, 320GB total System Power ∼6.5kW max. Scale-ou"
+W3086170896,200,Gb,,"Memory HBM2 @ 2430MHz [75], 40GB/chip, 320GB total System Power ∼6.5kW max. Scale-out 8x 200Gb/s HDR Inﬁniband TABLE III: Key Features"
+W3086170896,100,Gb,,"ation AI HW Accelerator 8x Habana Gaudi Accelerator Interconnect Switched all-to-all, 10x 100Gb Ethernet per chip of which 7 are availa"
+W3086170896,32,GB,,"100Gb Ethernet per chip of which 7 are available for interconnect Accelerator Memory HBM, 32GB/chip, 256GB total System Power ∼3kW max"
+W3086170896,256,GB,,"net per chip of which 7 are available for interconnect Accelerator Memory HBM, 32GB/chip, 256GB total System Power ∼3kW max. Scale-out"
+W3086170896,100,Gb,,"nnect Accelerator Memory HBM, 32GB/chip, 256GB total System Power ∼3kW max. Scale-out 24x 100Gb Ethernet conﬁgured as 3 links per chip"
+W3086170896,8,Gb,into an,processor directly into a DRAM die. UpMem [27] has built eight 500MHz processors into an 8Gb DRAM. Due to the lower speed of the DRA
+W3086170896,118,GB,,system built from 16 V100 processors [9] since it achieves an “all-reduce bandwidth7” of ∼118GB/s with a maximum per-processor bandwidt
+W3086170896,150,GB,,-reduce bandwidth7” of ∼118GB/s with a maximum per-processor bandwidth (Fig. 9 of [9]) of 150GB/s from six NVLink2 interconnects per V1
+W3086170896,119.5,GB,,"tical peak. 0 20 40 60 80 100 120 100 1000 10000 100000 1000000 ACTUAL FIT 100μs LATENCY, 119.5 GB/s BANDWIDTH All-gather Bandwidth, GB/s"
+W3086170896,62,GB,,"ous chips. Chip Peak HW bandwidth, each direction, per chip CPU: Intel Xeon Platinum 8180 62GB/s UPI, 48GB/s PCIe aggregate [6], [22],"
+W3086170896,48,GB,,"hip Peak HW bandwidth, each direction, per chip CPU: Intel Xeon Platinum 8180 62GB/s UPI, 48GB/s PCIe aggregate [6], [22], [23] GPU: N"
+W3086170896,300,GB,,"Platinum 8180 62GB/s UPI, 48GB/s PCIe aggregate [6], [22], [23] GPU: NVIDIA A100 NVLink3, 300GB/s [21] FPGA: Achronix Speedster AC7t150"
+W3086170896,400,GB,AC7t1500,"[6], [22], [23] GPU: NVIDIA A100 NVLink3, 300GB/s [21] FPGA: Achronix Speedster AC7t1500 400GB/s via 112G SerDes [18] AI HW: Graphcore"
+W3086170896,320,GB,Graphcore GC200,21] FPGA: Achronix Speedster AC7t1500 400GB/s via 112G SerDes [18] AI HW: Graphcore GC200 320GB/s via 10x IPU-Links [14] AI HW: Intel/H
+W3086170896,125,GB,Intel/Habana Gaudi,rDes [18] AI HW: Graphcore GC200 320GB/s via 10x IPU-Links [14] AI HW: Intel/Habana Gaudi 125GB/s via 10x 100GbE [25] Network Switch: B
+W3086170896,"3,200",GB,Tomahawk 4,"AI HW: Intel/Habana Gaudi 125GB/s via 10x 100GbE [25] Network Switch: Broadcom Tomahawk 4 3,200GB/s [26] 2) Memory System Performance: Th"
+W3086170896,1.5,TB,,"for select AI HW. Chip Memory System Intel Xeon CPU DDR4, 6 channels for Xeon Gold, up to 1.5TB [5] NVIDIA A100 HBM, 5 stacks, 40GB tot"
+W3086170896,40,GB,,"Intel Xeon CPU DDR4, 6 channels for Xeon Gold, up to 1.5TB [5] NVIDIA A100 HBM, 5 stacks, 40GB total NVIDIA TU102 RTX2080Ti GDDR6, 11"
+W3086170896,11,GB,,"o 1.5TB [5] NVIDIA A100 HBM, 5 stacks, 40GB total NVIDIA TU102 RTX2080Ti GDDR6, 11 chips, 11GB total Habana Goya DDR4, 2 channels, 16G"
+W3086170896,16,GB,,"GB total NVIDIA TU102 RTX2080Ti GDDR6, 11 chips, 11GB total Habana Goya DDR4, 2 channels, 16GB Graphcore GC2 None, 300MB on-chip Graph"
+W3086170896,300,MB,,"2080Ti GDDR6, 11 chips, 11GB total Habana Goya DDR4, 2 channels, 16GB Graphcore GC2 None, 300MB on-chip Graphcore GC200 900MB on-chip,"
+W3086170896,900,MB,Graphcore GC200,"otal Habana Goya DDR4, 2 channels, 16GB Graphcore GC2 None, 300MB on-chip Graphcore GC200 900MB on-chip, 2x DDR4 channels for 4 chips ["
+W3086170896,18,GB,,"0MB on-chip, 2x DDR4 channels for 4 chips [16] Cerebras CS1 None, all memory is on-wafer, 18GB total Table VIII shows memory types for"
+W3086170896,256,GB,D TSV DIMM,"g lookups. 0 200 400 600 800 1000 1200 1400 TOTAL CAPACITY, GB DDR4 6-CHANNEL 3D TSV DIMM 256GB HBM2E 4 STACKS GDDR6 12 CHIPS Fig. 7: T"
+W3086170896,64,MB,with a,multiple mini-batches. Analyses by Facebook [19] indicate hit rates of 40% to 60% with a 64MB cache. E. Improving existing AI HW acce
+W7130502443,3.2,GB,on the server side resulted in a,"el did not develop bias. Additionally, FP16 optimization on the server side resulted in a 3.2 GB memory savings and reduced server compu"
+W7130502443,2,bytes,each parameter is represented by,") and Variance (v). During the training of a model where each parameter is represented by 2 bytes, the memory cost of the AdamW optimizat"
+W7130502443,4,bytes,a total of,"he optimizer state, creates an additional load per parameter. In this context, a total of 4 bytes of additional memory per parameter is r"
+W7130502443,2,bytes,is required,"eter. In this context, a total of 4 bytes of additional memory per parameter is required: 2 bytes for the ﬁrst moment (momentum) estimate"
+W7130502443,2,bytes,estimate and,nal memory per parameter is required: 2 bytes for the ﬁrst moment (momentum) estimate and 2 bytes for the second moment (variance) estima
+W7130502443,32.0,GB,,"esults In this study, a PC with an 11th Gen Intel® Core™i9-11900F @ 2.50 GHz pro- cessor, 32.0 GB RAM, and NVIDIA GeForce RTX 3070 (8 GB)"
+W7130502443,8,GB,,"n Intel® Core™i9-11900F @ 2.50 GHz pro- cessor, 32.0 GB RAM, and NVIDIA GeForce RTX 3070 (8 GB) graphics card was used to enable large"
+W7130502443,109,GB,,"Large Language Model (LLM) used in our study can be deﬁned as follows: Mmodel ≈|Θ| ∗Q 8 ∗109 GB (1) For the TinyLlama-1.1B model, stati"
+W7130502443,2.2,GB,imately,"(1) For the TinyLlama-1.1B model, static memory usage is determined to be approx- imately 2.2 GB in the |Θ| = 1.1 × 109 and Q = 16 (FP16"
+W7130502443,17.6,GB,reduced from,usage during training of the 1.1 billion parameter TinyLlama model has been reduced from 17.6 GB to 6.6 GB. The low resource consumption
+W7130502443,6.6,GB,GB to,ng training of the 1.1 billion parameter TinyLlama model has been reduced from 17.6 GB to 6.6 GB. The low resource consumption on the cl
+W7130502443,2,Byte,,Mact (2) where: |Θ|: Number of parameters (1.1 × 109). Pweight: Model of weights – FP16 (2 Byte). Pgrad: Gradients – FP16 (2 Byte). Pop
+W7130502443,2,Byte,,rameters (1.1 × 109). Pweight: Model of weights – FP16 (2 Byte). Pgrad: Gradients – FP16 (2 Byte). Popt: Optimizer states (∼2 Byte). M ≈
+W7130502443,2,Byte,,el of weights – FP16 (2 Byte). Pgrad: Gradients – FP16 (2 Byte). Popt: Optimizer states (∼2 Byte). M ≈1.1 × (2 + 2 + 2) 1 = 1.1 × 6 = 6.
+W7130502443,6.6,GB,,nts – FP16 (2 Byte). Popt: Optimizer states (∼2 Byte). M ≈1.1 × (2 + 2 + 2) 1 = 1.1 × 6 = 6.6 GB Each client in the federated learning a
+W7130502443,6.6,GB,federated learning architecture requires,+ 2 + 2) 1 = 1.1 × 6 = 6.6 GB Each client in the federated learning architecture requires 6.6 GB of VRAM capac- ity. In the classic fede
+W7130502443,6.6,GB,VRAM usage was at the,"GPU resources sequentially. During 15 the training of each client, VRAM usage was at the 6.6 GB level required for the TinyLlama-1.1B m"
+W7130502443,3.2,GB,resulted in a net memory savings of,e sum at 16-bit precision instead of 32-bit precision resulted in a net memory savings of 3.2 GB across the system. This provided a 15.6
+W7130502443,20.5,GB,,ethod (FP 32) Proposed Method (FP 16) Absolute Change Improvement Rate Average RAM Usage ∼20.5 GB ∼17.3 GB ∼3.2 15.6% Average CPU Load 39
+W7130502443,17.3,GB,,32) Proposed Method (FP 16) Absolute Change Improvement Rate Average RAM Usage ∼20.5 GB ∼17.3 GB ∼3.2 15.6% Average CPU Load 39.3% 35.4%
+W7130502443,6.6,GB,ne-tuning process requires,at training the TinyLlama-1.1B model on each client as a full ﬁne-tuning process requires 6.6 GB of VRAM capacity. The success rate of f
+W7130502443,6.6,GB,as kept constant at the hardware limit of,"re 9, VRAM usage during each client’s training was kept constant at the hardware limit of 6.6 GB. Thanks to the developed software-based"
+W7130502443,3.2,GB,n has resulted in a net memory savings of,tive total on the server side at 16-bit precision has resulted in a net memory savings of 3.2 GB across the system. This has created a 1
+W3213938204,16,params,,"ed, but this will result in more communication overhead across tensor-parallel ranks. • fp16 params (bool, default: False) If True, the pa-"
+W4387803927,893,params,With,"ali- ties can be iteratively extracted along the layers. 2.4. Scalability strategies With 893M parameters, the Florence [14] FM for computer visi"
+W3159351344,7.5,GB,The whole activations would occupy,"timus can run at a total batch size of 480 on 64 GPUs. The whole activations would occupy 7.5 GB, which is impossible for Megatron to ac"
+W7129409960,2,TB,,"search. The compute nodes were provisioned with two Intel Xeon Platinum 8480+ processors, 2 TB RAM, four NVIDIA 80 GB H100 GPUs, and n"
+W7129409960,80,GB,NVIDIA,"des were provisioned with two Intel Xeon Platinum 8480+ processors, 2 TB RAM, four NVIDIA 80 GB H100 GPUs, and non-volatile memory expr"
+W4385573648,1,byte,it has only,"ity that the first decoded token is a fully formed bias dimension in B, i.e., it has only 1 byte-pair encoding. This process continues u"
+W4385573648,800,gb,,"s Foster, Jason Phang, Ho- race He, Anish Thite, Noa Nabeshima, et al. 2020. The pile: An 800gb dataset of diverse text for lan- guage"
+W4400009261,512,GB,,"Intel Xeon Platinum 8368 processors at 2.4 GHz base and 3.4 GHz maximum turbo frequency, 512 GB local memory, a local 960 GB NVMe SSD d"
+W4400009261,960,GB,a local,"cessors at 2.4 GHz base and 3.4 GHz maximum turbo frequency, 512 GB local memory, a local 960 GB NVMe SSD disk, two network adapters, an"
+W4400009261,40,GB,and four NVIDIA A100-40 GPUs with,"ry, a local 960 GB NVMe SSD disk, two network adapters, and four NVIDIA A100-40 GPUs with 40 GB memory connected 60 via NVLink. Inter-n"
+W4400009261,200,GB,with,"tion uses a low-latency, non-blocking NVIDIA Mellanox InfiniBand 4X HDR interconnect with 200 GB s−1 per port. All experiments used Pyth"
+W4405376708,512,GB,with,"l Xeon Platinum 8368 processors at 2.4 GHz base and 3.4 GHz maximum turbo frequency, with 512 GB local memory, two network adapters, and"
+W4405376708,40,GB,A100-40 GPUs with,"quency, with 512 GB local memory, two network adapters, and four NVIDIA A100-40 GPUs with 40 GB memory connected via NVLink. Inter-node"
+W4414343946,512,GB,Intel Xeon Gold 6230 CPUs and,"des each equipped with 4 NVIDIA GeForce RTX 2080 Ti GPUs, 2 Intel Xeon Gold 6230 CPUs and 512 GB DDR4 RAM. The network follows the Fat-T"
+W4306801122,64,GB,,"operties for 7 popular DNNs. Each machine has an Intel Xeon Gold 6278C CPU with 16 cores, 64 GB RAM, 1 Tesla T4 GPU with 16 GB RAM, a 3"
+W4306801122,16,GB,Tesla T4 GPU with,"ch machine has an Intel Xeon Gold 6278C CPU with 16 cores, 64 GB RAM, 1 Tesla T4 GPU with 16 GB RAM, a 300 GB SSD and runs Ubuntu 20.04"
+W4306801122,300,GB,,"s an Intel Xeon Gold 6278C CPU with 16 cores, 64 GB RAM, 1 Tesla T4 GPU with 16 GB RAM, a 300 GB SSD and runs Ubuntu 20.04 server 64 bit"
+W4306801122,64,GB,Each VM has,"ration. We use cloud VMs, one for the stor- age and one for the compute tier. Each VM has 64 GB RAM, 16 Xeon Gold 6278C vCPUs and one 1"
+W4306801122,16,GB,Xeon Gold 6278C vCPUs and one,"age and one for the compute tier. Each VM has 64 GB RAM, 16 Xeon Gold 6278C vCPUs and one 16 GB Nvidia T4 GPU and runs Ubuntu 20.04 ser"
+W4403702038,16,GB,Core i7 computer with,"on, we present the results obtained by conducting experiments on a Core i7 computer with 16 GB of RAM, using Python packages such as S"
+W3210239237,16,GB,Experimental setup We use,e analysis of memory consumption are discussed in this section. Experimental setup We use 16GB RAM for train- ing the neural network a
+W4400322767,910,MB,achieving a remarkable,"rvised GNN, MLP, and GBoost, TraPPM exhibits superior performance, achieving a remarkable 910 MB RMSE and 4.92% MAPE for memory and 23 m"
+W4400322767,512,GB,,"n: the first comprised an AMD EPYC 7402 processor with two sockets (24 cores per socket), 512 GB DDR4-3200 RAM, and a NVIDIA A100 GPU wi"
+W4400322767,40,GB,and a NVIDIA A100 GPU with,"with two sockets (24 cores per socket), 512 GB DDR4-3200 RAM, and a NVIDIA A100 GPU with 40 GB HBM; while the second utilized 2× Intel"
+W4400322767,16,GB,and a NVIDIA V100 GPU with,"utilized 2× Intel Xeon Gold 6148 CPUs (2× 20 cores at 2.4 GHz) and a NVIDIA V100 GPU with 16 GB HBM. However, we exclusively used the h"
+W3147036542,16,GB,both using 8,arch takes 5.8 GPU days while C2FNAS takes 333 GPU days on the same dataset (both using 8 16GB V100 GPU). We vary the memory constrain
+W3214727809,32,GB,with,"luating our DistIR PyTorch back- end on an NVIDIA DGX-2 node with 16 V100 GPUs, each with 32 GB of memory and connected via NVLink. For"
+W4210597842,16,GB,ervice provides GPU Nvidia P100 which has,"support of the kaggle environment, the kaggle service provides GPU Nvidia P100 which has 16GB VRAM with 3,584 compute unified device"
+W4210597842,6,GB,which has,"s specifications are: Graphics card in this system is Nvidia GeForce RTX 2060, which has 6GB GDDR5X VRAM with 1,920 CUDA cores, pro"
+W4362673027,"1,",params,,"abels Y, parameters and initial neural states of the main network n Wl, Ut0,l, St0,loNL l=1, parameters and initial neural states of local clas"
+W4407184949,520,GB,,"xperiments were carried out on a server equipped with an Intel(R) Xeon(R) Gold 6242R CPU, 520 GB RAM, and an NVIDIA Quadro RTX 6000 with"
+W4407184949,24,GB,and an NVIDIA Quadro RTX 6000 with,"d with an Intel(R) Xeon(R) Gold 6242R CPU, 520 GB RAM, and an NVIDIA Quadro RTX 6000 with 24 GB GDDR6 memory. The soft- ware environmen"
+W4407184949,6.9,GB,The point where improvement stops is at,"filters that are expected to improve query time. The point where improvement stops is at 6.9 GB, which Proc. ACM Manag. Data, Vol. 3, N"
+W4396775772,24,GB,n the environment of nVidia RTX 3090 with,"meter scale of 560M was used for fine-tuning. In the environment of nVidia RTX 3090 with 24GB RAM, it took about four hours to compl"
+W4396775772,24,GB,nVidia RTX 3090 and,"wer. Initially, we tried fine-tuning in an environment equipped with nVidia RTX 3090 and 24GB RAM. Still, no matter how we adjusted t"
+W4396775772,40,GB,which was equipped with,"up the fine-tuning process, we changed to the A100 environment, which was equipped with 40GB RAM to fine-tune the model, and we fin"
+W4396775772,560,params,we first entered prompts directly on the,"to 176B. In the early stages of the experiment, we first entered prompts directly on the 560M parameters model. We tried to let BLOOM generate a"
+W4396775772,560,params,We loaded the BLOOM model with,"unsatisfactory, but this was also the expected result. We loaded the BLOOM model with 560M parameters on the local computer for fine-tuning,"
+W4396775772,560,params,to BLOOM with,he three strategies mentioned in this paper and inputting the above prompt to BLOOM with 560M parameters. Table 5. Results after inputting pr
+W4396775772,560,params,the loss and confusion when training the,"rate a draft of ""criminal fact"". Table 7 shows the loss and confusion when training the 560M parameters model. We can find that increasing the"
+W4210292558,31,bytes,,"= Ptx ∗(PL + PH) ∗Tt PL(1 −PER) (17) PH is the length of the header/trailer, which is (11-31 bytes) in IEEE 802.15.4 [38], Tt is the trans"
+W4210292558,250,kb,ms in the case of,"tes) in IEEE 802.15.4 [38], Tt is the transmis- sion time which is 0.004ms in the case of 250kb/s. - Throughput (Tp) is the number of b"
+W3208617247,4,GB,cessor that shares a,"e, the Nvidia Jetson Nano board houses an ARM Cortex-A57 MPCore pro- cessor that shares a 4GB memory with a Maxwell-based GPU that pe"
+W3208617247,4,bytes,,"mpare the bitmap format with the COO format, which represents indices as either integers (4 bytes) or longs (8 bytes). We denote the memo"
+W3208617247,8,bytes,,"rmat with the COO format, which represents indices as either integers (4 bytes) or longs (8 bytes). We denote the memory footprint (in by"
+W3208617247,4,GB,Nvidia Jetson Nano board that has,mpirical memory footprint measurements are performed on Nvidia Jetson Nano board that has 4GB of memory. More details on the implemen
+W2984315581,12,GB,the paper using a GPU with,"y not possible to re-produce most of the BERT-Large results on the paper using a GPU with 12GB-16GB of RAM, because the maximum batch"
+W2984315581,16,GB,the paper using a GPU with 12GB-,"possible to re-produce most of the BERT-Large results on the paper using a GPU with 12GB-16GB of RAM, because the maximum batch size"
+W2984315581,0.2,GB,ory occupies,"training as an example. The model has 110 million parameters, so model mem- ory occupies 0.2 GB if parameters are stored in half-precis"
+W2984315581,8.49,GB,,"g result for a single GPU, where the model/optimizer/activation memory consumes 0.21/1.03/8.49 GB, respectively. We can see that activati"
+W2984315581,1,GB,,"d second moments are stored in single precision. Conse- quently, BERT’s optimizer memory (1 GB) is ﬁve times of model memory (0.2 GB)."
+W2984315581,0.2,GB,,"e precision. Conse- quently, BERT’s optimizer memory (1 GB) is ﬁve times of model memory (0.2 GB). 0.2 1 8.5 activation 87.6% model 2.1"
+W2984315581,3.66,GB,component accounts for,"en N = 512 (i.e., b = 8), we can see that for BERT-Base, the O(N2) component accounts for 3.66 GB, and the O(N) component accounts for 4."
+W2984315581,4.83,GB,component accounts for,"BERT-Base, the O(N2) component accounts for 3.66 GB, and the O(N) component accounts for 4.83 GB. When the sequence length N increases t"
+W2984315581,7.32,GB,,"n the sequence length N increases to 1024 (i.e., b = 4), the O(N2) component increases to 7.32 GB, while the O(N) part is unchanged. 2.3"
+W2984315581,16,GB,We use GPUs of,"Google BERT is the ofﬁcial pre- trained model from (Devlin et al., 2019). 5We use GPUs of 16 GB memory for proﬁling. BERT with N = 2048"
+W2984315581,32,GB,periments are run 30 times on a,ockBERT. The benchmark code follows huggingface9. All ex- periments are run 30 times on a 32GB V100 GPU with half precision (FP16). We
+W3138479315,"157,000",params,the area overhead required to update all,"parameters as shown in Figure 6. Table II shows the area overhead required to update all 157,000 parameters for different values of P, where P is t"
+W3138479315,"157,000",params,per iteration per image to train all,"e training time required in number of forward passes per iteration per image to train all 157,000 parameters for a population size N of 100. As ment"
+W3170460529,275,MB,with a,"A Table 2, we use ED-MF to choose six informative measurements (or- ange squares) with a 275MB memory limit for each measurement on CI"
+W3170460529,816,MB,guration memory usage for meta-test at,"new dataset. In Setting IV, we cap the single-conﬁguration memory usage for meta-test at 816MB, the median memory of all possible mea-"
+W3170460529,816,MB,sampling ratio and an,estimates in meta-LOOCV Setting I and IV (with a 20% meta-training sampling ratio and an 816MB meta-test memory cap). Each error bar i
+W3170460529,816,MB,ries less than the overall median of,asets by the number of conﬁgurations that take memo- ries less than the overall median of 816MB. We use the ratio of incorrectly classi
+W3170460529,816,MB,for test error and,datasets. The vertical dashed lines show the respective medians: 0.78 for test error and 816MB for memory. We can see both the test er
+W3170460529,816,MB,meta-test memory cap at the median memory,"n the main paper. In meta-LOOCV settings with a meta-test memory cap at the median memory 816MB, Figure 16 shows a histogram of number"
+W3170460529,816,MB,We have the,"y and show the results of Pareto frontier estimates in Figure 18. Setting II. We have the 816MB memory cap for meta-test, and have the"
+W3170460529,816,MB,,"8: Pareto frontier estimates in meta-LOOCV Setting II (full meta-training error matrix, a 816MB memory cap), Setting III (uniformly sam"
+W3170460529,816,MB,,"test memory cap), and Setting VI (non-uniformly sample 20% meta-training measurements, an 816MB meta-test memory cap). Each error bar i"
+W3170460529,816,MB,We have the,"The sampling method is the same as in meta-training (Figure 17). Setting VI. We have the 816MB memory cap for meta-test, and non-unifo"
+W3207770598,16,GB,to train one model on a single,"Virginia region that offers Tesla V100 GPUs, they ﬁrst try to train one model on a single 16GB GPU ($3.06/hr). Alas, the model’s size"
+W3207770598,16,GB,training a 6-billion parameter model on a,"o scale up DL model sizes on a commodity GPU by training a 6-billion parameter model on a 16GB GPU, while the other tools crash at muc"
+W3173063387,2.5,GB,step with CodeBERT requires approximately,"print: as shown in Table 5, a single train- ing step with CodeBERT requires approximately 2.5GB of memory to complete one training step"
+W3173063387,600,MB,formed with just,"k-propagation. Conversely, a single training step with Code2vec was per- formed with just 600MB of GPU memory. This is due to Code2vec’"
+W4213112742,2.5,TB,,"nneau et al. (2019) train a mul- tilingual masked language model (Devlin et al., 2019) on 2.5TB of CommonCrawl ﬁltered data covering 10"
+W4213112742,15.5,GB,,ience we use log2 of the size in MB (WikiSize). English is the highest resource language (15.5GB) and Yoruba the lowest (10MB).2 Tab. 1
+W4213112742,10,MB,,n MB (WikiSize). English is the highest resource language (15.5GB) and Yoruba the lowest (10MB).2 Tab. 1 shows languages and their rel
+W4213112742,24,GB,with,points with a task-speciﬁc dev set. We train each model on a single NVIDIA RTX Titan with 24GB of memory for roughly 20 hours. 4 Are A
+W4213112742,"971,400",params,The 24 bit model with,"s our hypothesis that large models can memorize the entire dataset. The 24 bit model with 971,400 parameters achieves a train accuracy of 1.0 and a"
+W4213112742,3,params,with,"e T5-3B ﬁne- tuned + number normalization model, which uses T5, a much larger model (with 3B parameters) than RoBERTa (300M parameters), ALICE"
+W4213112742,300,params,,"ormalization model, which uses T5, a much larger model (with 3B parameters) than RoBERTa (300M parameters), ALICE obtained competitive results, o"
+W4213112742,4.4,params,,ception of LSTM with contrastive and triplet loss. As the LSTM encoder is rather shallow (4.4M parameters) in compari- son to BERT (110M paramete
+W4213112742,110,params,,"et loss. As the LSTM encoder is rather shallow (4.4M parameters) in compari- son to BERT (110M parameters), it is possible that contrast-based lo"
+W2994673210,2,GB,former layer account for,ulation: the 0.5B parameters used in the largest reported Trans- former layer account for 2GB of memory. Activations for 64K tokens w
+W2994673210,2,GB,requiring another,"dding size 1024 and batch size 8 account for 64K × 1K × 8 = 0.5B ﬂoats, requiring another 2GB of memory. If our memory use was only p"
+W2994673210,17,GB,only requires,"h 64K on a single accelerator. Further, the whole corpus used to train BERT only requires 17GB to store. Why is it then that we cannot"
+W2994673210,16,GB,take,"ase, even at batch-size of 1, this is a 64K ×64K matrix, which in 32-bit ﬂoats would take 16GB of memory. This is impractical and has"
+W2994673210,16,GB,K this again would use an impractical,"is usual to set dff = 4K and nl = 16 so with l = 64K this again would use an impractical 16GB of memory In this section, we show how"
+W2994673210,0.5,params,the,h huge resources or are they simply inefﬁ- cient? Consider the following calculation: the 0.5B parameters used in the largest reported Trans- for
+W2986943082,384,GB,,"un was executed on a single NVIDIA Tesla V100 GPU card, on a 2 Intel Xeon Gold 6146 CPUs, 384 GB RAM machine. While the training time in"
+W2986943082,380,params,word2ketXS embedding that utilizes only,"wers from DrQA model trained using rank-1 order-4 word2ketXS embedding that utilizes only 380 parameters (four 19 × 5 matrices Fjk, see eq. 4) t"
+W3096998353,64,KB,have an underpowered processor and around,"re extremely resource-scarce: a typical MCU may have an underpowered processor and around 64 KB of memory and persistent storage, which"
+W3096998353,0.5,KB,CUs with memory requirements ranging from,"rce-efﬁcient models, especially for “mid-tier” MCUs with memory requirements ranging from 0.5 KB to 64 KB. We show that on a variety of"
+W3096998353,64,KB,KB to,"nt models, especially for “mid-tier” MCUs with memory requirements ranging from 0.5 KB to 64 KB. We show that on a variety of image cla"
+W3096998353,64,KB,IoT-sized MCUs with up to,"lly re- duced computational power. Here, we consider “mid-tier” IoT-sized MCUs with up to 64KB of SRAM and 64KB 1Department of Compute"
+W3096998353,64,KB,oT-sized MCUs with up to 64KB of SRAM and,"putational power. Here, we consider “mid-tier” IoT-sized MCUs with up to 64KB of SRAM and 64KB 1Department of Computer Science and Tec"
+W3096998353,512,KB,,"a higher cost, such as ARM Cortex M4- or M7-based MCUs (up to ≈400 MHz clock frequency, ≤512KB SRAM, ≤1MB Flash). Considering “mid-tie"
+W3096998353,1,MB,,"t, such as ARM Cortex M4- or M7-based MCUs (up to ≈400 MHz clock frequency, ≤512KB SRAM, ≤1MB Flash). Considering “mid-tier” MCUs all"
+W3096998353,64,KB,,"ed by the neural network (ac- tivation matrices) need to ﬁt within the SRAM of the MCU (< 64 KB). • Any static data, such as the neural"
+W3096998353,64,KB,,"k’s parame- ters and program code, need to ﬁt within the ROM / Flash memory of the MCU (< 64 KB). • A network needs to execute quickly"
+W3096998353,64,KB,,s fast high-accuracy microcontroller-sized neural networks with a low memory footprint (< 64 KB). In contrast to other NAS systems for
+W3096998353,2,KB,hods have a low memory footprint of under,"xtraction occurring at a decision path. Both methods have a low memory footprint of under 2KB. More recently, manually designed neura"
+W3096998353,256,KB,,"or more columns2 of the output matrix of each operator. The NAS targets larger MCUs, of > 256 KB SRAM and Flash, and performs the search"
+W3096998353,4,bytes,which occupies,"each parameter is represented by a 32-bit ﬂoating-point number (a float), which occupies 4 bytes. However, we can reduce the per- parame"
+W3096998353,1,byte,bits,"e requirement, NAS simply counts the number of parameters of a neural network at 8 bits = 1 byte per parameter. Latency. In order to dis"
+W3096998353,64,KB,set constraints to either less than,"nds, and up to 3 GPU-days for the remaining tasks. We set constraints to either less than 64 KB of peak memory usage and storage, corre"
+W3096998353,2,KB,less than,"an 64 KB of peak memory usage and storage, corresponding to our target MCUs, or less than 2KB, when required for comparison. Experime"
+W3096998353,64,KB,MCUs with a,"om scratch with pruning, and are within our assumed constraints of “mid-tier” MCUs with a 64 KB memory and storage limit. The results s"
+W3096998353,0.5,KB,,"ude faster (in MACs). For MNIST, the search found a pruned (yet still dense) model with < 0.5 KB parameters and > 99% accuracy. Earlier,"
+W3096998353,80,KB,,"t al., 2017) 94.45 <38.6 K unk. ≈2.7 M MACs ↑2.2× MCUNet (Lin et al., 2020a) ≈91.20 < 1 M 80 KB unk. Acc. ↓4.4% MCUNet ≈95.91 < 1 M 311"
+W3096998353,311,KB,,"s ↑2.2× MCUNet (Lin et al., 2020a) ≈91.20 < 1 M 80 KB unk. Acc. ↓4.4% MCUNet ≈95.91 < 1 M 311 KB unk. RAM ↑14.7× µNAS (1960 steps, 39 GP"
+W3096998353,21.1,KB,,"4.4% MCUNet ≈95.91 < 1 M 311 KB unk. RAM ↑14.7× µNAS (1960 steps, 39 GPU-days) 95.58 37 K 21.1 KB 1.1 M MN-KWS (L) (Banbury et al., 2020)"
+W3096998353,25.7,KB,,"al., 2020) 95.3 612 K 208 K unk. Size ↑31.8× µNAS (1514 steps, 30 GPU-days) 95.36 19.2 K 25.7 KB 1.1 M Fashion MNIST reported (Zalando,"
+W3096998353,12.6,KB,,"lando, 2020) 92.50 ≈100 K unk. unk. Size ↑1.6× µNAS (1161 steps, 3 GPU-days) 93.22 63.6 K 12.6 KB 4.4 M CIFAR-10 LEMONADE (Elsken et al.,"
+W3096998353,15.4,KB,,"E (Elsken et al., 2018) ≈91.77 10 K unk. unk. µNAS (4205 steps, 23 GPU-days) 86.49 11.4 K 15.4 KB 384 K Acc. ↓5% Chars74K µNAS (1755 step"
+W3096998353,9.75,KB,,") 86.49 11.4 K 15.4 KB 384 K Acc. ↓5% Chars74K µNAS (1755 steps, 2 GPU-days) 82.65 3.85 K 9.75 KB 279 K µNAS (1724 steps, 2 GPU-days) 76."
+W3096998353,1.81,KB,,"steps, 2 GPU-days) 82.65 3.85 K 9.75 KB 279 K µNAS (1724 steps, 2 GPU-days) 76.05 13.9 K 1.81 KB 111 K Table 2. Pareto-optimal architect"
+W3096998353,0.5,MB,,"W. J., and Keutzer, K. SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and < 0.5 MB model size. arXiv preprint arXiv:1602.0"
+W3096998353,2,kb,machine learning in,"l report, 2009. Kumar, A., Goyal, S., and Varma, M. Resource-efﬁcient machine learning in 2 kb ram for the internet of things. In Inte"
+W3096998353,2.5,KB,,in Table 3. Requested objective bounds Error Peak memory Model size MACs MNIST < 0.0350 < 2.5 KB < 4.5 K < 30 M Chars74K < 0.3000 < 10 K
+W3096998353,10,KB,,or Peak memory Model size MACs MNIST < 0.0350 < 2.5 KB < 4.5 K < 30 M Chars74K < 0.3000 < 10 KB < 20 K < 1 M CIFAR-10 < 0.1800 < 75 KB
+W3096998353,75,KB,,0.0350 < 2.5 KB < 4.5 K < 30 M Chars74K < 0.3000 < 10 KB < 20 K < 1 M CIFAR-10 < 0.1800 < 75 KB < 75 K < 30 M Speech Commands < 0.0850
+W3096998353,60,KB,,0 < 10 KB < 20 K < 1 M CIFAR-10 < 0.1800 < 75 KB < 75 K < 30 M Speech Commands < 0.0850 < 60 KB < 40 K < 20 M Fashion MNIST < 0.1000 <
+W3096998353,64,KB,,KB < 75 K < 30 M Speech Commands < 0.0850 < 60 KB < 40 K < 20 M Fashion MNIST < 0.1000 < 64 KB < 64 K < 30 M Table 3. Resource bounds
+W4388579061,52,bytes,raw packet size of,"ator. The network is steeped with OGM.s that are small, with a typical raw packet size of 52 bytes, including IP and UDP overhead. OGMs co"
+W4388579061,1.9,MB,,on. The major advantage of binary precision is that the pre-trained weights of the model (1.9 MB) fit very well within the on-chip memor
+W4388579061,0.5,MB,than,"lexible, memory-efficient, and ultra-lightweight object detection networks with less than 0.5MB of memory. However, these optimised mod"
+W4388579061,320,kB,it within a mere,"oned. MCUNet significantly reduces memory usage for MobileNetv2, fitting it within a mere 320kB of RAM. This impressive feat is accompl"
+W4388579061,1.8,MB,,ileNet and MobileNetv2 Model ImageNet Top 1 (%) SRAM MobileNetv1 68.4 NS MobileNetv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8
+W4388579061,238,kB,,el ImageNet Top 1 (%) SRAM MobileNetv1 68.4 NS MobileNetv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int
+W4388579061,196,kB,,MobileNetv1 68.4 NS MobileNetv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int8 68.5 452 kB MCUNetv2-int8
+W4388579061,452,kB,,Netv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int8 68.5 452 kB MCUNetv2-int8 71.8 465 kB Grouped and d
+W4388579061,465,kB,,-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int8 68.5 452 kB MCUNetv2-int8 71.8 465 kB Grouped and depth-wise convolutions uti
+W4388579061,0.5,MB,,"ally WJ., Keutzer K. “SqueezeNet: AlexNet-level accuracy with 50x fewer parame- ters and <0.5MB model size”. arXiv preprint, Nov. 2016."
+W4388579061,14,GB,the required VRAM down from,"4-, 3- and even 2-bit formats [20], which (plural) can reduce the required VRAM down from 14GB to roughly 4 GBs for a 7B model (7B rep"
+W4388579061,7,TB,equipped with a,"semiconductor or automotive sectors. • A workstation, provided by DEEPS, equipped with a 7 TB storage system, an AMD RyzenTM Threadri"
+W4388579061,2.6,params,with only,"re maps. As a result, MobileNetV2 TOP-1 Ima- geNet performance reaches 71.978%, with only 2.6M parameters and 0.3G Flops. Table 5.1 details the p"
+W4388579061,3.5,params,G and,".52 61 0.71 VGG16 76.3 132.8 7.61 5.2 CNNs 113 72.99%, with comparable FLOPs of 0.3G and 3.5M parameters. Table 5.1 benchmarks ShuffletNet v2 ac"
+W4388579061,138,params,,"ary analysis. Classical neural networks rely on millions of parameters (e.g., VGGNet has ∼138M parameters, and ResNet-152 has ∼60.3M parameters)"
+W4388579061,60.3,params,,"ks rely on millions of parameters (e.g., VGGNet has ∼138M parameters, and ResNet-152 has ∼60.3M parameters) [84]. Understanding the interconnectio"
+W4391607015,0.5,MB,than,"exible, memory-efﬁcient, and ultra-lightweight object detection networks with less than 0.5MB of memory. However, these optimised mod"
+W4391607015,320,kB,it within a mere,"oned. MCUNet signiﬁcantly reduces memory usage for MobileNetv2, ﬁtting it within a mere 320kB of RAM. This impressive feat is accompl"
+W4391607015,1.8,MB,,d MobileNetv2 Model ImageNet Top 1 (%) SRAM MobileNetv1 68.4 NS MobileNetv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-
+W4391607015,238,kB,,t Top 1 (%) SRAM MobileNetv1 68.4 NS MobileNetv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1
+W4391607015,196,kB,,68.4 NS MobileNetv2 69.8 1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int8 68.5 452 kB MCUNetv2-
+W4391607015,452,kB,,1.8 MB MCUNetv1-int8 60.3 238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int8 68.5 452 kB MCUNetv2-int8 71.8 465 kB Grouped a
+W4391607015,465,kB,,238 kB MCUNetv2-int8 64.90 196 kB MCUNetv1-int8 68.5 452 kB MCUNetv2-int8 71.8 465 kB Grouped and depth-wise convolutions ut
+W4391607015,0.5,MB,,"lly WJ., Keutzer K. “SqueezeNet: AlexNet-level accuracy with 50x fewer parame­ ters and <0.5MB model size”. arXiv preprint, Nov. 2016."
+W4391607015,2.6,params,with only,"re maps. As a result, MobileNetV2 TOP-1 Ima­ geNet performance reaches 71.978%, with only 2.6M parameters and 0.3G Flops. Table 5.1 details the"
+W4391607015,3.5,params,G and,".71 VGG16 76.3 132.8 7.61 5.2 CNNs 113 72.99%, with comparable FLOPs of 0.3G and 3.5M parameters. Table 5.1 benchmarks ShufﬂetNet v2 ac"
+W4376122835,80,KB,,"shown above. The DietCNN LUTs for this network are as follows: 1. Main LUTs: 1. conv lut (80KB), 2. fc lut (92KB), 3. add lut (392KB),"
+W4376122835,92,KB,,"ietCNN LUTs for this network are as follows: 1. Main LUTs: 1. conv lut (80KB), 2. fc lut (92KB), 3. add lut (392KB), 4. relu lut (4KB)"
+W4376122835,392,KB,,"s network are as follows: 1. Main LUTs: 1. conv lut (80KB), 2. fc lut (92KB), 3. add lut (392KB), 4. relu lut (4KB), 5. centroid lut (4"
+W4376122835,4,KB,,"ows: 1. Main LUTs: 1. conv lut (80KB), 2. fc lut (92KB), 3. add lut (392KB), 4. relu lut (4KB), 5. centroid lut (4KB). 2. Filter LUTs"
+W4376122835,4,KB,,"onv lut (80KB), 2. fc lut (92KB), 3. add lut (392KB), 4. relu lut (4KB), 5. centroid lut (4KB). 2. Filter LUTs: 6. c1 sym filter (4KB"
+W4376122835,4,KB,,"lut (392KB), 4. relu lut (4KB), 5. centroid lut (4KB). 2. Filter LUTs: 6. c1 sym filter (4KB), 7. c2 sym filter (96KB), 8. c3 sym fi"
+W4376122835,96,KB,,"t (4KB), 5. centroid lut (4KB). 2. Filter LUTs: 6. c1 sym filter (4KB), 7. c2 sym filter (96KB), 8. c3 sym filter (392KB), 9. c4 sym f"
+W4376122835,392,KB,,"(4KB). 2. Filter LUTs: 6. c1 sym filter (4KB), 7. c2 sym filter (96KB), 8. c3 sym filter (392KB), 9. c4 sym filter (748KB), 10. c5 sym"
+W4376122835,748,KB,,"c1 sym filter (4KB), 7. c2 sym filter (96KB), 8. c3 sym filter (392KB), 9. c4 sym filter (748KB), 10. c5 sym filter (1.6MB), 11. c6 sym"
+W4376122835,1.6,MB,,"sym filter (96KB), 8. c3 sym filter (392KB), 9. c4 sym filter (748KB), 10. c5 sym filter (1.6MB), 11. c6 sym filter (3.2MB), 12. c7 sym"
+W4376122835,3.2,MB,,"m filter (392KB), 9. c4 sym filter (748KB), 10. c5 sym filter (1.6MB), 11. c6 sym filter (3.2MB), 12. c7 sym filter (3.2MB), 13. c8 sym"
+W4376122835,3.2,MB,,"filter (748KB), 10. c5 sym filter (1.6MB), 11. c6 sym filter (3.2MB), 12. c7 sym filter (3.2MB), 13. c8 sym filter (3.2MB), 14. f1 sym"
+W4376122835,3.2,MB,,"filter (1.6MB), 11. c6 sym filter (3.2MB), 12. c7 sym filter (3.2MB), 13. c8 sym filter (3.2MB), 14. f1 sym filter (8KB) 3. Bias LUTs:"
+W4376122835,8,KB,,"filter (3.2MB), 12. c7 sym filter (3.2MB), 13. c8 sym filter (3.2MB), 14. f1 sym filter (8KB) 3. Bias LUTs: 15. c1b lut (48KB), 16."
+W4376122835,48,KB,,"er (3.2MB), 13. c8 sym filter (3.2MB), 14. f1 sym filter (8KB) 3. Bias LUTs: 15. c1b lut (48KB), 16. c2b lut (88KB), 17. c3b lut (140K"
+W4376122835,88,KB,,"ym filter (3.2MB), 14. f1 sym filter (8KB) 3. Bias LUTs: 15. c1b lut (48KB), 16. c2b lut (88KB), 17. c3b lut (140KB), 18. c4b lut (140"
+W4376122835,140,KB,,"4. f1 sym filter (8KB) 3. Bias LUTs: 15. c1b lut (48KB), 16. c2b lut (88KB), 17. c3b lut (140KB), 18. c4b lut (140KB), 19. c5b lut (224"
+W4376122835,140,KB,,") 3. Bias LUTs: 15. c1b lut (48KB), 16. c2b lut (88KB), 17. c3b lut (140KB), 18. c4b lut (140KB), 19. c5b lut (224KB), 20. c6b lut (256"
+W4376122835,224,KB,,"1b lut (48KB), 16. c2b lut (88KB), 17. c3b lut (140KB), 18. c4b lut (140KB), 19. c5b lut (224KB), 20. c6b lut (256KB), 21. c7b lut (220"
+W4376122835,256,KB,,"b lut (88KB), 17. c3b lut (140KB), 18. c4b lut (140KB), 19. c5b lut (224KB), 20. c6b lut (256KB), 21. c7b lut (220KB), 22. c8b lut (204"
+W4376122835,220,KB,,"lut (140KB), 18. c4b lut (140KB), 19. c5b lut (224KB), 20. c6b lut (256KB), 21. c7b lut (220KB), 22. c8b lut (204KB), 23. f1b lut (8KB"
+W4376122835,204,KB,,"lut (140KB), 19. c5b lut (224KB), 20. c6b lut (256KB), 21. c7b lut (220KB), 22. c8b lut (204KB), 23. f1b lut (8KB) Total: 23 LUTs of s"
+W4376122835,8,KB,,"lut (224KB), 20. c6b lut (256KB), 21. c7b lut (220KB), 22. c8b lut (204KB), 23. f1b lut (8KB) Total: 23 LUTs of size 14MB. Note that"
+W4376122835,14,MB,LUTs of size,"56KB), 21. c7b lut (220KB), 22. c8b lut (204KB), 23. f1b lut (8KB) Total: 23 LUTs of size 14MB. Note that this is the final size of th"
+W4376122835,8.0,KB,,"ntrast, the standard VGG-11 model has the following memory footprint: 1. Filters: 1. c1f (8.0KB), 2. c2f (232KB), 3. c3f (892KB), 4. c4"
+W4376122835,232,KB,,"dard VGG-11 model has the following memory footprint: 1. Filters: 1. c1f (8.0KB), 2. c2f (232KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5"
+W4376122835,892,KB,,"l has the following memory footprint: 1. Filters: 1. c1f (8.0KB), 2. c2f (232KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6"
+W4376122835,1.8,MB,,"ing memory footprint: 1. Filters: 1. c1f (8.0KB), 2. c2f (232KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6f (6MB), 7. c7f"
+W4376122835,3.3,MB,,"rint: 1. Filters: 1. c1f (8.0KB), 2. c2f (232KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6f (6MB), 7. c7f (5.3MB) 8. c8f ("
+W4376122835,6,MB,,": 1. c1f (8.0KB), 2. c2f (232KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6f (6MB), 7. c7f (5.3MB) 8. c8f (4.9MB) 9. f1f"
+W4376122835,5.3,MB,,"B), 2. c2f (232KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6f (6MB), 7. c7f (5.3MB) 8. c8f (4.9MB) 9. f1f (16KB) 2. Biases"
+W4376122835,4.9,MB,,"KB), 3. c3f (892KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6f (6MB), 7. c7f (5.3MB) 8. c8f (4.9MB) 9. f1f (16KB) 2. Biases: 10. c1b (4KB)"
+W4376122835,16,KB,,"2KB), 4. c4f (1.8MB), 5. c5f (3.3MB), 6. c6f (6MB), 7. c7f (5.3MB) 8. c8f (4.9MB) 9. f1f (16KB) 2. Biases: 10. c1b (4KB) , 11. c2b (4K"
+W4376122835,4,KB,,"5f (3.3MB), 6. c6f (6MB), 7. c7f (5.3MB) 8. c8f (4.9MB) 9. f1f (16KB) 2. Biases: 10. c1b (4KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4"
+W4376122835,4,KB,,"6f (6MB), 7. c7f (5.3MB) 8. c8f (4.9MB) 9. f1f (16KB) 2. Biases: 10. c1b (4KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4b (4KB), 14. c5b"
+W4376122835,4,KB,,"f (5.3MB) 8. c8f (4.9MB) 9. f1f (16KB) 2. Biases: 10. c1b (4KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4b (4KB), 14. c5b (4KB), 15. c6b"
+W4376122835,4,KB,,"f (4.9MB) 9. f1f (16KB) 2. Biases: 10. c1b (4KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4b (4KB), 14. c5b (4KB), 15. c6b (4KB), 16. c7b"
+W4376122835,4,KB,,"f (16KB) 2. Biases: 10. c1b (4KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4b (4KB), 14. c5b (4KB), 15. c6b (4KB), 16. c7b (4KB), 17. c8b"
+W4376122835,4,KB,,"ses: 10. c1b (4KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4b (4KB), 14. c5b (4KB), 15. c6b (4KB), 16. c7b (4KB), 17. c8b (4KB), 18. c6b"
+W4376122835,4,KB,,"KB) , 11. c2b (4KB), 12. c3b (4KB), 13. c4b (4KB), 14. c5b (4KB), 15. c6b (4KB), 16. c7b (4KB), 17. c8b (4KB), 18. c6b (4KB) Total: S"
+W3175549063,2,KB,about,"n time-varying available hardware resources. The pre- stored batch-norm parameters (about 2KB for each sub- network) can be loaded, s"
+W3175549063,8,GB,and,"c-OFA on the Nvidia Jetson Xavier NX. The platform has a 384-core GPU, a 6- core CPU, and 8 GB of uniﬁed memory. The frequency is 6 0"
+W4386355230,240,KB,as they occupy a mere,"fficient resource utilization of the models is a noteworthy aspect, as they occupy a mere 240 KB, which is approximately 70.6% of the to"
+W4386355230,340,KB,equipped with,"imately 70.6% of the total RAM available on the STM32F746G microcontroller (equipped with 340 KB of RAM). Moreover, their utilization of"
+W4386355230,96,KB,mately,"ocontroller (equipped with 340 KB of RAM). Moreover, their utilization of approxi- mately 96 KB of flash memory storage accounts for ab"
+W4386355230,1,MB,which boasts,"ge accounts for about 9.4% of the total flash memory available on the board, which boasts 1 MB of flash memory. This optimized use of"
+W4386355230,1,Mb,With its,"ed edge device featuring an STM32F746NGH6 Arm Cortex core-based microcontroller. With its 1 Mb of flash memory and 340 Kbytes of RAM,"
+W4214951654,256,MB,has,"irst, edge devices are memory-constrained. For example, a Raspberry Pi 1 Model A only has 256MB of memory, which is sufficient for infe"
+W4214951654,1,GB,is close to,"DRAM. For instance, the training memory of MobileNetV2, under batch size 16, is close to 1GB, which is by far larger than the SRAM s"
+W4214951654,326,MB,,"to memory-efficiency (Figure 10 right). It still requires a large amount of memory (e.g., 326MB under batch size 8) to store the input"
+W4214951654,250,MB,e transfer learning memory from more than,"ons and Future Directions TinyTL [26] reduces the transfer learning memory from more than 250MB to only 16MB, making it promising for i"
+W4214951654,16,MB,rning memory from more than 250MB to only,"Directions TinyTL [26] reduces the transfer learning memory from more than 250MB to only 16MB, making it promising for in-memory comp"
+W4214951654,37.3,GB,ce the adjacency matrix alone can take up,up to large scenes with more than 105 points since the adjacency matrix alone can take up 37.3 GB of GPU memory. Point-based methods have
+W4214951654,0.5,MB,,and Kurt Keutzer. 2016. SqueezeNet: AlexNet-Level Accuracy with 50× Fewer Parameters and <0.5MB Model Size. arXiv preprint arXiv:1602.0
+W4214951654,4.2,params,M MACs and,"vector fed to the final fully-connected layer with 1000 output units. With 569M MACs and 4.2M parameters, MobileNetV1 achieves 70.6% top-1 accur"
+W4214951654,3.4,params,on ImageNet with only 300M MACs and,"provements, MobileNetV2 achieves 72.0% top-1 accuracy on ImageNet with only 300M MACs and 3.4M parameters (Table 1). • ShuffleNets. ShuffleNetV1"

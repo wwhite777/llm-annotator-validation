@@ -1,0 +1,60 @@
+openalex_id,code,flags,bytes_fed,bytes_total,truncated,total_quote,components,sum_check
+W3202388704,TERM_LEVEL,YYYY,71197,71197,0,"For 32-bit states, Momentum and Adam consume 4 and 8 bytes per parameter.",Adam State 1=32 bits/parameter | Adam State 2=32 bits/parameter,32 + 32 = 64 bits/parameter = 8 bytes/parameter
+W4414116693,TOTAL_ONLY,YNNN,57563,57563,0,"The large-scale models, including CurrAb, used a 650M parameter ESM-2 architecture with RoPE and the < cls> token as the separator token in the paired and unpaired sequences.",NONE,NONE
+W4396833660,TOTAL_ONLY,YNNN,73830,73830,0,"We train Finance 13B, a 13 billion-parameter language model tailored to cater to a diverse array of tasks within the financial sector.",NONE,NONE
+W4400951158,TOTAL_ONLY,YNNN,50350,50350,0,"In the following experiments, a small neural network with 138,000,000 parameters is used, which is considered small compared to other trillion-parameter neural networks.",NONE,NONE
+W4417491017,TOTAL_ONLY,YNNY,120000,140860,1,"For instance, a 1-trillion-parameter MoE model trained under Brain Floating point 16-bit (BF16) mixed-precision requires approximately 16 terabytes (TB) of memory to accommodate the model parameters, ",NONE,NONE
+W4385764034,AMBIGUOUS,YYNY,54214,54214,0,"For example, based on a batch size of 64 and image resolution of 224 × 224, training a DeiT-B [Touvron et al., 2021b] on RTX3090 under AMP is 2× faster than full-precision training (305 vs. 124 images",master copy of weights=FP32 | activations=FP16 | gradients=FP16 | weights=FP16,32 bits/weight + 16 bits/activation + 16 bits/gradient + 16 bits/weight cannot be summed to 7.9GB because element counts and other state sizes are not stated.
+W3211899359,TERM_LEVEL,YYYY,120000,226124,1,"With SVD decomposition, the spatial complexity can be reduced from O(mn) to O(r(m + n + 1)).",U=mr | S=r | V=rn,mr + r + rn = r(m + n + 1)
+W3086170896,TERM_LEVEL,YYYY,76154,76154,0,"With the conﬁguration shown, up to 5.5TB of memory can be provided for a RecSpeed system, of which 27% would be fast HBM.",HBM2E=1.5TB | DDR4=4TB,1.5TB + 4TB = 5.5TB (exact)
+W7130502443,TERM_LEVEL,YYYY,60726,60726,0,The peak VRAM usage during training of the 1.1 billion parameter TinyLlama model has been reduced from 17.6 GB to 6.6 GB.,model weights=2 bytes/parameter | gradients=2 bytes/parameter | optimizer states=∼2 bytes/parameter,1.1×10^9 parameters × (2+2+2) bytes/parameter = 6.6×10^9 bytes ≈ 6.6 GB
+W3213938204,TOTAL_ONLY,YNNN,103896,103896,0,"We train larger variants of RoBERTa and BERT under two different model conﬁgurations shown in Table 1, both totaling 10 billion parameters.",NONE,NONE
+W4387803927,TOTAL_ONLY,YNNN,21653,21653,0,"With 893M parameters, the Florence [14] FM for computer vision was trained for 10 days on 512 NVIDIA A100 GPUs.",NONE,NONE
+W3159351344,TERM_LEVEL,YYYY,51457,51457,0,"On the other hand, in a single Transformer layer, each device has to host intermediate activations of size 3𝑏𝑠ℎ at least (input and output of self-attention, output of MLP).",input of self-attention=𝑏𝑠ℎ | output of self-attention=𝑏𝑠ℎ | output of MLP=𝑏𝑠ℎ,𝑏𝑠ℎ + 𝑏𝑠ℎ + 𝑏𝑠ℎ = 3𝑏𝑠ℎ
+W7129409960,TOTAL_ONLY,YNNN,70300,70300,0,"2,884.497",NONE,NONE
+W4385573648,TOTAL_ONLY,YNNN,63821,63821,0,We use the 1.3B parameter version of GPT-Neo.,NONE,NONE
+W4400009261,TOTAL_ONLY,YNNY,42590,42590,0,"The results of this study show that the massive ESB term can be replaced by a simple learned positional embedding, reducing the size of the term that learns ""earth-specific"" locality by 20.4 million p",Earth-specific positional bias term=40.4 million parameters,NONE
+W4405376708,TOTAL_ONLY,YNNY,48627,48627,0,"The results of this study show that the massive ESB term can be replaced by simple learned positional embedding, reducing the size of the term that learns the Earth-speciﬁc locality by 20.4 million pa",Earth-speciﬁc positional bias (ESB)=40.4 million parameters,40.4 million / 64.2 million = 62.9 %; 23.8 million parameters are not named as a component.
+W4414343946,NO_RESOURCE_CLAIM,NNNN,74551,74551,0,NONE,NONE,NONE
+W3112475255,NO_RESOURCE_CLAIM,NNNN,120000,265222,1,NONE,NONE,NONE
+W4306801122,TOTAL_ONLY,YNNN,90437,90437,0,Figure 2c shows the maximum amount of GPU memory needed for the processing of each layer for a batch size of 128.,NONE,NONE
+W4403702038,TOTAL_ONLY,YNNN,39333,39333,0,"Specifically, its execution time was 10 times shorter than that of the referenced models, and its memory consumption was 3 times lower than that of ResNet.",NONE,NONE
+W3210239237,TOTAL_ONLY,YNNN,24761,24761,0,Here the least memory consumed is 2611 MBs when compared to 2506 MBs in MNIST.,NONE,NONE
+W4400322767,TOTAL_ONLY,NNNN,55210,55210,0,NONE,NONE,NONE
+W3147036542,TERM_LEVEL,YYYY,49855,49855,0,The expected memory usage Me of the searched model is:,skip connection=M1 | 3x3x3 3D convolution=M2 | P3D 3x3x1=M3 | P3D 3x1x3=M4 | P3D 1x3x3=M5,"Me=Σ_iΣ_j η_j^i(Σ_e cp_j(e)Σ_n α_n^(i,e)Mn); exact symbolic equality (0% discrepancy)"
+W3214727809,TOTAL_ONLY,YNNN,62803,62803,0,"We note that the 175 billion parameter GPT-2 model is similar to the largest model evaluated in (Brown et al., 2020), i.e. the canonical GPT-3.",NONE,NONE
+W4210597842,NO_RESOURCE_CLAIM,NNNN,46729,46729,0,NONE,NONE,NONE
+W4362673027,TERM_LEVEL,YYYY,85157,85157,0,“The memory cost (MC) of an SNN can be determined by MC = N (w) + MC (CG) + C = N (w) + N (states) + N (inter.) + N (grads) + C”,trainable parameters=N(w) | neural states=N(states) | intermediate tensors=N(inter.) | gradients=N(grads) | CUDA workspace=C,MC=N(w)+N(states)+N(inter.)+N(grads)+C; exact equality (0% difference)
+W4407184949,TERM_LEVEL,YYYY,95719,95719,0,"The space complexity of LeaFi O(𝑛𝑞+ 𝑠𝐹𝑛𝐹), although proportional to the training data size 𝑛𝑞 and number of inserted filters 𝑛𝐹, is negligible compared to the dataset size 𝑛.",training data=O(𝑛𝑞) | inserted filters=O(𝑠𝐹𝑛𝐹),O(𝑛𝑞) + O(𝑠𝐹𝑛𝐹) = O(𝑛𝑞 + 𝑠𝐹𝑛𝐹)
+W4367555175,TOTAL_ONLY,NYNY,72360,72360,0,NONE,LSTM=128 neurons | hidden layer 1=64 neurons | hidden layer 2=32 neurons | hidden layer 3=16 neurons | output layer=10 neurons,"128+64+32+16+10=250 neurons, but no stated total exists for comparison"
+W4396775772,TOTAL_ONLY,YNNN,42075,42075,0,"We loaded the BLOOM model with 560M parameters on the local computer for fine-tuning, which computer equips RTX-3090, and the dataset was also preprocessed on the local computer, as described in this ",NONE,NONE
+W3192348266,TOTAL_ONLY,NNNN,32514,32514,0,NONE,NONE,NONE
+W4210292558,NO_RESOURCE_CLAIM,NNNN,41917,41917,0,NONE,NONE,NONE
+W3159395934,TERM_LEVEL,YYYY,40160,40160,0,"In summary, training twice 8,070 variables (i.e. 16,140 variables) for 20 epochs with the use of the proposed topology, the performance is similar to training 27,475 variables for 50 epochs, a rather ","first ANN=8,070 variables | second ANN=8,070 variables","8,070 + 8,070 = 16,140 variables (0% difference)"
+W3208617247,TERM_LEVEL,YYYY,61043,61043,0,𝑀𝑏= 4× non-zero activations + (1/8) × total activations,non-zero activation values=4× non-zero activations | bitmap indices=(1/8)× total activations,4× non-zero activations + (1/8)× total activations = 𝑀𝑏 (exact; 0% discrepancy)
+W2984315581,TERM_LEVEL,YYYY,47983,47983,0,9.73,model memory=0.21 GB | optimizer memory=1.03 GB | activation memory=8.49 GB,0.21 + 1.03 + 8.49 = 9.73 GB
+W3000181403,TOTAL_ONLY,YNNN,51897,51897,0,"Our results show that with 70% target sparsity, over 75% top-1 accuracy is achievable.",NONE,NONE
+W2997710335,TOTAL_ONLY,NYNY,45091,45091,0,NONE,word embeddings=∼21% of the model’s memory | feed-forward networks and sub-word embeddings=∼72% of BERT’s total memory usage,"21% + 72% = 93%, but the components overlap and no total figure is stated"
+W3157863280,TOTAL_ONLY,NNNN,61551,61551,0,NONE,NONE,NONE
+W2976872728,TOTAL_ONLY,NNNN,51903,51903,0,NONE,NONE,NONE
+W3036438999,TERM_LEVEL,YYYY,113404,113404,0,Suppose we have 2 + k pieces of free memory to compute all of the gradients associated with an evicted forward tensor path of length Lk.,current tensor computation=2 units | intermediate rematerialized tensors=k units,2 + k = 2 + k pieces of free memory
+W3138479315,TOTAL_ONLY,YNNN,24646,24646,0,"The QKeras neural network we trained on MNIST consists of 3 hidden layers with 178,110 total trainable parameters.",NONE,NONE
+W3105909918,TOTAL_ONLY,YNNN,15119,15119,0,"However, the ever larger computational requirements of such cutting-edge models—which quickly approximates the scale of a trillion parameters (Lepikhin et al., 2020)—imposes challenges to their widesp",NONE,NONE
+W3170460529,TERM_LEVEL,YYYY,73707,73707,0,181,activations=136MB | optimizer=37MB | weights=6MB,"136MB + 37MB + 6MB = 179MB; vs 181MB total, difference = 2MB (1.1%)"
+W3207770598,TOTAL_ONLY,YNNN,44576,44576,0,"We also show that HYDRA is able to scale up DL model sizes on a commodity GPU by training a 6-billion parameter model on a 16GB GPU, while the other tools crash at much smaller model sizes.",NONE,NONE
+W3171089140,NO_RESOURCE_CLAIM,NNNN,41801,41801,0,NONE,NONE,NONE
+W2996232440,NO_RESOURCE_CLAIM,NNNN,65185,65185,0,NONE,NONE,NONE
+W2972078341,TOTAL_ONLY,NNNN,120000,135725,1,NONE,NONE,NONE
+W3173063387,TOTAL_ONLY,YNNN,31840,31840,0,"Conversely, a single training step with Code2vec was performed with just 600MB of GPU memory.",NONE,NONE
+W4213112742,NO_RESOURCE_CLAIM,NNNN,120000,847434,1,NONE,NONE,NONE
+W2994673210,TOTAL_ONLY,YNNN,39066,39066,0,In a big Transformer it is usual to set dff = 4K and nl = 16 so with l = 64K this again would use an impractical 16GB of memory,NONE,NONE
+W2986943082,TERM_LEVEL,YYYY,31915,31915,0,"Test set questions and answers from DrQA model trained using rank-1 order-4 word2ketXS embedding that utilizes only 380 parameters (four 19 × 5 matrices Fjk, see eq. 4) to encode the full, 118,655-wor",F11=19×5=95 parameters | F21=19×5=95 parameters | F31=19×5=95 parameters | F41=19×5=95 parameters,4×(19×5)=4×95=380 parameters; exact match to total.
+W3105437945,TERM_LEVEL,YYYY,23115,23115,0,"For example, for a 1024 position embeddings model, we will initialize the ﬁrst 512 positions and the last 512 positions, respectively, from BERT-Base.",first positions=512 | last positions=512,512 + 512 = 1024
+W3096998353,TERM_LEVEL,YYYY,64013,64013,0,PMU: 5216 B,node 1 output=7×7×64 B | node 2 output=7×7×32 B | node 3 output=4×4×32 B,(7×7×64) + (7×7×32) + (4×4×32) = 3136 + 1568 + 512 = 5216 B
+W4414765542,TOTAL_ONLY,NNNN,35530,35530,0,NONE,NONE,NONE
+W4388579061,NO_RESOURCE_CLAIM,NNNN,120000,517231,1,NONE,NONE,NONE
+W4391607015,TOTAL_ONLY,YNNN,52409,52409,0,"MCUNet signiﬁcantly reduces memory usage for MobileNetv2, ﬁtting it within a mere 320kB of RAM.",NONE,NONE
+W4376122835,TERM_LEVEL,YYYY,34818,34818,0,Total: 23 LUTs of size 14MB.,conv_lut=80KB | fc_lut=92KB | add_lut=392KB | relu_lut=4KB | centroid_lut=4KB | c1_sym_filter=4KB | c2_sym_filter=96KB | c3_sym_filter=392KB | c4_sym_filter=748KB | c5_sym_filter=1.6MB | c6_sym_filter,572KB + 1248KB + 1328KB + 1.6MB + 3.2MB + 3.2MB + 3.2MB = 14.274MB ≈ 14MB (1.96% difference)
+W3175549063,TOTAL_ONLY,NNNN,38037,38037,0,NONE,NONE,NONE
+W4386355230,TOTAL_ONLY,YNNN,47991,47991,0,"Indeed, the efficient resource utilization of the models is a noteworthy aspect, as they occupy a mere 240 KB, which is approximately 70.6% of the total RAM available on the STM32F746G microcontroller",NONE,NONE
+W4214951654,AMBIGUOUS,YYNY,120000,213375,1,"For instance, the training memory of MobileNetV2, under batch size 16, is close to 1GB, which is by far larger than the SRAM size of an AMD EPYC CPU (Figure 9), not to mention lower-end edge platforms","parameters≈24MB | activations≈1,290MB","≈24MB + ≈1,290MB = ≈1,314MB, about 31% above the stated ≈1GB total."

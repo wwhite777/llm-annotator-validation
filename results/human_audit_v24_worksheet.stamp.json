@@ -1,0 +1,20 @@
+{
+  "artifact": "human_audit_v24_worksheet.csv",
+  "config": {
+    "blind": "carries no model label, flag or quotation",
+    "seed": 20260828,
+    "strata": {
+      "cross_run_conflict": 3,
+      "disagreement": 4,
+      "known_item": 7,
+      "positive_union": 7,
+      "retest_flip": 6,
+      "stable_negative": 12
+    }
+  },
+  "config_sha256": "5a9a1c75193687bbb91c5f8dc1911db23115d4421cef7b0bb3fb1193bb858d06",
+  "dirty": true,
+  "generator": "build_human_audit_worksheet_v24.py",
+  "git_commit": "743caf35d281786c99e5281b8686d3c21b38d518",
+  "seed": 20260828
+}

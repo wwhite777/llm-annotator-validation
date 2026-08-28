@@ -1,0 +1,11 @@
+openalex_id,hand_code,rationale
+W7163674086,NO_RESOURCE_CLAIM,"no number bound to a memory unit"
+W4414880319,TOTAL_ONLY,"a parameter count only; no total decomposed into parts"
+W7116631038,TOTAL_ONLY,"4.2GB->650MB model size and 320MB runtime footprint are different quantities for different configurations, not components of one total"
+W3183925776,NO_RESOURCE_CLAIM,"no number bound to a memory unit"
+W4415334680,NO_RESOURCE_CLAIM,"no number bound to a memory unit"
+W4287704904,TOTAL_ONLY,"global buffer total 128KB; register files given in words not memory units, so no component breakdown in resource units"
+W4394829467,TOTAL_ONLY,"platform specs (192GB/24GB/50GB) plus measured consumption (5.28GB/0.57GB); no stated decomposition of a total"
+W4324302730,TOTAL_ONLY,"parameter count only"
+W7135054010,NO_RESOURCE_CLAIM,"no number bound to a memory unit"
+W4382603347,NO_RESOURCE_CLAIM,"no number bound to a memory unit"

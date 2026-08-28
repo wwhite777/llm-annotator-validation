@@ -1,0 +1,13 @@
+{
+  "artifact": "screen_v04_outcome.csv",
+  "config": {
+    "access_level": "M (manuscript only)",
+    "n_drawn": 150,
+    "preregistration": "v04 @ c9f91bd"
+  },
+  "config_sha256": "8fe53ba4a5845fde92d811612ebb94e9b8a8f0a00950f99c71be1f397cb54f40",
+  "dirty": true,
+  "generator": "screen_sample_v04.py",
+  "git_commit": "c9f91bd7a9341b78fc73ff95982cc7e1c0b11050",
+  "seed": null
+}

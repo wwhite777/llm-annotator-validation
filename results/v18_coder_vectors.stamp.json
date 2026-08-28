@@ -1,0 +1,13 @@
+{
+  "artifact": "v18_coder_vectors.csv",
+  "config": {
+    "note": "extracted from the run record; supersedes the hand-copied version in which 3 of 59 pairs were marked UNVERIFIED",
+    "source": "v18_main_study_20260813.json",
+    "source_sha256": "09ff6dbc18712e0441e3b6cf26dd84ddee774d75eff8c3b9742fa21603da7b07"
+  },
+  "config_sha256": "a84119f8dedc8d801ae844ee6d43a071b2f3ee09dd4f67233d675270ca02175a",
+  "dirty": true,
+  "generator": "freeze_coder_evidence.py",
+  "git_commit": "696388848ccd58e1cf456480fe2126cf9dedf859",
+  "seed": null
+}

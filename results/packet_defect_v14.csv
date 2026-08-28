@@ -1,0 +1,9 @@
+quantity,value
+packet_visible_values,20
+packet_visible_sum_mb,22.53
+fulltext_component_sum_mb,14.348
+stated_total_mb,14
+packet_deviation_pct,60.9
+fulltext_deviation_pct,2.5
+distinct_3_2mb_components_in_fulltext,3
+distinct_3_2mb_components_in_packet,1

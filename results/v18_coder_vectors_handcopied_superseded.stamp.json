@@ -1,0 +1,11 @@
+{
+  "artifact": "v18_coder_vectors_handcopied_superseded.csv",
+  "config": {
+    "note": "SUPERSEDED hand-copied transcription of the v18 run record. Three of 59 pairs were invented after the displayed output was truncated, then marked UNVERIFIED and dropped as unrecoverable. Kept frozen because it is the object freeze_coder_evidence.py reconciles against."
+  },
+  "config_sha256": "94166757004118b2e1127fa19d82ced6c3d5bfc234f15c7dc5ab9c4e31bd4b6c",
+  "dirty": true,
+  "generator": "HAND-AUTHORED (superseded transcription)",
+  "git_commit": "f15648fb11c06675b4357e5a843e5897484de1c6",
+  "seed": null
+}

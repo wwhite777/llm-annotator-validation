@@ -1,0 +1,13 @@
+{
+  "artifact": "fig3_disagreement_matrix.pdf",
+  "config": {
+    "caption": "Codes assigned to the same 59 papers. Off-diagonal mass is the disagreement; the top row is where we found no decomposition and the other family did.",
+    "font_pt": 9,
+    "greyscale": true
+  },
+  "config_sha256": "6087acec6b3a9ca8ce9f016879d8e0dfaa06946133085ee73b391c312b2a29c5",
+  "dirty": true,
+  "generator": "build_figures_v28.py",
+  "git_commit": "8bec832561ab9aff09d0c2369bdb30273ce82726",
+  "seed": null
+}
