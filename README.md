@@ -154,10 +154,17 @@ a file present proves only that it was already there.
 
 ## Archived version
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22151566.svg)](https://doi.org/10.5281/zenodo.22151566)
+
 This repository is the actively maintained version. The exact state submitted
-with the manuscript is archived on Zenodo with a DOI, tagged here as
-`v1.0.0-rsm`. Cite the Zenodo DOI when you need a fixed reference; use this
-repository when you want the current code.
+with the manuscript is archived on Zenodo as
+[10.5281/zenodo.22151566](https://doi.org/10.5281/zenodo.22151566), built from
+the tag `v1.0.0-rsm`.
+
+That is the **version** DOI: it always resolves to that one archived release,
+which is what the manuscript cites. [10.5281/zenodo.22151565](https://doi.org/10.5281/zenodo.22151565)
+is the concept DOI and resolves to whichever version is newest. Cite the version
+DOI to reproduce the paper; use this repository for current code.
 
 ## Citation
 
@@ -166,7 +173,8 @@ repository when you want the current code.
 > under review*, 2026.
 
 Archive: Jeong W, Oh H. *Agreement between sessions of one model is not
-validation: code, data and verification harness*. Version 1.0.0. Zenodo; 2026.
+validation: code, data and verification harness*. Zenodo; 2026.
+doi:10.5281/zenodo.22151566
 
 Corresponding author: Hayoung Oh
 ([ORCID 0000-0002-7362-5138](https://orcid.org/0000-0002-7362-5138)).
